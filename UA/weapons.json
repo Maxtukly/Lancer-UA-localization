@@ -1357,7 +1357,7 @@
   },
   {
     "id": "ua_mw_impact_lance",
-    "name": "Impact Lance",
+    "name": "Ударний Промінь",
     "mount": "Main",
     "type": "Melee",
     "damage": [
@@ -1373,15 +1373,15 @@
       }
     ],
     "source": "IPS-N",
-    "license": "Vlad",
+    "license": "Влад",
     "license_level": 1,
-    "on_attack": "You also attack all characters in a Line between you and your target. You take 1 heat for each target past the first.",
-    "description": "The impact lance is a mil-spec variant of a common mining tool: the single-use chemical survey laser. IPS-N’s military variant mounts a series of impact lances on a mech’s brachial or thoracic carriages, leaving its manipulators free to field other weapons and systems. It can be wired directly into a chassis’ core, or charged with disposable chemical batteries.<br>The lance array fires for a microsecond, burning through its stored charge to produce an intense burst of light that stabs out in a tight, pulsed beam capable of searing through meters of hardened bulkhead.",
-    "license_id": "mf_vlad"
+    "on_attack": "Ви також можете атакувати всіх персонажів в лінії між вами і ціллю. Ви отримуєте 1 Тепло за кожну ціль після першої.",
+    "description": "Ударна фурма — це військовий варіант поширеного мінного інструменту: одноразового лазера для хімічної розвідки. Військовий варіант IPS-N монтує серію ударних фурм на плечових або грудних каретках меха, залишаючи його маніпулятори вільними для використання іншої зброї та систем. Її можна підключити безпосередньо до ядра шасі або зарядити одноразовими хімічними батареями.<br>Масив фурм спрацьовує протягом мікросекунди, випалюючи накопичений заряд, створюючи інтенсивний спалах світла, який пронизує вузьким імпульсним променем, здатним пробити метри загартованої перегородки.",
+    "license_id": "ua_mf_vlad"
   },
   {
     "id": "ua_mw_impaler_nailgun",
-    "name": "Impaler Nailgun",
+    "name": "Цвяховий Пістолет",
     "mount": "Main",
     "type": "CQB",
     "damage": [
@@ -1404,18 +1404,22 @@
       {
         "id": "tg_heat_self",
         "val": 1
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 1
       }
     ],
     "source": "IPS-N",
-    "license": "Vlad",
+    "license": "Влад",
     "license_level": 2,
-    "on_hit": "Targets must succeed on a Hull save or become Immobilized until the end of their next turn.",
-    "description": "The Impaler’s noncombustible, sabot-jacketed two-stage macroflechettes can pierce even the heaviest armor. Once catapulted from its launcher, the sabot disengages on approach to its target and triggers a second stage – internal propulsion drives the macroflechette forward with incredible velocity. Over-penetration is certain against soft targets; IPS-N advises firing this weapon only when the area behind the target is clear of allies or noncombatants.",
-    "license_id": "mf_vlad"
+    "on_hit": "Цілі мають пройти контркидок Корпусу або стати Знерухомленими до кінця їх наступного ходу.",
+    "description": "Негорючі двоступеневі макрофлешети \"Імпалера\" з оболонкою подкаліберного снаряда можуть пробити навіть найтовстішу броню. Після катапультування з пускової установки подкаліберний снаряд відключається при наближенні до цілі та запускає другий ступінь – внутрішній двигун рухає макрофлешет вперед з неймовірною швидкістю. Надмірне пробиття гарантовано проти слабких цілей; IPS-N рекомендує стріляти з цієї зброї лише тоді, коли зона позаду цілі вільна від союзників або мирних жителів.",
+    "license_id": "ua_mf_vlad"
   },
   {
     "id": "ua_mw_combat_drill",
-    "name": "Combat Drill",
+    "name": "Бойовий Бур",
     "mount": "Superheavy",
     "type": "Melee",
     "damage": [
@@ -1440,14 +1444,20 @@
       },
       {
         "id": "tg_overkill"
+      },
+      {
+        "id": "ua_tg_ap"
+      },
+      {
+        "id": "ua_tg_overkill"
       }
     ],
     "source": "IPS-N",
-    "license": "Vlad",
+    "license": "Влад",
     "license_level": 3,
-    "effect": "When attacking a character that is Prone, Immobilized, or Stunned, this weapon’s Overkill tag does an extra +1d6 bonus damage each time it activates. This can activate indefinitely if the new bonus die result is a 1, triggering Overkill again.",
-    "description": "The combat drill is a brutal close-combat weapon, powered by a massive external catalyst pack. The bit is tipped with microplasmatic projectors designed to pre-treat the target and ensure drill penetration.",
-    "license_id": "mf_vlad"
+    "effect": "Коли ви атакуєте Збитих з ніг, Знерухомлених, або Паралізованих персонажів, тег Перебір цієї зброї наносить додатково +1к6 бонусної шкоди кожен раз, коли він активується. Воно може активуватись окремо, якщо результат кубика бонусної шкоди дорівнює 1, активуючи Перебір знову.",
+    "description": "Бойовий бур — це жорстока зброя ближнього бою, що працює на масивному зовнішньому каталітичному пакеті. Долото оснащене мікроплазматичними проекторами, призначеними для попередньої обробки цілі та забезпечення проникнення бура.",
+    "license_id": "ua_mf_vlad"
   },
   {
     "id": "ua_mw_magnetic_cannon",

@@ -994,8 +994,8 @@
     "license_id": "ua_mf_tortuga"
   },
   {
-    "id": "ms_webjaw_snare",
-    "name": "Webjaw Snare",
+    "id": "ua_ms_webjaw_snare",
+    "name": "Пастка МЕРЕЖИВО",
     "type": "Deployable",
     "sp": 1,
     "tags": [
@@ -1005,62 +1005,72 @@
       },
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_limited",
+        "val": 2
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "IPS-N",
-    "license": "Vlad",
+    "license": "Влад",
     "license_level": 1,
-    "effect": "Expend a charge to deploy a Webjaw snare to a free, adjacent space, where it arms at the end of your turn.",
+    "effect": "Використайте заряд для того щоб розмістити пастку МЕРЕЖИВО в вільному, сусідньому місці, де вона вмикається в кінці вашого ходу.",
     "deployables": [
       {
         "type": "Deployable",
-        "name": "Webjaw Snare",
+        "name": "Пастка МЕРЕЖИВО",
         "activation": "Quick",
         "size": 1,
         "hp": 10,
         "evasion": 5,
-        "detail": "The Webjaw Snare does not obstruct movement, and can’t be attacked until it is triggered.<br>The snare is triggered when any character moves over it. They must succeed on a Hull save or take 1d6 AP kinetic damage and become Immobilized. This effect lasts until the snare is destroyed."
+        "detail": "МЕРЕЖИВО не перешкоджає руху, і не може бути атаковане до тогояк вона детонує.<br>Пастка провокується, коли персонаж проходить по ній. Вони мають пройти контркидок Корпусу або отримати 1к6 ББ Кінетичної шкоди і стати Знерухомленими. Цей ефект триває до знищення МЕРЕЖИВА."
       }
     ],
-    "description": "Suitable for use in any theater, the IPS-N Webjaw Explosively Accelerated Filament system is a deployable perimeter defense solution designed to arrest hostile movement in predetermined kill-corridors. The Webjaw consists of a networked cluster of single-use anchors, each consisting of a barb, a coil of arachnosynth NoCut filament, and an explosive charge.<br>When triggered remotely, or by a series of programmable physical, electronic, or chemical triggers, the anchors fire, embedding barbs deep inside targets, whether soft or hard. The barbs, secured to anchor points by NoCut filament, clog and restrict movement, fouling gears, wheels, rotors, engines, and all methods of locomotion.",
-    "license_id": "mf_vlad"
+    "description": "Придатна для використання в будь-якому театрі бойових дій, система IPS-N Webjaw з вибухово-прискореним волокном — це розгортане рішення для периметральної оборони, призначене для зупинки руху ворогів у заздалегідь визначених коридорах знищення. Webjaw складається з мережевого кластера одноразових якорів, кожен з яких складається з шипа, котушки з арахносинтового волокна NoCut та вибухового заряду.<br>При дистанційному спрацьовуванні або за допомогою серії програмованих фізичних, електронних чи хімічних тригерів якорі спрацьовують, вбудовуючи шипи глибоко в цілі, м’які чи тверді. Шипи, закріплені в точках кріплення за допомогою нитки NoCut, блокують та обмежують рух, забруднюючи шестерні, колеса, ротори, двигуни та всі засоби пересування.",
+    "license_id": "ua_mf_vlad"
   },
   {
-    "id": "ms_caltrop_launcher",
-    "name": "Caltrop Launcher",
+    "id": "ua_ms_caltrop_launcher",
+    "name": "Пускач Шипів",
     "sp": 1,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "IPS-N",
-    "license": "Vlad",
+    "license": "Влад",
     "license_level": 2,
     "actions": [
       {
         "activation": "Quick",
-        "detail": "This system blankets a free blast 1 area within range 5 with explosive caltrops. The affected area becomes difficult terrain for the rest of the scene, and mechs take 1d3 AP explosive damage when they enter the affected area for the first time in a round or end their turn within it."
+        "detail": "Ця система застеляє вільну зону Спалах 1 в радіусі 5 вибуховими шипами. Ця зона стає складною місцевістю до кінця сцени, і мехи отримують 1к3 ББ шкоди Вибухом коли вони вперше за раунд входять в цю зону або закінчують свій хід там."
       }
     ],
-    "description": "Wicked anti-organic, anti-vehicle systems for proximity denial, caltrop launchers fire either great clouds or long swathes of shimmering metal over an area. IPS-N’s HX-CAL caltrop system includes small, shaped explosives in the mix of hardened pyramids.",
-    "license_id": "mf_vlad"
+    "description": "Злі антиорганічні, протитранспортні системи для запобігання близькості, пускові установки кальтропа стріляють або величезними хмарами, або довгими смугами мерехтливого металу над певною територією. Система кальтропа HX-CAL від IPS-N містить невеликі вибухівки різної форми в суміші загартованих пірамід.",
+    "license_id": "ua_mf_vlad"
   },
   {
-    "id": "ms_charged_stake",
-    "name": "Charged Stake",
+    "id": "ua_ms_charged_stake",
+    "name": "Заряджений Кіл",
     "sp": 2,
     "source": "IPS-N",
-    "license": "Vlad",
+    "license": "Влад",
     "license_level": 3,
     "actions": [
       {
         "activation": "Full",
-        "detail": "This system fires a charged stake at a character adjacent to you. Your target must succeed on a Hull save or be impaled by the stake, taking<br>1d6 AP energy damage and becoming Immobilized while impaled. At the end of each of their turns, an impaled character takes 1d6 AP energy damage. An impaled character can successfully repeat this save as a full action to remove the stake and free themselves, which is the only way to end the immobilization.<br>You can only affect one character with the stake at a time."
+        "detail": "Ця система вистірлює зарядженим кілком по сусідньому персонажу. Ваша ціль має пройти контркидок Корпусу або стати прибитими до кілка, отримуючи<br>1d6 ББ шкоди Енергією та стаючи Знерухомленими поки вони прибиті. В кінці кожного їх ходу, прибитий персонаж отримує 1к6 ББ шкоди Енергією. Прибитий персонаж може повторювати свій контркидок повною дією для того, щоб звільнити себе, що є єдиним способом очистити статус Знерухомлення.<br>Ви можете прибити тільки одного персонажа одночасно."
       }
     ],
-    "description": "Descended from blast-mining tools, this enormous, improvised system is housed and prepped to fire in a specially primed chamber. It first penetrates and immobilizes armored targets, then sends a powerful, vaporizing charge into vulnerable internal systems.",
-    "license_id": "mf_vlad"
+    "description": "Похідна від вибухових гірничодобувних знарядь, ця величезна імпровізована система розміщена та підготовлена ​​до стрільби у спеціально заповненій камері. Спочатку вона проникає крізь броньовані цілі та знерухомлює їх, а потім надсилає потужний випаровуваний заряд у вразливі внутрішні системи.",
+    "license_id": "ua_mf_vlad"
   },
   {
     "id": "ms_ferrous_lash",
