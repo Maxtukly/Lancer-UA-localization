@@ -1,0 +1,797 @@
+[
+  {
+    "id": "missing_pilotweapon",
+    "name": "ERR: DATA NOT FOUND",
+    "type": "Weapon",
+    "description": "COMP/CON is unable to retrieve the data necessary to furnish this Pilot Gear. This is likely the result of a missing or outdated content pack.",
+    "tags": [
+      {
+        "id": "tg_pilot_weapon"
+      }
+    ],
+    "range": [],
+    "damage": []
+  },
+  {
+    "id": "ua_pg_archaic_melee",
+    "name": "Архаїчна холодна зброя",
+    "type": "Weapon",
+    "description": "Ця зброя була виготовлена ​​з використанням сплавів та технологій, що існували до появи Унії, і може бути чим завгодно: від сталевих мечів промислової епохи до кам'яних сокир. Хоча вона широко використовується в деяких світах, архаїчна зброя, яку використовують пілотів, зазвичай є реліквіями, сімейними реліквіями або церемоніальною зброєю.",
+    "tags": [
+      {
+        "id": "ua_tg_archaic"
+      },
+      {
+        "id": "ua_tg_pilot_weapon"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "damage": [
+      {
+        "type": "kinetic",
+        "val": 1
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_archaic_ranged",
+    "name": "Архаїчна дальня зброя",
+    "type": "Weapon",
+    "description": "Ця зброя є досучасними пристроями, такими як мушкети та луки, які досі використовуються в деяких суспільствах.",
+    "tags": [
+      {
+        "id": "ua_tg_archaic"
+      },
+      {
+        "id": "ua_tg_pilot_weapon"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 5
+      }
+    ],
+    "damage": [
+      {
+        "type": "kinetic",
+        "val": 1
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_light_a_c",
+    "name": "Легка С/К",
+    "type": "Weapon",
+    "description": "Легка С/К зброя може бути ножами, багнетами, кинджалами та короткими мечами.",
+    "tags": [
+      {
+        "id": "ua_tg_sidearm"
+      },
+      {
+        "id": "ua_tg_pilot_weapon"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "damage": [
+      {
+        "type": "kinetic",
+        "val": 1
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_medium_a_c",
+    "name": "Середня С/К",
+    "type": "Weapon",
+    "description": "Середня С/К зброя зазвичай являє собою мечі, офіцерські шаблі та окопні сокири.",
+    "tags": [
+      {
+        "id": "ua_tg_pilot_weapon"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "damage": [
+      {
+        "type": "kinetic",
+        "val": 2
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_heavy_a_c",
+    "name": "Тяжка С/К",
+    "type": "Weapon",
+    "description": "Важка зброя розроблена з урахуванням посиленої міцності бойових костюмів і включає бойові молоти, киянки, тарани, піки та важкі дворучні штурмові мечі.",
+    "tags": [
+      {
+        "id": "ua_tg_inaccurate"
+      },
+      {
+        "id": "ua_tg_pilot_weapon"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "damage": [
+      {
+        "type": "kinetic",
+        "val": 3
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_light_signature",
+    "name": "Легка Фірмова",
+    "type": "Weapon",
+    "description": "Легкою Фірмовою зброєю можуть бути великі револьвери, пари пістолетів та пістолети-кулемети.",
+    "tags": [
+      {
+        "id": "ua_tg_sidearm"
+      },
+      {
+        "id": "tg_set_damage_type"
+      },
+      {
+        "id": "ua_tg_pilot_weapon"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 3
+      }
+    ],
+    "damage": [
+      {
+        "type": "variable",
+        "val": 1
+      }
+    ],
+    "effect": "Коли ви отримуєте Фірмову зброю, виберіть тип шкоди – Вибухова, Енергетична, чи Кінетична."
+  },
+  {
+    "id": "ua_pg_medium_signature",
+    "name": "Середня Фірмова",
+    "type": "Weapon",
+    "description": "Середня фірмова зброя — це штурмові гвинтівки, дробовики, лазери з ранцевим живленням або руйнівні гармати.",
+    "tags": [
+      {
+        "id": "tg_set_damage_type"
+      },
+      {
+        "id": "ua_tg_pilot_weapon"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 5
+      }
+    ],
+    "damage": [
+      {
+        "type": "variable",
+        "val": 2
+      }
+    ],
+    "effect": "Коли ви отримуєте Фірмову зброю, виберіть тип шкоди – Вибухова, Енергетична, чи Кінетична."
+  },
+  {
+    "id": "ua_pg_heavy_signature",
+    "name": "Тяжка Фірмова",
+    "type": "Weapon",
+    "description": "Тяжка фірмова зброя - це ракетні труби, важкі лазери, легкі кулемети або екзотичні гвинтівки.",
+    "tags": [
+      {
+        "id": "ua_tg_ordnance"
+      },
+      {
+        "id": "ua_tg_loading"
+      },
+      {
+        "id": "tg_set_damage_type"
+      },
+      {
+        "id": "ua_tg_pilot_weapon"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      }
+    ],
+    "damage": [
+      {
+        "type": "variable",
+        "val": 4
+      }
+    ],
+    "effect": "Коли ви отримуєте Фірмову зброю, виберіть тип шкоди – Вибухова, Енергетична, чи Кінетична."
+  },
+  {
+    "id": "missing_pilotarmor",
+    "name": "ERR: DATA NOT FOUND",
+    "type": "Armor",
+    "description": "COMP/CON is unable to retrieve the data necessary to furnish this Pilot Gear. This is likely the result of a missing or outdated content pack.",
+    "tags": [
+      {
+        "id": "ua_tg_personal_armor"
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_light_hardsuit",
+    "name": "Легка Броня",
+    "type": "Armor",
+    "description": "Легкі жорсткі костюми зазвичай виготовляються з реактивних, схожих на тканину переплетень, з обмеженим покриттям та невеликою кількістю силових компонентів для максимальної мобільності. Як і інші жорсткі костюми, вони можуть бути герметично закриті від вакууму та захищають від значної кількості радіації та інших шкідливих частинок.",
+    "bonuses": [
+      {
+        "id": "pilot_hp",
+        "val": 3
+      },
+      {
+        "id": "pilot_evasion",
+        "val": 10,
+        "replace": true
+      },
+      {
+        "id": "pilot_edef",
+        "val": 10,
+        "replace": true
+      },
+      {
+        "id": "pilot_speed",
+        "val": 4,
+        "replace": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "ua_tg_personal_armor"
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_assault_hardsuit",
+    "name": "Штурмова Броня",
+    "type": "Armor",
+    "description": "Ці бронекостюми, поширені серед військових підрозділів, мають більш важке бронювання, ніж легкі бронекостюми, але більш мобільні, ніж важкі бронекостюми. Вони оснащені силовим приводом, що збільшує силу користувача, і, як правило, мають вбудований комп'ютер, набір датчиків, інтегровану систему подачі повітря, систему аварійного виходу в відкритий космос та системи переробки відходів.",
+    "bonuses": [
+      {
+        "id": "pilot_hp",
+        "val": 3
+      },
+      {
+        "id": "pilot_armor",
+        "val": 1
+      },
+      {
+        "id": "pilot_evasion",
+        "val": 8,
+        "replace": true
+      },
+      {
+        "id": "pilot_edef",
+        "val": 8,
+        "replace": true
+      },
+      {
+        "id": "pilot_speed",
+        "val": 4,
+        "replace": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "ua_tg_personal_armor"
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_heavy_hardsuit",
+    "name": "Тяжка Броня",
+    "type": "Armor",
+    "description": "Найважчі бронекостюми. Вони завжди оснащені силовим приводом і посиленою бронею з товстого композитного матеріалу. Важкі бронекостюми часто мають вбудоване озброєння, потужні системи мобільності і, збільшуючи силу користувача, дозволяють йому використовувати набагато важче озброєння, ніж зазвичай може нести звичайна піхота. Важкі бронекостюми втрачають популярність, оскільки зараз в моді шасі половинного розміру, але вони все ще поширені серед приватних військових компаній і збройних сил середнього рівня діаспори.",
+    "bonuses": [
+      {
+        "id": "pilot_hp",
+        "val": 3
+      },
+      {
+        "id": "pilot_armor",
+        "val": 2
+      },
+      {
+        "id": "pilot_evasion",
+        "val": 6,
+        "replace": true
+      },
+      {
+        "id": "pilot_edef",
+        "val": 8,
+        "replace": true
+      },
+      {
+        "id": "pilot_speed",
+        "val": 3,
+        "replace": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "ua_tg_personal_armor"
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_mobility_hardsuit",
+    "name": "Мобільна Броня",
+    "type": "Armor",
+    "effect": "Ці бронекостюми мають вбудовані системи польоту, що дозволяють пілотам літати під час руху або прискорення. Пілоти, що літають, повинні закінчувати свій хід на землі (або іншій поверхні) або починають падати.",
+    "bonuses": [
+      {
+        "id": "pilot_evasion",
+        "val": 10,
+        "replace": true
+      },
+      {
+        "id": "pilot_edef",
+        "val": 10,
+        "replace": true
+      },
+      {
+        "id": "pilot_speed",
+        "val": 5,
+        "replace": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "ua_tg_personal_armor"
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_stealth_hardsuit",
+    "name": "Стелс Броня",
+    "type": "Armor",
+    "effect": "Швидкою дією ви можете стати невидимим. Ви перестаєте бути невидимим, якщо отримуєте шкоду.",
+    "bonuses": [
+      {
+        "id": "pilot_evasion",
+        "val": 8,
+        "replace": true
+      },
+      {
+        "id": "pilot_edef",
+        "val": 8,
+        "replace": true
+      },
+      {
+        "id": "pilot_speed",
+        "val": 4,
+        "replace": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "ua_tg_personal_armor"
+      }
+    ],
+    "actions": [
+      {
+        "name": "Активувати Стелс Броню",
+        "activation": "Quick",
+        "detail": "Станьте Невидимими, ви перестаєте бути Невидимими якщо отримуєте шкоду",
+        "pilot": true
+      }
+    ]
+  },
+  {
+    "id": "missing_pilotgear",
+    "name": "ERR: DATA NOT FOUND",
+    "type": "Gear",
+    "description": "COMP/CON is unable to retrieve the data necessary to furnish this Pilot Gear. This is likely the result of a missing or outdated content pack.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_corrective",
+    "name": "Коректива",
+    "type": "Gear",
+    "effect": "Використайте заряд на Підбитому Пілоті, повертаючи їх до тями та 1 ОЗ.",
+    "description": "Цю прозору, схожу на пластик, плівку можна накласти на рани тяжкопоранених пілотів. Вона миттєво починає стабілізувати їх, вводячи ліки та розгортаючи наночастинки для зашивання ран.",
+    "actions": [
+      {
+        "name": "Використати Корективу",
+        "activation": "Full",
+        "detail": "Використайте заряд на Підбитому Пілоті, повертаючи їх до тями та 1 ОЗ.",
+        "pilot": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "ua_tg_limited",
+        "val": 1
+      },
+      {
+        "id": "tg_limited",
+        "val": 1
+      },
+      {
+        "id": "ua_tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_frag_grenades",
+    "name": "Розривні Гранати",
+    "type": "Gear",
+    "effect": "Використайте заряд для ефекту:<ul><li><b>Розривна Граната</b> (Граната, Дальність 5, Вибух 1): Персонажі в зоні дії мають перемогти в контркидку Спритності або вони отримують 2 шкоди Вибухом.</li></ul>",
+    "actions": [
+      {
+        "name": "Використати Гранату",
+        "activation": "Quick",
+        "range": [
+          {
+            "type": "Range",
+            "val": 5
+          },
+          {
+            "type": "Blast",
+            "val": 1
+          }
+        ],
+        "damage": [
+          {
+            "type": "Explosive",
+            "val": 2
+          }
+        ],
+        "detail": "Киньте гранату в радіусі 5. Персонажі в Вибух 1 мають пройти контркидок Спритності або отримати 2 шкоди Вибухом.",
+        "pilot": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "ua_tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "ua_tg_grenade"
+      },
+      {
+        "id": "ua_tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_patch",
+    "name": "Пластир",
+    "type": "Gear",
+    "effect": "Використайте заряд на собі або сусідньому Пілоті, ціль відновлює половину максимальних ОЗ. Пластирі не допомагають Підбитим Пілотам.",
+    "description": "«Пластир» – це сленг, що означає будь-який вид сучасного спорядження першої допомоги, включаючи розпилювальні меді-гелеві пластирі та медичні пластирі миттєвої дії.",
+    "actions": [
+      {
+        "name": "Використати Пластир",
+        "activation": "Full",
+        "detail": "Використайте заряд на собі або сусідньому Пілоті, ціль відновлює половину максимальних ОЗ. Пластирі не допомагають Підбитим Пілотам.",
+        "pilot": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "ua_tg_limited",
+        "val": 1
+      },
+      {
+        "id": "tg_limited",
+        "val": 1
+      },
+      {
+        "id": "ua_tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_stims",
+    "name": "Стимулятори",
+    "type": "Gear",
+    "effect": "Використайте заряд для одного з ефектів:<ul><li><b>Удар:</b> Пілот не спить та залишається активним наступні 30 годин.</li><li><b>Штиль:</b> Пілот зберігає холодну голову; вбиває страх і інші різкі реакції.</li><li><b>Нектар:</b> Підвищує пильність та чуття, полегшує втому, покращує реакцію. Нектар іноді викликає агресію у деяких користувачів.</li></ul>",
+    "description": "Ці хімічні стимулятори іноді вводяться автоматично за допомогою інжекторів, вбудованих у костюм пілота, або навіть імплантуються в його тіло. Неконтрольоване вживання може викликати залежність і бути небезпечним для здоров'я в довгостроковій перспективі, а також є проблемою для деяких пілотів.",
+    "actions": [
+      {
+        "name": "Використати Стимулятор",
+        "activation": "Quick",
+        "detail": "Використайте заряд для одного з ефектів:<ul><li><b>Удар:</b> Пілот не спить та залишається активним наступні 30 годин.</li><li><b>Штиль:</b> Пілот зберігає холодну голову; вбиває страх і інші різкі реакції.</li><li><b>Нектар:</b> Підвищує пильність та чуття, полегшує втому, покращує реакцію. Нектар іноді викликає агресію у деяких користувачів.</li></ul>",
+        "pilot": true
+      }
+    ],
+    "tags": [
+      {
+        "id": "ua_tg_limited",
+        "val": 3
+      },
+      {
+        "id": "tg_limited",
+        "val": 3
+      },
+      {
+        "id": "ua_tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_thermite_charge",
+    "name": "Термітовий Заряд",
+    "type": "Gear",
+    "effect": "Використайте заряд для ефекту:<ul><li><b>Термітовий Заряд</b> (Міна, Спалах 1): Цей заряд має бути дистанційно активований Швидкою дією. Персонажі в зоні дії мають перемогти контркидок Інженерії або отримати 3 ББ шкоди Енергією. Термітові заряди автоматично попадають по обєктам, наносячи 10 ББ шкоди Енергією.</li></ul>",
+    "deployables": [
+      {
+        "name": "Термітовий Заряд",
+        "type": "Mine",
+        "detail": "Цей заряд має бути дистанційно активований Швидкою дією. Персонажі в зоні дії мають перемогти контркидок Інженерії або отримати 3 ББ шкоди Енергією. Термітові заряди автоматично попадають по обєктам, наносячи 10 ББ шкоди Енергією.",
+        "pilot": true,
+        "actions": [
+          {
+            "name": "Детонувати",
+            "activation": "Quick",
+            "detail": "Персонажі в зоні дії мають перемогти контркидок Інженерії або отримати 3 ББ шкоди Енергією. Термітові заряди автоматично попадають по обєктам, наносячи 10 ББ шкоди Енергією.",
+            "pilot": true
+          }
+        ]
+      }
+    ],
+    "tags": [
+      {
+        "id": "ua_tg_limited",
+        "val": 1
+      },
+      {
+        "id": "tg_limited",
+        "val": 1
+      },
+      {
+        "id": "ua_tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_antiphoton_visor",
+    "name": "Антифотоновий Візор",
+    "type": "Gear",
+    "description": "Розроблені для захисту очей власника від інтенсивних спалахів світла, антифотонні щитки часто зустрічаються серед команд прориву та операторів сонячного фронту. Вони ефективні проти спалахової зброї, інтенсивного ультрафіолетового випромінювання та випадкових зарядів від енергетичної зброї.",
+    "tags": [
+      {
+        "id": "ua_tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_camo_cloth",
+    "name": "Камуфляж",
+    "type": "Gear",
+    "description": "Квадрат реактивного матеріалу, який повільно зміщується, відбиваючи навколишнє середовище, достатньо, щоб комфортно покрити людину. Перехід займає близько 10 секунд і робить все, що приховано під ним, дуже важко помітити.",
+    "tags": [
+      {
+        "id": "ua_tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_dataplating",
+    "name": "Датаплейтинг",
+    "type": "Gear",
+    "description": "Датаплейтинг — це загальний термін для будь-яких ювелірних виробів, підшкірних сіток, носимих пластин для щелепи, брів або верхньої щелепи тощо, що дозволяють субвокальний зв'язок та постійне відображення інформації на лобі та доповненій реальності без використання шолома. Датаплейти можуть швидко перекладати майже будь-яку мову та дозволяють користувачам спілкуватися один з одним майже безшумно.",
+    "tags": [
+      {
+        "id": "ua_tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_extra_rations",
+    "name": "Додаткові Пайки",
+    "type": "Gear",
+    "description": "Пайки пілотів не набагато кращі, ніж у їхніх морських попередників – обидва є варіантами твердої пасти та поживної пасти. Пілоти часто мають запас додаткової їжі або предметів розкоші, таких як шоколад, кава, алкоголь чи консерви зі своєї рідної планети. Ці пайки можна використовувати для обміну або підвищення морального духу.",
+    "tags": [
+      {
+        "id": "ua_tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_flexsuit",
+    "name": "Скафандр",
+    "type": "Gear",
+    "description": "Міцний базовий шар костюма, який переробляє воду, виробляє поживні речовини та дуже швидко адаптується до несприятливого середовища, підтримуючи стабільний стан та продовжуючи живучість. Носителі флекскостюмів можуть обходитися приблизно тиждень без їжі та пиття завдяки амброзійній пасті, що виробляється їхнім костюмом, перш ніж його системи виснажаться; однак, вони не запобігають відчуттю голоду. Зняття костюма на день-два достатньо для поповнення його запасів. Флекскостюми також підтримують стабільну температуру в межах прийнятних параметрів.",
+    "tags": [
+      {
+        "id": "ua_tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_handheld_printer",
+    "name": "Міні-Принтер",
+    "type": "Gear",
+    "description": "Ручні принтери, мініатюризована версія повномасштабних принтерів Унії, можна використовувати для створення простих об'єктів з гнучкого та міцного пластику – за умови наявності правильного візерунка.",
+    "tags": [
+      {
+        "id": "ua_tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_subjectivity_enhancement_suite",
+    "name": "Костюм Покращеної Субєктивності",
+    "type": "Gear",
+    "description": "Комплект для покращення суб'єктивності — це набір кібернетичних імплантатів, що дозволяють користувачам зламувати системи без спеціального обладнання. Користувачі цих комплектів поєднують органічне із синтетичним, отримуючи можливість витягувати імплантовані кабелі з універсальним штекером зі свого тіла для встановлення жорстких з'єднань з терміналами. Підключені користувачі отримують доступ до комплексного, повністю інтерактивного інтерфейсу альтернативної реальності з прямим доступом до всесвітньої мережі, що робить навігацію – або зламування – локальних та мережевих систем таким же простим, як і бажання (звичайно, ви повинні бути обережними: відкриваючи свій розум цифровому, ви можете зіткнутися з небезпеками, про які не знають інші, менш розвинені люди).",
+    "tags": [
+      {
+        "id": "ua_tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_infoskin",
+    "name": "Інфошкіра",
+    "type": "Gear",
+    "description": "Інфошкіра – це реактивний синтетичний полімер з передовими якостями, який швидко прикріплюється до справжньої шкіри та волосся. Після нанесення вона реагує на електронні сигнали, що надходять від підключеного програмного забезпечення, швидко змінюючи свій колір і текстуру, навіть деформуючи та спотворюючи свою форму, що дозволяє користувачам вносити незначні зміни до своєї зовнішності. З інфошкірою легко змінити риси обличчя, колір волосся або макіяж.",
+    "tags": [
+      {
+        "id": "ua_tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "ua_pg_mag_clamps",
+    "name": "Mag-Clamps",
+    "type": "Gear",
+    "description": "These clamps attach easily to any metal surface, enhancing maneuverability in zero-g environments or when repairing mechs. They can be carried or fitted to boots.",
+    "tags": [
+      {
+        "id": "ua_tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_nanite_spray",
+    "name": "Nanite Spray",
+    "type": "Gear",
+    "description": "A spray paint that can be applied to any surface. Nanite spray is invisible to the naked eye but able to transmit simple messages or small data packets when scanned.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_omnihook",
+    "name": "Omnihook",
+    "type": "Gear",
+    "description": "A portable – if bulky – omninet terminal that allows for communication, data transfer, and limited hot-spotting. Omnihooks are extremely valuable, although most mech squads have at least one. Tuning an omnihook requires a high level of skill, so they are usually mounted or carried by designated operators.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_personal_drone",
+    "name": "Personal Drone",
+    "type": "Gear",
+    "description": "Small, non-combat drones are a common sight in the field. They’re fairly noisy but can fly about half a mile with good maneuverability before losing signal, relaying audio and visual information as they go.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_prosocollar",
+    "name": "Prosocollar",
+    "type": "Gear",
+    "description": "A collar-like device that fits snugly around its wearer’s neck, projecting a holographic image over their face and head. Prosocollars can change their wearer’s voice and scramble or change their appearance. The projection won’t stand up to close inspection, but it can easily fool electronic systems and distant observers.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_smart_scope",
+    "name": "Smart Scope",
+    "type": "Gear",
+    "description": "A powerful electronic scope that provides high-resolution magnification up to two miles, and automatically adjusts its reticle for wind, gravity, and pressure. Smart scopes can project their field of vision and all data to the HUD of any networked user. They can also pair with other thermal, optical, or simulated-vision devices to further enhance targeting.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_sleeping_bag",
+    "name": "Sleeping Bag",
+    "type": "Gear",
+    "effect": "You can climb into your sleeping bag, gaining Immunity to burn, protection against vacuum, and enough air to last an hour; however, while in the sleeping bag you are Stunned and can’t take actions other than to exit the bag as a full action.",
+    "description": "Coming in a variety of sizes, sleeping bags are a field necessity. They’re designed to fold out from a hardsuit, fit within a mech’s cockpit, resist fire and changes in temperature, and – when necessary – seal against vacuum.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_ssc_sylph_undersuit",
+    "name": "SSC Sylph Undersuit",
+    "type": "Gear",
+    "description": "Discovered on Acrimea IV, a biome cultivar world controlled by Smith-Shimano Corpro (SSC), the sylph is an organic lifeform that can seemingly survive in nearly any environment. Using breeding-analogous methods defined by established bioengineering doctrines, SSC developed the sylph undersuit – sterile, living sylphs grown as envelopes and fitted to their owners. The sylph bonds to its wearer, forming a symbiotic relationship: the sylph is sustained by the host’s waste products, in return protecting the host from a range of hostile environmental factors.<br>These semi-biological, skin-tight undersuits can be worn for extended periods. They are translucent, semi-liquid, and able to be stored when not in use, conforming to whatever container they are placed in. They clean the host’s body, aid natural healing processes, and eliminate waste. As desired, segments can become opaque, change color, or take on a new texture. Sylph undersuits can cover the host’s head, sealing against vacuum, providing protection against radiation, and filtering air or liquids, even providing the ability to breathe water for a limited time.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_sound_system",
+    "name": "Sound System",
+    "type": "Gear",
+    "description": "Though their tactical utility is questionable, many pilots set up internal speaker systems in their cockpits. This gives them a clear line to their compatriots during combat, along with the ability to play music.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_tertiary_arm",
+    "name": "Tertiary Arm",
+    "type": "Gear",
+    "description": "A powered third arm mounted on a bracket on the hardsuit. Tertiary arms are powered and controlled using the same neural bridge processes that allow hardsuits to respond to user input. They can be equipped with manipulators to allow for fine motor control, weapons to enhance combat efficacy, or specialty tools.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  },
+  {
+    "id": "pg_wilderness_survival_kit",
+    "name": "Wilderness Survival Kit",
+    "type": "Gear",
+    "description": "This kit contains many essentials for surviving in hostile environments: a rebreather, water filters, hardsuit patches, backup thermals, a bivouac kit, and so on.",
+    "tags": [
+      {
+        "id": "tg_gear"
+      }
+    ]
+  }
+]
