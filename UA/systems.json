@@ -947,19 +947,19 @@
     "source": "IPS-N",
     "license": "Тортуга",
     "license_level": 1,
-    "effect": "When you Ram, you deal 2 kinetic damage on hit, and you deal 10 AP kinetic damage when you Ram objects and terrain.",
+    "effect": "Коли ви Тараните, ви наносите 2 Кінетичної шкоди при попаданні, а також ви наносите 10 ББ Кінетичної шкоди коли ви Тараните об'єкти та територію.",
     "synergies": [
       {
         "locations": ["ram"],
-        "detail": "When you Ram, you deal 2 kinetic damage on hit, and you deal 10 AP kinetic damage when you Ram objects and terrain."
+        "detail": "Коли ви Тараните, ви наносите 2 Кінетичної шкоди при попаданні, а також ви наносите 10 ББ Кінетичної шкоди коли ви Тараните об'єкти та територію."
       }
     ],
-    "description": "The siege ram is a handheld metal beam with a wedge tip, ready to be smashed into the seams of sealed bulkhead doors and driven home. It’s another holdover from the days before the IPS-N merger. When someone needs to open a bulkhead that’s just slammed shut, it’s what marine pilots pick up to get the job done. Heavy, dumb, and unbreakable: IPS-N’s siege ram is the universal skeleton key.",
+    "description": "Таран облоги — це ручна металева балка з клиноподібним наконечником, готова до того, щоб її врізали в шви герметичних дверей перегородки та забили в ціль. Це ще один пережиток часів до злиття IPS-N. Коли комусь потрібно відкрити перегородку, яка щойно захлопнулася, саме його беруть до рук пілоти морської піхоти, щоб виконати роботу. Важкий, тупий і незламний: таран облоги IPS-N — це універсальний скелетний ключ.",
     "license_id": "ua_mf_tortuga"
   },
   {
-    "id": "ms_hyperdense_armor",
-    "name": "HyperDense Armor",
+    "id": "ua_ms_hyperdense_armor",
+    "name": "НадЩільна Броня",
     "type": "Shield",
     "sp": 3,
     "tags": [
@@ -968,24 +968,30 @@
       },
       {
         "id": "tg_shield"
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_shield"
       }
     ],
     "source": "IPS-N",
-    "license": "Tortuga",
+    "license": "Тортуга",
     "license_level": 3,
     "actions": [
       {
         "activation": "Quick",
-        "detail": "When activated, the HyperDense Armor hardens into a shimmering, reflective surface that offers unparalleled protection. You gain Resistance to all damage, Heat and Burn from attacks that originate beyond Range 3; however, you become Slowed and deal half damage, Heat and Burn to characters beyond Range 3."
+        "detail": "Коли активована, НадЩільна Броння затвердіває в блискучу, дзеркальну поверхню, що надає незрівнянний захист. Ви отримуєте Супротив до всієї шкоди, Тепла та Полум'я від атак, що надходять з місця далі, ніж радіус 3; проте, ви стаєте Сповільненими та наносите лише половину шкоди, Тепла та Полум'я персонажам далі, ніж радіус 3."
       },
       {
-        "name": "Deactivate HyperDense Armor",
+        "name": "Деактивувати НадЩільну Броню",
         "activation": "Quick",
-        "detail": "Deactivate HyperDense Armor, losing Resistance to all damage, Heat and Burn from attacks that originate beyond Range 3; as well as clearing your Slowed status and dealing normal damage, Heat and Burn to characters beyond Range 3."
+        "detail": "Ви деактивуєте НадЩільну Броню, втрачаючи Супротив до шкоди, Телпа та Полум'я від атак, що надходять з місць далі, ніж радіус 3; також ви втрачаєте ефект Сповільнення і наносите нормальну шкоду, Тепло та Полум'я персонажам далі, ніж радіус 3."
       }
     ],
-    "description": "IPS-N HyperDense Armor is built for space – forged with no regard for any constraints users might face within a gravity well. As such, many pilots protected by HyperDense products are shocked to experience the difference between piloting their mech down a well and taking it for a ride in the null-gravity of space.",
-    "license_id": "mf_tortuga"
+    "description": "Броня IPS-N HyperDense створена для космосу – без урахування будь-яких обмежень, з якими користувачі можуть зіткнутися в гравітаційному колодязі. Тому багато пілотів, захищених продукцією HyperDense, шоковані різницею між пілотуванням свого меха вниз по колодязі та польотом на ньому в умовах нульової гравітації в космосі.",
+    "license_id": "ua_mf_tortuga"
   },
   {
     "id": "ms_webjaw_snare",

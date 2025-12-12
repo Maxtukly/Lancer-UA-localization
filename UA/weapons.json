@@ -1256,7 +1256,7 @@
   },
   {
     "id": "ua_mw_deck_sweeper_automatic_shotgun",
-    "name": "Deck-Sweeper Automatic Shotgun",
+    "name": "Автоматичний Дробовик ЮНГА",
     "mount": "Main",
     "type": "CQB",
     "damage": [
@@ -1278,17 +1278,20 @@
     "tags": [
       {
         "id": "tg_inaccurate"
+      },
+      {
+        "id": "ua_tg_inaccurate"
       }
     ],
     "source": "IPS-N",
-    "license": "Tortuga",
+    "license": "Тортуга",
     "license_level": 1,
-    "description": "The Deck-Sweeper Automatic Shotgun is a belt-fed scattergun, a favorite of marine pilots aboard stations and capital ships. Its methodology is straightforward: charge, point, and fire. A single-barrel constriction allows for pneumatic absorption – dampening the effect of its incredible recoil – and its belt feeder is compatible with many types of shot-and-slug ammunition.",
-    "license_id": "mf_tortuga"
+    "description": "Автоматична дробовик Deck-Sweeper — це розсіювальна рушниця зі стрічковим живленням, улюблена серед пілотів морської піхоти на борту станцій та великих кораблів. Її методологія проста: зарядити, навести та вистрілити. Одноствольна конструкція забезпечує пневматичне поглинання, що зменшує ефект неймовірної віддачі, а стрічкова подача сумісна з багатьма типами дробових боєприпасів.",
+    "license_id": "ua_mf_tortuga"
   },
   {
     "id": "ua_mw_daisy_cutter",
-    "name": "Daisy Cutter",
+    "name": "Різак Ромашок",
     "mount": "Heavy",
     "type": "CQB",
     "damage": [
@@ -1307,18 +1310,22 @@
       {
         "id": "tg_limited",
         "val": 2
+      },
+      {
+        "id": "ua_tg_limited",
+        "val": 2
       }
     ],
     "source": "IPS-N",
-    "license": "Tortuga",
+    "license": "Тортуга",
     "license_level": 2,
-    "on_attack": "Creates a cloud of smoke and detritus in the attack cone, providing soft cover in the affected area that lasts until the end of your next turn.",
-    "description": "The Daisy Cutter is an effective weapon – if outdated – that’s still favored by many marine pilots. Essentially, it’s a massive shotgun; the pilot loads a charge into the gun’s breech, drops a packed sabot down the barrel, aims, and fires a hellfire cloud of flechette darts, bearings, and ignited magnesium strips, guaranteed to clear any deck on which it’s been fired.",
-    "license_id": "mf_tortuga"
+    "on_attack": "Створює велику хмару пилу в зоні дії, даючи легке укриття в цій зоні до кінця вашого наступного ходу.",
+    "description": "«Різачка Дейзі» — ефективна зброя, хоч і застаріла, але яку досі використовують багато пілотів морської піхоти. По суті, це масивний дробовик; пілот заряджає заряд у казенну частину гармати, кидає в ствол упакований подкаліберний снаряд, прицілюється та вистрілює пекельну хмару стрілок, підшипників та запалених магнієвих стрічок, яка гарантовано очистить будь-яку палубу, з якої вона стріляла.",
+    "license_id": "ua_mf_tortuga"
   },
   {
     "id": "ua_mw_catalytic_hammer",
-    "name": "Catalytic Hammer",
+    "name": "Каталітичний Молот",
     "mount": "Main",
     "type": "Melee",
     "damage": [
@@ -1336,14 +1343,17 @@
     "tags": [
       {
         "id": "tg_loading"
+      },
+      {
+        "id": "ua_tg_loading"
       }
     ],
     "source": "IPS-N",
-    "license": "Tortuga",
+    "license": "Тортуга",
     "license_level": 2,
-    "on_crit": "Your target must succeed on a Hull save or become Stunned until the end of their next turn.",
-    "description": "Modified originally from blast-mining equipment, the catalytic hammer (colloquially, the “pilebunker”) has since been refined into a formidable melee weapon. When fired, a charge propels the hammer – a solid cylinder with a spike on one end – through a short barrel, impacting with enormous kinetic force. Standard hammer heads are smooth to allow for easy extraction from targets, but they can be detached and replaced if retrieval is impossible. Any installation of a catalytic hammer necessitates superstructure reinforcement to allow for sufficient energy dispersal.",
-    "license_id": "mf_tortuga"
+    "on_crit": "Ціль має пройти контркидок Корпусу або стати Паралізованими до кінця їх наступного ходу.",
+    "description": "Спочатку модифікований з обладнання для видобутку корисних копалин, каталітичний молот (розмовно, «свайний бункер») з того часу був удосконалений у грізну зброю ближнього бою. Під час пострілу заряд просуває молот – суцільний циліндр із шипом на одному кінці – через короткий ствол, вдаряючи з величезною кінетичною силою. Стандартні головки молотів гладкі, що дозволяє легко витягувати їх з цілей, але їх можна зняти та замінити, якщо витягнути неможливо. Будь-яке встановлення каталітичного молота вимагає посилення надбудови для забезпечення достатнього розсіювання енергії.",
+    "license_id": "ua_mf_tortuga"
   },
   {
     "id": "ua_mw_impact_lance",

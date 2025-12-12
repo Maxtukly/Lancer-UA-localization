@@ -35,14 +35,14 @@
   },
   {
     "id": "ua_wm_uncle_class_comp_con",
-    "name": "UNCLE-Class Comp/Con",
+    "name": "КОМП/КОН Класу-ДЯДЬКО",
     "sp": 3,
     "allowed_types": ["Melee", "CQB", "Rifle", "Launcher", "Cannon", "Nexus"],
     "source": "IPS-N",
-    "license": "Raleigh",
+    "license": "Раллі",
     "license_level": 3,
-    "effect": "Your UNCLE-class COMP/CON has control of the weapon this mod is applied to and its associated systems.<br>1/turn, you can attack at +2 difficulty with UNCLE’s weapon as a free action. UNCLE can’t use weapons that have already been used this turn, and any weapon UNCLE attacks with can’t be used again until the start of your next turn.<br>UNCLE isn’t a full NHP, so cannot enter cascade.",
-    "description": "IPS-N’s UNCLE COMP/CON system is the result of the DARKSTAR-2 program, a temporary project that sought to develop more advanced smart weapons. Early prototypes were hampered by a combination of high power-draw, unstable conditioning, and frustrating single-task orientation that eventually saw the project shuttered.<br>While IPS-N is no longer developing new iterations of UNCLE, they still have a stock of QA-approved legacy systems accessible to qualified pilots.<br>Pilots lucky enough to field test models swear by UNCLE’s task efficiency and parallel-track reasoning, though the outdated COMP/CONs are known for their somewhat unstable personalities.",
+    "effect": "Ваш КОМП/КОН Класу-ДЯДЬКО контролює модифіковану ним зброю та її системи.<br>1/хід, ви можете атакувати з +2 Ускладненнями зброєю ДЯДЬКА вільною дією. ДЯДЬКО не може використовувати зброю, яку вже викорисовували в цьому ході, і будь-яка зброя використана ДЯДЬКОМ не може бути використана знову до початку вашого наступного ходу.<br>ДЯДЬКО не є повністю НЛП, тож він не може впасти в каскад.",
+    "description": "Система UNCLE COMP/CON від IPS-N є результатом програми DARKSTAR-2, тимчасового проекту, метою якого була розробка більш досконалої інтелектуальної зброї. Ранні прототипи були ускладнені поєднанням високого енергоспоживання, нестабільної адаптації та розчаровуючої орієнтації на одне завдання, що зрештою призвело до закриття проекту.<br>Хоча IPS-N більше не розробляє нові версії UNCLE, вони все ще мають запас застарілих систем, схвалених QA, доступних для кваліфікованих пілотів.<br>Пілоти, яким пощастило випробувати моделі в польових умовах, клянуться ефективністю виконання завдань UNCLE та паралельним мисленням, хоча застарілі COMP/CON відомі своєю дещо нестабільною поведінкою.",
     "tags": [
       {
         "id": "tg_unique"
@@ -51,28 +51,37 @@
         "id": "tg_ai"
       },
       {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_ai"
+      },
+      {
         "id": "tg_no_cascade"
       }
     ],
     "restricted_sizes": ["Superheavy"],
-    "license_id": "mf_raleigh"
+    "license_id": "ua_mf_raleigh"
   },
   {
     "id": "ua_wm_throughbolt_rounds",
-    "name": "Throughbolt Rounds",
+    "name": "Наскрізні Снаряди",
     "sp": 2,
     "allowed_types": ["CQB", "Cannon", "Rifle"],
     "source": "IPS-N",
-    "license": "Tortuga",
+    "license": "Тортуга",
     "license_level": 3,
-    "effect": "When you attack with the weapon this mod is applied to, you may fire a throughbolt round instead of attacking normally. Draw a line 3 path from you, passing through terrain or other obstacles – any characters or objects in the path take 2 AP kinetic damage as the projectile punches through them and out the other side. Range, cover, and line of sight for the attack are then measured from the end of this path, continuing in the same direction.",
-    "description": "Throughbolt rounds are a proprietary IPS-N anti-armor invention. When fired, the rounds ignite and project a superheated cone of plasma before them, creating an effect like a miniature lance that easily penetrates multiple targets – even through hard surfaces.",
+    "effect": "Коли ви атакуєте зброєю з цією модифікацією, ви можете вистрілити наскрізний снаряд замість звичайної атаки. Проведіть шлях Лінія 3 від вас, проходячи крізь територію та інші перешкоди – будь-які персонажі чи об'єкти на шляху отримують 2 ББ Кінетичної шкоди поки снаряд пролітає крізь них і вилітає з іншого боку. Дальність, укриття, та лінія видимості для атаки рахуються від кінця цієї лінії, продовжуючи в тому ж напрямку.",
+    "description": "Болтові снаряди – це запатентований винахід IPS-N у сфері протиброньованої техніки. Під час пострілу снаряди спалахують і викидають перед собою перегрітий конус плазми, створюючи ефект, подібний до мініатюрного спису, який легко пронизує кілька цілей – навіть крізь тверді поверхні.",
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
-    "license_id": "mf_tortuga"
+    "license_id": "ua_mf_tortuga"
   },
   {
     "id": "ua_wm_shock_wreath",
