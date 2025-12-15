@@ -1073,24 +1073,24 @@
     "license_id": "ua_mf_vlad"
   },
   {
-    "id": "ms_ferrous_lash",
-    "name": "Ferrous Lash",
+    "id": "ua_ms_ferrous_lash",
+    "name": "Феромагнітний Батіг",
     "sp": 2,
     "source": "SSC",
-    "license": "Black Witch",
+    "license": "Чорна Відьма",
     "license_level": 1,
     "actions": [
       {
         "activation": "Quick",
-        "detail": "Choose a character within range 8 and line of sight. If they are allied, you may pull them 5 spaces in any direction; if they are hostile, they must succeed on an Agility save or be pulled 5 spaces in a direction of your choice. This movement ignores engagement and doesn’t provoke reactions.<br>If a hostile target moved by this system collides with an obstruction or another mech, they stop moving and are knocked Prone."
+        "detail": "Виберіть персонажа в раідусі 8 та лінії видимості. Якщо вони союзні, ви можете потягнути їх на 5 клітинок в будь-який напрямок; якщо вони ворожі, вони мають пройти контркидок Спритності або ви тягнете їх на 5 клітинок у вами вибраному напрямку. Цей рух ігнорує Залучення та не провокує Реакції.<br>Якщо персонаж, пересунутий цією системою, стикається з перешкодою або мехом, вони перестають рухатись і стають Збитими з ніг."
       }
     ],
-    "description": "Initially developed as a nonlethal crowd-suppression device, the Ferrous Lash is a far more complex and dangerous device in the hands of the right pilot. The Lash consists of a series of integrated launchers that detonate payloads of fast-congealing ferrofluids that restrain their targets. Tuned to the correct frequency, these proprietary ferrofluid blends form into rudimentary ambulatory segments, pulling their hosts back towards the one wielding the Lash.",
-    "license_id": "mf_black_witch"
+    "description": "Спочатку розроблений як нелетальний пристрій для придушення натовпу, «Залізний Батіг» є набагато складнішим і небезпечнішим пристроєм у руках правильного пілота. «Батіг» складається з серії інтегрованих пускових установок, які детонують корисні навантаження швидкозастигаючих ферофлюїдів, що утримують цілі. Налаштовані на правильну частоту, ці запатентовані суміші ферофлюїдів формуються в рудиментарні амбулаторні сегменти, притягуючи своїх носіїв назад до того, хто володіє «Батігом».",
+    "license_id": "ua_mf_black_witch"
   },
   {
-    "id": "ms_iceout_drone",
-    "name": "ICEOUT Drone",
+    "id": "ua_ms_iceout_drone",
+    "name": "Дрон КРИГА",
     "type": "Drone",
     "sp": 2,
     "tags": [
@@ -1100,37 +1100,44 @@
       },
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_limited",
+        "val": 2
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "SSC",
-    "license": "Black Witch",
+    "license": "Чорна Відьма",
     "license_level": 2,
-    "effect": "Expend a charge to deploy an ICEOUT drone to a free space within Sensors and line of sight, where it hovers in place and generates a burst 1 field.",
+    "effect": "Використайте заряд для того, щоб розмістити дрон у вільне місце в межах Радарів та лінії видимості, де він левітує на одному місці та генерує поле Спалах 1.",
     "deployables": [
       {
         "type": "Drone",
-        "name": "ICEOUT Drone",
+        "name": "Дрон КРИГА",
         "activation": "Quick",
         "size": 0.5,
         "hp": 5,
         "edef": 10,
         "evasion": 10,
-        "detail": "Characters at least partially within the ICEOUT drone's Burst 1 area gain Immunity to all tech actions, and can’t make tech actions. Existing conditions and effects caused by tech actions are not cleared but characters have Immunity to them while they are in the area, and they can be saved against normally.<br>The ICEOUT drone can be moved to any point within Sensors as a quick action. It cannot be recalled and expires at the end of the scene.",
+        "detail": "Персонажі, які хоча б частково попадають в зону Спалах 1 дрону КРИГА отримують Імунітет до всіх тех.дій, та не можуть виконувати тех.дії. Існуючі статуси та ефекти від тех.дій не зникають, але персонажі мають до них Імунітет поки вони в зоні дії, і від них можна позбавитись, як зазвичай.<br>Дрон КРИГА може бути переміщений в будь-яку точку в межах Радарів швидкою дією. Він не може бути відкликаний та вичерпується в кінці сцени.",
         "actions": [
           {
-            "name": "Move ICEOUT Drone",
+            "name": "Перемістити Дрон КРИГА",
             "activation": "Quick",
-            "detail": "The ICEOUT drone can be moved to any point within Sensors."
+            "detail": "Дрон КРИГА може бути переміщений в будь-яку точку в межах Радарів."
           }
         ]
       }
     ],
-    "description": "SSC’s ICEOUT drone is a response to increasing reliance on hostile system scans for accurate targeting. By blanketing a mech’s systems in layers of digital defilade, mirroring, spoofing, and redirection, an ICEOUT drone can effectively disappear or disincorporate it from hostile scans. ICEOUT drones only make their operator system-invisible, however; they remain visible with optics.",
-    "license_id": "mf_black_witch"
+    "description": "Дрон ICEOUT від SSC – це відповідь на зростаючу залежність від сканування ворожих систем для точного наведення на ціль. Покриваючи системи меха шарами цифрового захисту, дзеркалювання, спуфінгу та перенаправлення, дрон ICEOUT може ефективно зникнути або виключити його зі сканування ворогів. Дрони ICEOUT роблять невидимим лише систему оператора; вони залишаються видимими за допомогою оптики.",
+    "license_id": "ua_mf_black_witch"
   },
   {
-    "id": "ms_perimeter_command_plate",
-    "name": "Perimeter Command Plate",
+    "id": "ua_ms_perimeter_command_plate",
+    "name": "Плита Контролю Периметру",
     "type": "Deployable",
     "sp": 2,
     "tags": [
@@ -1139,51 +1146,54 @@
       }
     ],
     "source": "SSC",
-    "license": "Black Witch",
+    "license": "Чорна Відьма",
     "license_level": 2,
-    "effect": "This heavy metal Perimeter Command Plate (PCP) can be flash-printed and deployed to a free 2x2 space within range 5. The PCP is flat, doesn’t obstruct movement, and lasts for the rest of the scene. If you create a new PCP, the old one disintegrates.",
+    "effect": "Ця Плита Контролю Периметру з тяжкого металу (ПКП) може бути флеш-друкована та розгорнута у вільне 2x2 місце в радіусі 5. ПКП є плоскою, не перешкоджає руху, та залишається до кінця сцени. Якщо ви створюєте нову ПКП, попередня знищується.",
     "deployables": [
       {
-        "name": "Perimeter Command Plate",
+        "name": "Плита Контролю Периметру",
         "type": "Deployable",
         "size": 2,
         "hp": 20,
         "evasion": 5,
-        "detail": "The plate activates for a character the first time that character enters its space during a round, or if they end their turn there.<br>Upon printing, choose a setting:<ul><li><b>Repulse:</b> Hostile characters that move onto the PCP must succeed on a Hull save or be pushed 3 spaces in the direction of your choice. If this causes them to collide with an obstruction, they are knocked Prone. Allied characters that enter the space may immediately fly 3 spaces in any direction as a free action.</li><li><b>Attract:</b> Characters that move onto the PCP must succeed on a Hull save or become Immobilized. They can clear Immobilized by successfully repeating the save as a quick action; it is also cleared if the PCP is destroyed."
+        "detail": "Плита активується для персонажа коли вони перший раз заходять на її місце за раунд, або якщо вони закінчують свій хід там.<br>Під час друкування, виберіть варіант:<ul><li><b>Відштовхувати:</b> Ворожі персонажі, що заходять на ПКП повинні пройти контркидок Корпусу або бути перетягнутими на 3 клітинки у вибраному вами напрямку. Якщо вони зіштовхуються з перешкодою, вони стають Збиті з ніг. Союзники, що заходять на плиту можуть одразу пролетіти 3 клітинки в будь-якому напрямку вільною дією.</li><li><b>Притягувати:</b> Персонажі, що заходять на ПКП, мають пройти контркидок Корпусу або стати Знерухомленими. Вони очищують цей ефект, якщо вони вдало проходять повторний контркидок швидкою дією; ефект також зникає, якщо ПКП знищується."
       }
     ],
-    "description": "The Exotic Materials Group developed the Perimeter Command Plate to extend the area of the Black Witch’s zone of control. Utilizing single-pattern flash printers, the Black Witch prints a broad, circular plate seeded with electromagnetic projectors. Although the plates are intended to be disposable, Black Witch pilots often grow attached to their “familiars” and request their flash-printers create personalized plates.",
-    "license_id": "mf_black_witch"
+    "description": "Група екзотичних матеріалів розробила командну пластину периметра, щоб розширити зону контролю Чорної Відьми. Використовуючи одношарові флеш-принтери, Чорна Відьма друкує широку круглу пластину, засіяну електромагнітними проекторами. Хоча пластини призначені для одноразового використання, пілоти Чорної Відьми часто прив'язуються до своїх «знайомих» і просять їхні флеш-принтери створювати персоналізовані пластини.",
+    "license_id": "ua_mf_black_witch"
   },
   {
-    "id": "ms_black_ice_module",
-    "name": "Black ICE Module",
+    "id": "ua_ms_black_ice_module",
+    "name": "Модуль ЧОРНИЙ СНІГ",
     "type": "Tech",
     "sp": 3,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "SSC",
-    "license": "Black Witch",
+    "license": "Чорна Відьма",
     "license_level": 3,
-    "effect": "Tech attacks against you or adjacent allied characters receive +1 difficulty. Each subsequent tech attack against you or an adjacent allied character receives an additional +1 difficulty, to a maximum of +3 difficulty.<br>Your Black ICE definitions roll over – resetting to +1 difficulty – when it would increase to +4 difficulty or at the end of the scene. Allied characters lose this benefit when they break adjacency.",
-    "description": "Black ICE modules are defensive systems packaged standard with the Black Witch fleets used by SSC's own internal security forces. They project a bubble of WHITECELL code that analyzes incoming hostile script and structures inoculants for friendly systems on the fly.",
+    "effect": "Тех.атаки проти вас або сусідніх союзних персонажів отримують +1 Ускладнення. Кожна наступна тех.атака проти вас або сусіднього союзника отримують додатково +1 Ускладнення, до максимуму +3 Ускладнення.<br>Ваш модуль ЧОРНИЙ СНІГ повертається до +1 Ускладнення – коли він би піднявся до +4 Ускладнень або в кінці сцени. Союзники втрачають переваги, коли відходять.",
+    "description": "Модулі Black ICE — це оборонні системи, що входять до стандартної комплектації флотів Чорних Відьом, що використовуються власними силами внутрішньої безпеки SSC. Вони проектують бульбашку коду WHITECELL, яка аналізує вхідний ворожий скрипт і на льоту створює інокулянти для дружніх систем.",
     "counters": [
       {
-        "id": "ctr_black_ice_module",
-        "name": "Black ICE Module",
+        "id": "ua_ctr_black_ice_module",
+        "name": "Модуль ЧОРНИЙ СНІГ",
         "default_value": 1,
         "min": 1,
         "max": 3
       }
     ],
-    "license_id": "mf_black_witch"
+    "license_id": "ua_mf_black_witch"
   },
   {
-    "id": "ms_magnetic_shield",
-    "name": "Magnetic Shield",
+    "id": "ua_ms_magnetic_shield",
+    "name": "Магнітний Щит",
     "type": "Shield",
     "sp": 2,
     "tags": [
@@ -1192,19 +1202,25 @@
       },
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_shield"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "SSC",
-    "license": "Black Witch",
+    "license": "Чорна Відьма",
     "license_level": 3,
     "actions": [
       {
         "activation": "Quick",
-        "detail": "This system creates a line 4 forcefield, 4 spaces high – with at least 1 space adjacent to you – that is an obstruction for mechs and characters made at least partly of metal. It lasts for the rest of the scene and if a new one is placed, the old one deactivates.<br>The forcefield doesn’t block line of sight, but it provides soft cover. Characters gain Resistance to kinetic and explosive damage while benefiting from this cover."
+        "detail": "Ця система створює силове поле Лінія 4, 4 клітинки у висоту – з хоча би 1 клітинкою біля вас – що є перешкодою для мехів та персонажів, що хоча б чистково складаються з металу. Щит існує до кінця сцени, але якщо ви створюєте новий, старий деактивується.<br>Поле не блокує лінію видимості, але дає легке укриття. Персонажі отримують Супротив до Кінетичної шкоди та шкоди Вибухом поки вони отримують це укриття."
       }
     ],
-    "description": "SSC’s magnetic shield takes the same technology as their proprietary magnetic buckler and applies it to a massive field-projection system.",
-    "license_id": "mf_black_witch"
+    "description": "Магнітний щит SSC використовує ту ж технологію, що й їхній запатентований магнітний баклер, і застосовує її до масивної системи проекції поля.",
+    "license_id": "ua_mf_black_witch"
   },
   {
     "id": "ms_high_stress_mag_clamps",

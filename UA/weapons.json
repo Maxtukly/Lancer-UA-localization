@@ -1461,7 +1461,7 @@
   },
   {
     "id": "ua_mw_magnetic_cannon",
-    "name": "Magnetic Cannon",
+    "name": "Магнітна Гармата",
     "mount": "Main",
     "type": "Cannon",
     "damage": [
@@ -1477,11 +1477,11 @@
       }
     ],
     "source": "SSC",
-    "license": "Black Witch",
+    "license": "Чорна Відьма",
     "license_level": 1,
-    "on_hit": "All characters within the affected area must succeed on a Hull save or be pulled 1d3+1 spaces toward you, or as close as possible.",
-    "description": "SSC’s magnetic cannon is a first from the Exotic Materials Group: an aperture-focused electromagnetic projection beam that uses intense pulses of magnetic energy to disrupt and damage hardware. Targets caught in the beam of a magnetic cannon suffer additional damage to their software as massive systemic stress is inflicted on sensitive components.",
-    "license_id": "mf_black_witch"
+    "on_hit": "Всі персонажі в зоні дії мають пройти контркидок Корпусу або бути притягнутими на 1d3+1 клітинок до вас, або максимально близько.",
+    "description": "Магнітна гармата SSC ​​– це перша розробка від Exotic Materials Group: електромагнітний проекційний промінь, сфокусований на апертурі, який використовує інтенсивні імпульси магнітної енергії для порушення роботи та пошкодження апаратного забезпечення. Цілі, що потрапили в промінь магнітної гармати, зазнають додаткової шкоди своєму програмному забезпеченню, оскільки на чутливі компоненти чиниться величезне системне навантаження.",
+    "license_id": "ua_mf_black_witch"
   },
   {
     "id": "ua_mw_vulture_dmr",
