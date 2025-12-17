@@ -1223,88 +1223,97 @@
     "license_id": "ua_mf_black_witch"
   },
   {
-    "id": "ms_high_stress_mag_clamps",
-    "name": "High-Stress Mag Clamps",
+    "id": "ua_ms_high_stress_mag_clamps",
+    "name": "Магнітні Кріплення",
     "sp": 1,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "SSC",
-    "license": "Death’s Head",
+    "license": "Мертва Голова",
     "license_level": 1,
-    "effect": "You treat all solid surfaces as flat ground for the purposes of movement; you can move across them normally instead of climbing, although you begin to fall if you are knocked Prone.",
+    "effect": "Ви рахуєте всі тверді поверхні як пласку землю для руху; ви можете пересуватись ними по звичайному, замість того щор лізти по ним, але ви починаєте падати, якщо вас збивають з ніг.",
     "synergies": [
       {
         "locations": ["move"],
-        "detail": "You treat all solid surfaces as flat ground for the purposes of movement; you can move across them normally instead of climbing, although you begin to fall if you are knocked Prone."
+        "detail": "Ви рахуєте всі тверді поверхні як пласку землю для руху; ви можете пересуватись ними по звичайному, замість того щор лізти по ним, але ви починаєте падати, якщо вас збивають з ніг."
       }
     ],
-    "description": "A simple, reliable set of toggleable mag clamps built into a mech’s locomotive system can vastly increase the tactical possibilities open to its pilot. When switched on, these clamps allow a mech to cling to ferrous surfaces, which is especially useful in low- and zero-gravity environments.",
-    "license_id": "mf_deaths_head"
+    "description": "Простий та надійний набір перемикальних затискачів для магазинів, вбудованих у локомотивну систему меха, може значно розширити тактичні можливості, відкриті для його пілота. Увімкнені ці затискачі дозволяють меху чіплятися за залізні поверхні, що особливо корисно в умовах низької та невагомості.",
+    "license_id": "ua_mf_deaths_head"
   },
   {
-    "id": "ms_tracking_bug",
-    "name": "Tracking Bug",
+    "id": "ua_ms_tracking_bug",
+    "name": "Жучки Трекери",
     "type": "Tech",
     "sp": 2,
     "source": "SSC",
-    "license": "Death’s Head",
+    "license": "Мертва Голова",
     "license_level": 1,
     "actions": [
       {
         "activation": "Quick Tech",
         "tech_attack": true,
-        "detail": "Make a tech attack against a character within Sensors. On a hit, you know their exact location, HP, Structure, and Speed for the duration. They can’t Hide and you ignore their Invisible status. To remove the tracking drone, they must succeed on an Engineering check as a quick action; otherwise it deactivates at the end of the scene."
+        "detail": "Зробіть тех.атаку проти персонажа в межах Радарів. При попаданні, ви знаєте їхню точну локацію, ОЗ, Цілісність, та Швидкість поки жучок причеплений. Вони не можуть Ховатись та ви ігноруєте їх статус Невидимості. Для того, щоб прибрати жучок, вони мають пройти контркидок Інженерії швидкою дією; якщо дрон не зняти, він тримається до кінця сцени."
       }
     ],
-    "description": "Tracking bugs are specialized tracer rounds – essentially, drones too large to be classified as nanites, and far too small to fit the Union-standard parameters of a drone. Fired from dedicated launchers, tracking bugs guide themselves toward their designated target. Following successful penetration of the target, they surreptitiously and continuously feed live data back to their registered user.",
-    "license_id": "mf_deaths_head"
+    "description": "«Жучки-трекери» – це спеціалізовані трасуючі снаряди, по суті, дрони, занадто великі, щоб їх можна було класифікувати як наносистеми, і занадто малі, щоб відповідати стандартним параметрам безпілотників Союзу. Запущені зі спеціальних пускових установок, «жучки-трекери» самостійно спрямовуються до призначеної цілі. Після успішного проникнення в ціль вони непомітно та безперервно передають дані в реальному часі своєму зареєстрованому користувачеві.",
+    "license_id": "ua_mf_deaths_head"
   },
   {
-    "id": "ms_core_siphon",
-    "name": "Core Siphon",
+    "id": "ua_ms_core_siphon",
+    "name": "Сифон Ядра",
     "sp": 2,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "SSC",
-    "license": "Death’s Head",
+    "license": "Мертва Голова",
     "license_level": 2,
     "actions": [
       {
         "activation": "Protocol",
-        "detail": "When you activate this protocol, you gain +1 accuracy on your first attack roll this turn, but receive +1 difficulty on all other attack rolls until the end of the turn."
+        "detail": "Коли ви активуєте цей протокол, ви отримуєте +1 Точність на вашу першу атаку в цьому ході, але отримуєте +1 Ускладнення на всі інші атаки в цьому ході."
       }
     ],
-    "description": "By shunting excess heat to offensive systems, core siphons allow pilots to overclock the targeting, catalytic, and processing capabilities of their weapons. This comes at a cost, however – reliance on overclocking without sufficient cooling can damage systems not built to handle the influx of power.",
-    "license_id": "mf_deaths_head"
+    "description": "Відводячи надлишкове тепло до наступальних систем, сифони ядра дозволяють пілотам розганяти можливості прицілювання, каталітичного та обробного контролю своєї зброї. Однак це має свою ціну – залежність від розгону без достатнього охолодження може пошкодити системи, не призначені для обробки надлишку енергії.",
+    "license_id": "ua_mf_deaths_head"
   },
   {
-    "id": "ms_kinetic_compensator",
-    "name": "Kinetic Compensator",
+    "id": "ua_ms_kinetic_compensator",
+    "name": "Кінетичний Компенсатор",
     "sp": 2,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "SSC",
-    "license": "Death’s Head",
+    "license": "Мертва Голова",
     "license_level": 3,
-    "effect": "When you miss with a ranged attack roll, your next ranged attack roll gains +1 accuracy.",
+    "effect": "Коли ви промахуєтесь дальньою атакою, ваша наступна дальня атака отримує +1 Точність.",
     "synergies": [
       {
         "locations": ["weapon"],
         "weapon_types": ["Rifle", "Cannon", "Launcher", "CQB", "Nexus"],
-        "detail": "When you miss with a ranged attack roll, your next ranged attack roll gains +1 accuracy."
+        "detail": "Коли ви промахуєтесь дальньою атакою, ваша наступна дальня атака отримує +1 Точність."
       }
     ],
-    "description": "Kinetic compensators are popular enhancements, providing a subsurface framework of electronically modulated gyroscopes and hydraulic compensators that work in concert to absorb and disperse recoil caused by firing heavy weapons.",
-    "license_id": "mf_deaths_head"
+    "description": "Кінетичні компенсатори є популярними вдосконаленнями, що забезпечують підповерхневу основу з електронно-модульованих гіроскопів та гідравлічних компенсаторів, які працюють разом, щоб поглинати та розсіювати віддачу, спричинену стрільбою з важкої зброї.",
+    "license_id": "ua_mf_deaths_head"
   },
   {
     "id": "ua_ms_neurospike",
@@ -1434,8 +1443,8 @@
     "license_id": "ua_mf_dusk_wing"
   },
   {
-    "id": "ms_flash_charges",
-    "name": "Flash Charges",
+    "id": "ua_ms_flash_charges",
+    "name": "Світлові Заряди",
     "type": "Deployable",
     "sp": 2,
     "tags": [
@@ -1448,14 +1457,24 @@
       },
       {
         "id": "tg_grenade"
+      },
+      {
+        "id": "ua_tg_limited",
+        "val": 2
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_grenade"
       }
     ],
     "source": "SSC",
-    "license": "Metalmark",
+    "license": "Люцин",
     "license_level": 1,
     "actions": [
       {
-        "name": "Flash Grenade",
+        "name": "Світлова Граната",
         "range": [
           {
             "type": "Range",
@@ -1466,12 +1485,12 @@
             "val": 3
           }
         ],
-        "detail": "Throw a Flash Grenade within Range 5. Until the end of your next turn, this grenade creates a Blast 3 zone of blinding light and sparks. While characters other than you are at least partly inside the area, they can’t draw line of sight out of the area. Characters fully outside of the area or that exit the area are unaffected unless they move into it."
+        "detail": "Ви кидаєте Світлову Гранату в точку в радіусі 5. До кінця вашого наступного ходу, ця граната створює зону сліпучого світла Спалах 3. Поки персонажі окрім вас хоча б частково в зоні, вони не можуть провести лінію видимості поза зону. Персонажі поза зоною або ті що вийшли не попадають під ефект, хіба що вони зайдуть в зону."
       }
     ],
     "deployables": [
       {
-        "name": "Flash Mine",
+        "name": "Світлова Міна",
         "type": "Mine",
         "range": [
           {
@@ -1479,37 +1498,40 @@
             "val": 1
           }
         ],
-        "detail": "This mine detonates in a Burst 1 area when a character moves adjacent to or over it. Characters within the affected area must succeed on an Agility save or they only have line of sight to adjacent spaces until the end of their next turn."
+        "detail": "Ця міна детонує в області Спалах 1 коли персонаж проходить біля неї або по міні. Персонажі в зоні дії мабть пройти контркидок Спритності або вони можуть проводити лінію зору тільки до сусідніх клітинок до кінця їх наступного ходу."
       }
     ],
-    "description": "Produced by Smith-Shimano’s BELLA CIAO workshop, Flash Charges are popular advantage multipliers, their flash bright enough to destabilize visible-light optics, laser communications, and infra-red sensor suites.",
-    "license_id": "mf_metalmark"
+    "description": "Вироблені в майстерні BELLA CIAO компанії Smith-Shimano, заряди Flash Charges є популярними мультиплікаторами переваги, їхній спалах достатньо яскравий, щоб дестабілізувати оптику видимого світла, лазерний зв'язок та інфрачервоні сенсорні системи.",
+    "license_id": "ua_mf_metalmark"
   },
   {
-    "id": "ms_reactive_weave",
-    "name": "Reactive Weave",
+    "id": "ua_ms_reactive_weave",
+    "name": "Реактивне Покриття",
     "sp": 1,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "SSC",
-    "license": "Metalmark",
+    "license": "Люцин",
     "license_level": 1,
-    "effect": "When you Brace, you become Invisible until the end of your next turn and may immediately move spaces equal to your Speed.",
+    "effect": "Коли ви Блокуєте, ви стаєте Невидимими до кінця вашого наступного ходу іможете одразу пересунутись на кількість клітинок, що дорівнює вашій Швидкості.",
     "synergies": [
       {
         "locations": ["Brace"],
-        "detail": "When you Brace, you become Invisible until the end of your next turn and may immediately move spaces equal to your Speed."
+        "detail": "Коли ви Блокуєте, ви стаєте Невидимими до кінця вашого наступного ходу іможете одразу пересунутись на кількість клітинок, що дорівнює вашій Швидкості."
       }
     ],
-    "description": "Composed of woven covers for critical joints and systems, reactive weave not only protects these sensitive components from fouling and poor weather, but provides a surface for the application of SSC’s unique loomware technology. Reactive weave is powered, making it capable of free-flexing to augment mobility and reduce the stress placed on a mech’s joints.",
-    "license_id": "mf_metalmark"
+    "description": "Реактивне плетіння, що складається з тканих покриттів для критично важливих з'єднань та систем, не лише захищає ці чутливі компоненти від забруднення та негоди, але й забезпечує поверхню для застосування унікальної технології лоомвару SSC. Реактивне плетіння має міцну основу, що дозволяє йому вільно згинатися, збільшуючи рухливість та зменшуючи навантаження на суглоби меха.",
+    "license_id": "ua_mf_metalmark"
   },
   {
-    "id": "ms_active_camouflage",
-    "name": "Active Camouflage",
+    "id": "ua_ms_active_camouflage",
+    "name": "Активний Камуфляж",
     "sp": 3,
     "tags": [
       {
@@ -1518,44 +1540,54 @@
       {
         "id": "tg_heat_self",
         "val": 2
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 2
       }
     ],
     "source": "SSC",
-    "license": "Metalmark",
+    "license": "Люцин",
     "license_level": 3,
     "actions": [
       {
         "activation": "Protocol",
-        "detail": "You become Invisible until you take damage, or until the end of your next turn."
+        "detail": "Ви стаєте Невидимими доти, поки не отримуєте шкоду, або до кінця вашого наступного ходу."
       }
     ],
-    "description": "Active camouflage is the pinnacle of counter-optic defense systems. Active camouflage systems continuously interpret incoming visible-light data, allowing them to project light-bending fields around their user and effectively hiding them in plain sight.",
-    "license_id": "mf_metalmark"
+    "description": "Активний камуфляж – це вершина контроптичних систем захисту. Системи активного камуфляжу безперервно інтерпретують дані видимого світла, що надходять, що дозволяють їм проектувати поля світловикривлення навколо користувача та ефективно приховувати його на видноті.",
+    "license_id": "ua_mf_metalmark"
   },
   {
-    "id": "ms_javelin_rockets",
-    "name": "Javelin Rockets",
+    "id": "ua_ms_javelin_rockets",
+    "name": "Ракети ДЖАВЕЛІН",
     "sp": 2,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "SSC",
-    "license": "Monarch",
+    "license": "Монарх",
     "license_level": 1,
     "actions": [
       {
         "activation": "Quick",
-        "detail": "Choose 3 free spaces within range 15 and line of sight that aren’t adjacent to each other. All characters know which spaces you have chosen. You fire a volley of auto-targeting rockets into the air: until the start of your next turn, when a character moves into or passes above a chosen space – no more than 10 spaces up – they are hit by a rocket, taking 3 kinetic damage. Each space can be triggered once and then the effect disappears on that space."
+        "detail": "Виберіть 3 не сусідні клітинки в радіусі 15 та в лінії видимості. Всі персонажі знають, які клітинки були вибрані. Ви випускаєте залп самонавідних ракет: до початку вашого наступного ходу, коли персонаж заходить на вибрану клітинку, або проходить над нею – не більше 10 клітинок зверху – по ним попадає ракета, і вони отримують 3 Кінетичної шкоди. Кожна клітинка може бути активована лише раз і тоді ефект пропадає в тій клітинці."
       }
     ],
-    "description": "“Pralaya was the name of your mother. She who would see the dawn-at-the-end. Her beauty was terrible, and her wrath, and I see it in all of you. My sons, when you hear the sound of thunder – that is your mother’s voice, and the rain of missiles her gift.” — “Notes for Young John”, Ministrations of the Master Teacher",
-    "license_id": "mf_monarch"
+    "description": "«Пралайя — ім'я вашої матері. Тієї, яка побачить світанок наприкінці. Її краса була жахливою, і її гнів, і я бачу це в кожному з вас. Сини мої, коли ви почуєте звук грому — це голос вашої матері, а дощ ракет — її дар». — «Нотатки для юного Джона», Служіння Майстра-Вчителя",
+    "license_id": "ua_mf_monarch"
   },
   {
-    "id": "ms_tlaloc_class_nhp",
-    "name": "TLALOC-Class NHP",
+    "id": "ua_ms_tlaloc_class_nhp",
+    "name": "НЛП Класу ТЛАЛОК",
     "type": "AI",
     "sp": 3,
     "tags": [
@@ -1568,21 +1600,31 @@
       {
         "id": "tg_heat_self",
         "val": 2
+      },
+      {
+        "id": "ua_tg_ai"
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 2
       }
     ],
     "source": "SSC",
-    "license": "Monarch",
+    "license": "Монарх",
     "license_level": 3,
-    "effect": "Your mech gains the AI tag and the TLALOC Protocol.",
+    "effect": "Ваш мех отримує тег ШІ та протокол ТЛАЛОК.",
     "actions": [
       {
-        "name": "TLALOC Protocol",
+        "name": "Протокол ТЛАЛОК",
         "activation": "Protocol",
-        "detail": "Your NHP can rapidly fire and retarget your weapons – far faster than thought. You become Immobilized until the start of your next turn; however, during this time, you may reroll each missed melee or ranged attack roll once, choosing a new target within the attack’s Range. If the attack was part of an area of effect, it must target a character in the same area. Any given target can't be hit more than once as part of the same action."
+        "detail": "Ваш НЛП може блискавично стріляти та перенацілювати зброю – набагато швидше ніж припускалось. Ви стаєте Знерухомленими до початку вашого наступного ходу; проте, під час цього, ви можете перекидувати кожну невдалу атаку ближньою або дальньою зброєю, вибираючи нову ціль в межах Дальності. Якщо атака була частиною зони дії, це має бути персонажі в цій же зоні дії. По будь-якій цілі можна попасти лише раз однією дією."
       }
     ],
-    "description": "TLALOC-Class NHPs provide advanced multi-system targeting and co-pilot functions, taking over subroutine control to ensure persistent lock-on and engagement. With TLALOC installed and operational, a pilot can trust that their back is always covered, and every possible advantage exploited.<br>TLALOC clones are often stereotyped as hasty and impetuous, and they are well-known for having superiority complexes. Despite this, they are some of the most stable NHP clones. Leading subjectivity theorists suggest that the wide portfolio of control and sense of domination given to TLALOC units encourages a sense of contentment with their work and subjectivity parameters – as a result, they have a much longer cascade window. Thus far, this theory is consistently reproducible across all TLALOC units, although there is no similar correlation among other mil-spec NHP lines.",
-    "license_id": "mf_monarch"
+    "description": "NHP-класу TLALOC забезпечують розширені функції багатосистемного наведення та другого пілота, беручи на себе керування підпрограмами для забезпечення постійного захоплення та зачеплення. З встановленим та працездатним TLALOC пілот може бути впевнений, що його спина завжди під прикриттям, а кожна можлива перевага використана.<br>Клони TLALOC часто стереотипно сприймаються як поспішні та імпульсивні, і вони добре відомі своїми комплексами переваги. Незважаючи на це, вони є одними з найстабільніших клонів NHP. Провідні теоретики суб'єктивності припускають, що широкий портфель контролю та відчуття домінування, надані підрозділам TLALOC, заохочує почуття задоволення їхньою роботою та параметрами суб'єктивності – в результаті вони мають набагато довше каскадне вікно. Поки що ця теорія послідовно відтворюється для всіх підрозділів TLALOC, хоча подібної кореляції серед інших лінійок NHP військової специфікації немає.",
+    "license_id": "ua_mf_monarch"
   },
   {
     "id": "ms_hunter_logic_suite",

@@ -1485,7 +1485,7 @@
   },
   {
     "id": "ua_mw_vulture_dmr",
-    "name": "Vulture DMR",
+    "name": "ПСГ ГРИФ",
     "mount": "Main",
     "type": "Rifle",
     "damage": [
@@ -1510,17 +1510,27 @@
       {
         "id": "tg_heat_self",
         "val": 1
+      },
+      {
+        "id": "ua_tg_accurate"
+      },
+      {
+        "id": "ua_tg_overkill"
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 1
       }
     ],
     "source": "SSC",
-    "license": "Death’s Head",
+    "license": "Мертва Голова",
     "license_level": 2,
-    "description": "The Vulture Designated Marksman Rifle (DMR) is SSC’s core battle rifle. Reliable, available in dozens of configurations and calibers, and fed by box, drum, or belt, the Vulture is a popular armament across a wide range of mechs.",
-    "license_id": "mf_deaths_head"
+    "description": "Гвинтівка Vulture Designated Marksman Rifle (DMR) – це основна бойова гвинтівка SSC. Надійна, доступна в десятках конфігурацій та калібрів, з коробчастим, барабанним або стрічковим живленням, Vulture є популярним озброєнням для широкого спектру механічних пристроїв.",
+    "license_id": "ua_mf_deaths_head"
   },
   {
     "id": "ua_mw_railgun",
-    "name": "Railgun",
+    "name": "Рельстрон",
     "mount": "Heavy",
     "type": "Rifle",
     "damage": [
@@ -1545,13 +1555,23 @@
       {
         "id": "tg_heat_self",
         "val": 2
+      },
+      {
+        "id": "ua_tg_ap"
+      },
+      {
+        "id": "ua_tg_ordnance"
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 2
       }
     ],
     "source": "SSC",
-    "license": "Death’s Head",
+    "license": "Мертва Голова",
     "license_level": 3,
-    "description": "Railguns are simple, elegant weapons. With magnetically accelerated projectiles and no moving parts, they are effective in any theater and entirely self-contained within disposable units. This efficacy comes at a cost: railguns have massive power draw, making it necessary for wielders to carry core-charged auxiliary power translation packs.",
-    "license_id": "mf_deaths_head"
+    "description": "Рейкоган — це проста та елегантна зброя. Завдяки магнітно прискореним снарядам та відсутності рухомих частин, вони ефективні в будь-якому театрі бойових дій і повністю автономні в одноразових установках. Ця ефективність має свою ціну: рейкоган має величезне енергоспоживання, що робить необхідним для їхніх власників носити з собою допоміжні зарядні блоки живлення.",
+    "license_id": "ua_mf_deaths_head"
   },
   {
     "id": "ua_mw_veil_rifle",
@@ -1629,7 +1649,7 @@
   },
   {
     "id": "ua_mw_rail_rifle",
-    "name": "Rail Rifle",
+    "name": "Рейкова Гвинтівка",
     "mount": "Main",
     "type": "Rifle",
     "damage": [
@@ -1648,17 +1668,21 @@
       {
         "id": "tg_heat_self",
         "val": 1
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 1
       }
     ],
     "source": "SSC",
-    "license": "Metalmark",
+    "license": "Люцин",
     "license_level": 2,
-    "description": "Rail rifles are popular weapons for use in all theaters, but they are the only choice for pilots operating in atmospheres made up of highly combustible gases. They use a line of cascading electromagnets to accelerate small projectiles at tremendous speeds, firing without the need for combustion.<br>Like other rail weapons, rail rifles are quiet in comparison to their traditional counterparts, although massive power requirements make it difficult to mask their energy signatures.",
-    "license_id": "mf_metalmark"
+    "description": "Рейкові гвинтівки є популярною зброєю для використання на всіх театрах військових дій, але вони є єдиним вибором для пілотів, що працюють в атмосфері, що складається з легкозаймистих газів. Вони використовують лінію каскадних електромагнітів для прискорення малих снарядів з величезною швидкістю, стріляючи без необхідності горіння.<br>Як і інша рейкова зброя, рейкові гвинтівки тихі порівняно з їхніми традиційними аналогами, хоча величезні вимоги до потужності ускладнюють маскування їхніх енергетичних сигнатур.",
+    "license_id": "ua_mf_metalmark"
   },
   {
     "id": "ua_mw_shock_knife",
-    "name": "Shock Knife",
+    "name": "Шоковий Ніж",
     "mount": "Auxiliary",
     "type": "Melee",
     "damage": [
@@ -1685,17 +1709,25 @@
       {
         "id": "tg_heat_self",
         "val": 1
+      },
+      {
+        "id": "ua_tg_thrown",
+        "val": 5
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 1
       }
     ],
     "source": "SSC",
-    "license": "Metalmark",
+    "license": "Люцин",
     "license_level": 2,
-    "description": "Shock knives are short, powered blades designed for integration with Shock Wreaths, a popular post-fab modification. The knives are custom-sculpted by SSC’s Terashima artisan enclave, each one bearing the unique hash-stamp of its designer. Part of SSC’s LUX-Iconic line – a civilian-accessible track of the BELLA CIAO line – each shock knife print code allows only a single use. If lost, pilots must submit an apology and request in writing explaining the circumstances of the loss in order to receive another code.",
-    "license_id": "mf_metalmark"
+    "description": "Шокові ножі — це короткі, потужні леза, призначені для інтеграції з Шоковими вінками, популярною модифікацією, що виготовляється після виробництва. Ножі виготовляються на замовлення в анклаві ремісників SSC у Терасімі, і кожен з них має унікальний хештег-штамп свого дизайнера. В рамках лінійки LUX-Iconic від SSC — доступної для цивільних осіб лінійки BELLA CIAO — кожен код друку на шоковому ножі дозволяє лише одноразове використання. У разі втрати пілоти повинні надати вибачення та письмовий запит, пояснюючи обставини втрати, щоб отримати інший код.",
+    "license_id": "ua_mf_metalmark"
   },
   {
     "id": "ua_mw_sharanga_missiles",
-    "name": "Sharanga Missiles",
+    "name": "Ракети ШАРАНГА",
     "mount": "Main",
     "type": "Launcher",
     "damage": [
@@ -1713,18 +1745,21 @@
     "tags": [
       {
         "id": "tg_arcing"
+      },
+      {
+        "id": "ua_tg_arcing"
       }
     ],
     "source": "SSC",
-    "license": "Monarch",
+    "license": "Монарх",
     "license_level": 1,
-    "effect": "This weapon can attack two targets at a time.",
-    "description": "“It was a duel. This is why they were made: to duel, and in that combat, to shake the pillars of the universe.” — “Notes for Young John”,  Ministrations of the Master Teacher",
-    "license_id": "mf_monarch"
+    "effect": "Ця зброя може атакувати дві цілі за раз.",
+    "description": "«Це була дуель. Ось чому їх створили: для дуелі, і в цій битві похитнути стовпи всесвіту». — «Нотатки для юного Джона», Служіння Майстра-Вчителя",
+    "license_id": "ua_mf_monarch"
   },
   {
     "id": "ua_mw_gandiva_missiles",
-    "name": "Gandiva Missiles",
+    "name": "Ракети ҐАНДІВА",
     "mount": "Heavy",
     "type": "Launcher",
     "damage": [
@@ -1748,18 +1783,27 @@
       },
       {
         "id": "tg_smart"
+      },
+      {
+        "id": "ua_tg_accurate"
+      },
+      {
+        "id": "ua_tg_seeking"
+      },
+      {
+        "id": "ua_tg_smart"
       }
     ],
     "source": "SSC",
-    "license": "Monarch",
+    "license": "Монарх",
     "license_level": 2,
-    "description": "Gandiva missiles are a reliable mainstay from Smith-Shimano’s BELLA CIAO line. Like the heavier Pinaka, the Gandiva is equipped with jet-assisted midflight repositioning systems, enhancing target navigation in rapidly changing battlefield environments. The Gandiva’s delivery platform is administered by a hivemind COMP/CON drone AI, giving it the capacity to learn from each right-of-launch experience.",
+    "description": "Ракети Gandiva є надійним основою лінійки BELLA CIAO від Smith-Shimano. Як і важча Pinaka, Gandiva оснащена системами перепозиціонування в середині польоту за допомогою реактивного двигуна, що покращує навігацію по цілях у швидкозмінних умовах бою. Платформа доставки Gandiva управляється штучним інтелектом COMP/CON безпілотника, що дає їй можливість навчатися на кожному етапі запуску.",
     "sp": 1,
-    "license_id": "mf_monarch"
+    "license_id": "ua_mf_monarch"
   },
   {
     "id": "ua_mw_pinaka_missiles",
-    "name": "Pinaka Missiles",
+    "name": "Ракети ПІНАКА",
     "mount": "Superheavy",
     "type": "Launcher",
     "damage": [
@@ -1785,14 +1829,21 @@
       {
         "id": "tg_heat_self",
         "val": 2
+      },
+      {
+        "id": "ua_tg_arcing"
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 2
       }
     ],
     "source": "SSC",
-    "license": "Monarch",
+    "license": "Монарх",
     "license_level": 3,
-    "effect": "Attacks with this weapon create up to two blast 1 areas, which cannot overlap.<br>You may also delay the impact of attacks made with this weapon. Choose the target area(s), which become visible to all characters: the missiles land at the end of the next round, after all characters have acted, and deal 3d6 explosive damage instead of 2d6, but you become Slowed until the end of your next turn.",
-    "description": "Pinaka missiles are massive, two-stage missiles typically mounted along a mech’s spine or carried, disassembled, to be launched from a brachial mount. The Pinaka was originally adapted from ship-to-ship missiles; as such, their second stage uses jet-assist repositioning for midflight orientation.",
-    "license_id": "mf_monarch"
+    "effect": "Атаки цієюзброєю створюють дві зони Спалах 1, що не можуть пересікатись.<br>Ви також можете відкласти атаки цією зброєю. Виберіть зону(зони) дії, вонистають відомі всім персонажам: ракети приземляються в кінці наступного раунду, після того як всі персонажі походили, і наносять 3к6 шкоди Вибухом замість 2к6, проти ви стаєте Сповільненими до кінця вашого наступного ходу.",
+    "description": "Ракети «Пінака» — це масивні двоступеневі ракети, які зазвичай монтуються вздовж хребта меха або переносяться в розібраному вигляді для запуску з плечової кріплення. «Пінака» спочатку була адаптована з ракет класу «корабель-корабель»; таким чином, їх другий ступінь використовує реактивну допомогу для переміщення в польоті.",
+    "license_id": "ua_mf_monarch"
   },
   {
     "id": "ua_mw_fold_knife",

@@ -85,38 +85,41 @@
   },
   {
     "id": "ua_wm_shock_wreath",
-    "name": "Shock Wreath",
+    "name": "Шокова Аура",
     "sp": 2,
     "allowed_types": ["Melee"],
     "source": "SSC",
-    "license": "Metalmark",
+    "license": "Люцин",
     "license_level": 3,
-    "effect": "In addition to its usual damage, 1/round you may activate the wreath as a quick action when you hit a character with the weapon this mod is applied to to cause it to take 1d6 burn. If it already is suffering from burn, it can additionally only draw line of sight to adjacent spaces until the end of its next turn.",
+    "effect": "В додачу до звичайної шкоди, 1/раунд ви можете швидкою дією активувати ауру, коли ви попадаєте зброєю, що має цю модифікацію, наносячи 1к6 Полум'я. Якщо ціль уже має Полум'я, вони також можуть проводити лінію видимості лише в сусідні клітинки до кінця їх наступного ходу.",
     "actions": [
       {
         "name": "Activate Shock Wreath",
         "activation": "Quick",
-        "detail": "1/round you may activate your equipped Shock Wreath as a quick action when you hit a character with the weapon it is applied to to cause it to take 1d6 burn. If it already is suffering from burn, it can additionally only draw line of sight to adjacent spaces until the end of its next turn."
+        "detail": "1/раунд ви можете швидкою дією активувати ауру, коли ви попадаєте зброєю, що має цю модифікацію, наносячи 1к6 Полум'я. Якщо ціль уже має Полум'я, вони також можуть проводити лінію видимості лише в сусідні клітинки до кінця їх наступного ходу."
       }
     ],
-    "description": "A post-fab modification popular among melee combat specialists, Shock Wreathes integrate a bundle of conductive filaments within the blade, point, tip, or surface of a close combat weapon. Paired with a power source – typically in the hilt or lower half of a weapon, but sometimes external – Shock Wreathes give kinetic weapons a thermal edge and a distinctive visual marker: fine lines of white-hot light like filigree, shrouding the modified weapon in shimmering heat.",
+    "description": "Постфабрична модифікація, популярна серед фахівців з рукопашного бою, Шокові Вінки інтегрують пучок струмопровідних ниток у лезо, вістря, кінчик або поверхню зброї ближнього бою. У поєднанні з джерелом живлення – зазвичай у рукояті або нижній половині зброї, але іноді зовнішньому – Шокові Вінки надають кінетичній зброї теплову перевагу та характерний візуальний маркер: тонкі лінії розпеченого білого світла, схожі на філігран, що огортають модифіковану зброю мерехтливим теплом.",
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
-    "license_id": "mf_metalmark"
+    "license_id": "ua_mf_metalmark"
   },
   {
     "id": "ua_wm_stabilizer_mod",
-    "name": "Stabilizer Mod",
+    "name": "Стабілізатори",
     "sp": 2,
     "allowed_types": ["Launcher", "Cannon"],
     "source": "SSC",
-    "license": "Monarch",
+    "license": "Монарх",
     "license_level": 2,
-    "effect": "the weapon this mod is applied to gains +5 range and the Ordnance tag.",
-    "description": "Stabilizer mods enhance physical mounts and targeting software, ensuring weapons remain level, steady, and at an appropriate angle regardless of terrain or pilot maneuvers.",
+    "effect": "Збро з цією модифікацією отримує +5 Дальності та тег Артилерійська.",
+    "description": "Модифікації стабілізатора покращують фізичні кріплення та програмне забезпечення для прицілювання, забезпечуючи рівність, стійкість та відповідність зброї куту незалежно від місцевості чи маневрів пілота.",
     "added_range": [
       {
         "type": "Range",
@@ -126,9 +129,12 @@
     "added_tags": [
       {
         "id": "tg_ordnance"
+      },
+      {
+        "id": "ua_tg_ordnance"
       }
     ],
-    "license_id": "mf_monarch"
+    "license_id": "ua_mf_monarch"
   },
   {
     "id": "ua_wm_nanocomposite_adaptation",
