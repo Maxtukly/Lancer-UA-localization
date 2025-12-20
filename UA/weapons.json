@@ -1847,7 +1847,7 @@
   },
   {
     "id": "ua_mw_fold_knife",
-    "name": "Fold Knife",
+    "name": "Складний Ніж",
     "mount": "Auxiliary",
     "type": "Melee",
     "damage": [
@@ -1865,18 +1865,21 @@
     "tags": [
       {
         "id": "tg_accurate"
+      },
+      {
+        "id": "ua_tg_accurate"
       }
     ],
     "source": "SSC",
-    "license": "Mourning Cloak",
+    "license": "Жалібниця",
     "license_level": 1,
-    "on_crit": "You may teleport 2 spaces in any direction after the attack resolves.",
-    "description": ">//[Am I alone here?]<br>>//[[No. There is only an absence of you. It is very busy here, but you cannot see it]]<br>— DHIYED fragment tablet 1.3",
-    "license_id": "mf_mourning_cloak"
+    "on_crit": "Ви можете телепортуватись на 2 клітинки в будь-якому напрямку після атаки.",
+    "description": ">//[Чи я тут один?]<br>>//[[Ні. Є лише твоя відсутність. Тут дуже метушливо, але ти цього не можеш побачити]]<br>— Фрагмент DHIYED, табличка 1.3",
+    "license_id": "ua_mf_mourning_cloak"
   },
   {
     "id": "ua_mw_vijaya_rockets",
-    "name": "Vijaya Rockets",
+    "name": "Ракети ВІДЖАЯ",
     "mount": "Auxiliary",
     "type": "Launcher",
     "damage": [
@@ -1894,17 +1897,20 @@
     "tags": [
       {
         "id": "tg_accurate"
+      },
+      {
+        "id": "ua_tg_accurate"
       }
     ],
     "source": "SSC",
-    "license": "Mourning Cloak",
+    "license": "Жалібниця",
     "license_level": 1,
-    "description": "Intended for use as force multipliers in close-range engagements, Vijaya rockets are miniaturized rockets launched from a drum-fed launcher. On detonation, the rockets’ shaped charges project the blast forward, away from the user.",
-    "license_id": "mf_mourning_cloak"
+    "description": "Призначені для використання як мультиплікатори сили в ближніх боях, ракети Vijaya — це мініатюрні ракети, що запускаються з барабанної пускової установки. Під час детонації кумулятивні заряди ракет викидають вибухову хвилю вперед, від користувача.",
+    "license_id": "ua_mf_mourning_cloak"
   },
   {
     "id": "ua_mw_variable_sword",
-    "name": "Variable Sword",
+    "name": "Змінний Меч",
     "mount": "Main",
     "type": "Melee",
     "damage": [
@@ -1922,18 +1928,21 @@
     "tags": [
       {
         "id": "tg_accurate"
+      },
+      {
+        "id": "ua_tg_accurate"
       }
     ],
     "source": "SSC",
-    "license": "Mourning Cloak",
+    "license": "Жалібниця",
     "license_level": 3,
-    "on_crit": "Deal +1d6 bonus damage.",
-    "description": "The variable sword is a Smith-Shimano hallmark: a length of razor-sharp molecular wire attached to a handle and locked in place by a magnetic field, variable swords are invisible to the naked eye until they cut into their target. Designed in the early days of interstellar travel, variable swords were meant to allow for the precise gathering of samples, while also reducing the overall burden on a mech’s core.",
-    "license_id": "mf_mourning_cloak"
+    "on_crit": "Наносить +1к6 бонусної шкоди.",
+    "description": "Змінний меч – візитна картка Smith-Shimano: відрізок гострого, як бритва, молекулярного дроту, прикріпленого до ручки та зафіксованого магнітним полем, змінні мечі невидимі неозброєним оком, доки не вріжуться в ціль. Розроблені на початку міжзоряних подорожей, змінні мечі мали забезпечити точний збір зразків, а також зменшити загальне навантаження на ядро ​​меха.",
+    "license_id": "ua_mf_mourning_cloak"
   },
   {
     "id": "ua_mw_oracle_lmg_i",
-    "name": "Oracle LMG-I",
+    "name": "ЛК-1 ОРАКЛ",
     "mount": "Auxiliary",
     "type": "Rifle",
     "damage": [
@@ -1954,14 +1963,20 @@
       },
       {
         "id": "tg_arcing"
+      },
+      {
+        "id": "ua_tg_accurate"
+      },
+      {
+        "id": "ua_tg_arcing"
       }
     ],
     "source": "SSC",
-    "license": "Swallowtail",
+    "license": "Махаон",
     "license_level": 2,
-    "description": "The Oracle Indirect Light Machine Gun (designated O/LMG-I) packs a subsentient, high-volume DOWNPOUR static quad-barrel system into a single cylinder typically installed on the dorsal panel of a chassis. Paired with a firing system, the Oracle is capable of directing persistent defilade-ignorant kinetic fire at targets.",
+    "description": "Ручний кулемет Oracle Indirect (позначений як O/LMG-I) містить підсвідому статичну чотириствольну систему DOWNPOUR великого об'єму в одному циліндрі, який зазвичай встановлюється на задній панелі шасі. У поєднанні з системою стрільби Oracle здатний вести постійний кінетичний вогонь по цілях, не враховуючи дефілад.",
     "sp": 1,
-    "license_id": "mf_swallowtail"
+    "license_id": "ua_mf_swallowtail"
   },
   {
     "id": "ua_mw_nanobot_whip",

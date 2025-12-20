@@ -1627,151 +1627,166 @@
     "license_id": "ua_mf_monarch"
   },
   {
-    "id": "ms_hunter_logic_suite",
-    "name": "Hunter Logic Suite",
+    "id": "ua_ms_hunter_logic_suite",
+    "name": "Логічний Набір МИСЛИВЕЦЬ",
     "type": "Tech",
     "sp": 2,
     "tags": [
       {
         "id": "tg_unique"
-      }
-    ],
-    "source": "SSC",
-    "license": "Mourning Cloak",
-    "license_level": 2,
-    "actions": [
-      {
-        "name": "Stalk Prey",
-        "activation": "Invade",
-        "detail": "You infect the target with a viral logic that wipes your image from their sensors. They treat you as Invisible until you next take damage from them. This can only affect one target at a time."
       },
       {
-        "name": "Terrify",
-        "activation": "Invade",
-        "detail": "You infect the target with a viral logic that makes your mech appear horrifying. Until the end of their next turn, they become Impaired and cannot make any voluntary movements that bring them closer to you."
-      }
-    ],
-    "description": "Built from interpreted strands of DHIYED paracode, SSC’s Hunter Logic is an agile computational memetic: a dual synthetic/VLS-vector systemic weapon capable of interfering with both a target’s computer and its crew.",
-    "license_id": "mf_mourning_cloak"
-  },
-  {
-    "id": "ms_singularity_motivator",
-    "name": "Singularity Motivator",
-    "sp": 2,
-    "tags": [
-      {
-        "id": "tg_unique"
+        "id": "ua_tg_unique"
       }
     ],
     "source": "SSC",
-    "license": "Mourning Cloak",
+    "license": "Жалібниця",
     "license_level": 2,
     "actions": [
       {
-        "name": "Exposed Singularity",
-        "activation": "Reaction",
-        "frequency": "1/round",
-        "trigger": "Your mech takes damage.",
-        "detail": "You may immediately teleport to a free space within 1d6 spaces."
+        "name": "Підкрастись",
+        "activation": "Invade",
+        "detail": "Ви заражаєте ціль вірусною логікою, що стирає ваше зображення з їх сенсорів. Вони рахують вас Невидимими, поки ви не отримаєте шкоду від них. Цей ефект може діяти лише на одну ціль за раз."
+      },
+      {
+        "name": "Налякати",
+        "activation": "Invade",
+        "detail": "Ви заражаєте ціль вірусною логікою, що змушує сприймати вас страшними. До кінця наступного ходу цілі, вони стають Ослабленими і не можуть робити добровільно рухів, що перемістять їх ближче до вас."
       }
     ],
-    "description": "This unique gravitic power plant was first developed by SSC’s Exotic Materials Group for the first-generation Mourning Cloak. For subsequent models, engineers devised a system that allows pilots to – for a moment – open the grav containment system’s aperture, exposing a slice of naked singularity to realspace.<br>A naked singularity is difficult to perceive for both organics and synthetics, being similar to the heart of a black hole. The sudden exposure essentially removes the mech and its pilot from realtime. The user experiences around 10 seconds of subjective time – a brief window, in which they can act independently of local realtime.<br>SSC recommends against abuse of this system, as the effects of long-term exposure to local sidereal time are still unknown.",
-    "license_id": "mf_mourning_cloak"
+    "description": "Побудована на основі інтерпретованих ниток паракоду DHIYED, Hunter Logic від SSC — це гнучкий обчислювальний меметик: подвійна синтетична/VLS-векторна системна зброя, здатна перешкоджати як комп'ютеру цілі, так і її екіпажу.",
+    "license_id": "ua_mf_mourning_cloak"
   },
   {
-    "id": "ms_fade_cloak",
-    "name": "FADE Cloak",
+    "id": "ua_ms_singularity_motivator",
+    "name": "Мотиватор Сингулярності",
     "sp": 2,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "SSC",
-    "license": "Mourning Cloak",
+    "license": "Жалібниця",
+    "license_level": 2,
+    "actions": [
+      {
+        "name": "Відкрита Сингулярність",
+        "activation": "Reaction",
+        "frequency": "1/round",
+        "trigger": "Ваш мех отримує шкоду.",
+        "detail": "Ви можете одразу телепортуватись в вільне місце в радіусі 1к6."
+      }
+    ],
+    "description": "Цю унікальну гравітаційну електростанцію вперше розробила група екзотичних матеріалів SSC для першого покоління Плаща Жалоби. Для наступних моделей інженери розробили систему, яка дозволяє пілотам на мить відкрити отвір системи гравітаційного утримання, оголюючи фрагмент оголеної сингулярності в реальному просторі.<br>Оголену сингулярність важко сприйняти як для органічних, так і для синтетичних речовин, оскільки вона подібна до серця чорної діри. Раптове оголення по суті виводить меха та його пілота з реального часу. Користувач відчуває близько 10 секунд суб'єктивного часу – короткий період, протягом якого він може діяти незалежно від локального реального часу.<br>SSC рекомендує не зловживати цією системою, оскільки наслідки тривалого впливу локального зоряного часу досі невідомі.",
+    "license_id": "ua_mf_mourning_cloak"
+  },
+  {
+    "id": "ua_ms_fade_cloak",
+    "name": "Фазовий Плащ",
+    "sp": 2,
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
+      }
+    ],
+    "source": "SSC",
+    "license": "Жалібниця",
     "license_level": 3,
     "actions": [
       {
         "activation": "Quick",
-        "detail": "When activated, you immediately move out of phase with realspace, becoming intangible. While intangible, you may move through obstructions, but not end your turn within them. You cannot interact with any other object or character or be interacted with in any way (e.g., taking or dealing damage).<br>Roll 1d6 at the start of each of your turns: on 3 or less, you return to realspace until the start of your next turn; on 4+, you remain intangible.<br>This system remains active for the rest of the scene, or until you deactivate it as a quick action."
+        "detail": "Активуючи плащ, ви одразу міняєте фазу відносно реальної площини, стаючи недоторканими. Поки ви недоторкані, ви можете переміщуватись через перешкоди, але не закінчувати там хід. Ви не можете взаємодіяти з будь-якими об'єктами або персонажами, а також ніщо не може взаємодіяти з вами (отримувати чи наносити шкоду).<br>Киньте 1к6 на початку кожного вашого ходу: на 3 і менше, ви повертаєтесь в реальну площину до початку вашого наступного ходу; на 4+, ви залишаєтесь недоторканими.<br>Ця система залишається активованою до кінця сцени, або ви можете деактивувати її швидкою дією."
       }
     ],
-    "description": "Representing SSC’s first successful manipulation of the “Firmament”, Firmament Affinity/Directed Entropy (FADE) cloaks must be fabricated according to the unique affinity signature of requisitioning pilots. They are rough tools: artificial affinity amplifiers that allow operators to access shallow layers of the Firmament, and thus “shimmer” – nudging their physical bodies between the causal and paracausal. The cloak enhances this effect by extruding a semiorganic membrane that wraps around the mech to provide an additional layer of protection.<br>At present, the long-term effects of affinity amplification on organic matter are unknown; before receiving clearance to operate a FADE cloak, pilots must agree to check in with their SSC personal concierge on a regular schedule. These check-ins include regular deposits of genetic material.",
-    "license_id": "mf_mourning_cloak"
+    "description": "Мантії спорідненості/спрямованої ентропії (FADE), що представляють першу успішну маніпуляцію SSC з «Небесним Твердлом», повинні бути виготовлені відповідно до унікальної сигнатури спорідненості пілотів-реквізиторів. Це грубі інструменти: штучні підсилювачі спорідненості, які дозволяють операторам отримувати доступ до поверхневих шарів Небесного Твердлу і таким чином «мерехтіти» – переміщуючи їхні фізичні тіла між причинним та парапричинним. Мантія посилює цей ефект, видавлюючи напіворганічну мембрану, яка огортає мех, забезпечуючи додатковий шар захисту.<br>Наразі довгостроковий вплив посилення спорідненості на органічну речовину невідомий; перш ніж отримати дозвіл на використання мантії FADE, пілоти повинні погодитися регулярно реєструватися у свого особистого консьєржа SSC. Ці реєстрації включають регулярне здавання генетичного матеріалу.",
+    "license_id": "ua_mf_mourning_cloak"
   },
   {
-    "id": "ms_lotus_projector",
-    "name": "Lotus Projector",
+    "id": "ua_ms_lotus_projector",
+    "name": "Проєктор Лотуса",
     "type": "Drone",
     "sp": 2,
     "tags": [
       {
         "id": "tg_invisible"
+      },
+      {
+        "id": "ua_tg_invisible"
       }
     ],
     "source": "SSC",
-    "license": "Swallowtail",
+    "license": "Махаон",
     "license_level": 1,
-    "effect": "This scout drone can be deployed to a space within Sensors and line of sight, where it emits a Burst 2 field with the following effects:<ul><li>You know the current location, HP, Evasion, E-Defense, and Heat of all characters within the affected area.</li><li>Hostile characters cannot Hide in the area, and if they end their turn in the affected area they cease to be Hidden.</li><li>Hostile characters can’t benefit from being Invisible while in the affected area.</li></ul>You can recall and redeploy your scout drone as a quick action.",
+    "effect": "Цей дрон-скаут може бути розміщений в місце в межах Радарів та лінії видимості, де він випромінює поле Спалах 2 з наступними ефектами:<ul><li>Ви знаєте поточну локацію, ОЗ, Ухилення, Е-Захист, та Тепло всіх персонажів в зоні дії.</li><li>Ворожі персонажі не можуть Ховатись в цьому полі, і якщо вони закінчують свій хід в зоні дії, то вони перестають бути Прихованими.</li><li>Ворожі персонажі не можуть отримувати переваг від Невидимості поки вони в полі.</li></ul>Ви можете відкликати та перерозмістити ваш дрон швидкою дією.",
     "deployables": [
       {
         "type": "Drone",
-        "name": "Lotus Projector",
+        "name": "Проєктор Лотуса",
         "size": 0.5,
         "hp": 5,
         "edef": 10,
         "evasion": 10,
         "recall": "Quick",
         "redeploy": "Quick",
-        "detail": "This scout drone can be deployed to a space within Sensors and line of sight, where it emits a Burst 2 field with the following effects:<ul><li>You know the current location, HP, Evasion, E-Defense, and Heat of all characters within the affected area.</li><li>Hostile characters cannot Hide in the area, and if they end their turn in the affected area they cease to be Hidden.</li><li>Hostile characters can’t benefit from being Invisible while in the affected area.</li></ul>You can recall and redeploy your scout drone as a quick action."
+        "detail": "Цей дрон-скаут може бути розміщений в місце в межах Радарів та лінії видимості, де він випромінює поле Спалах 2 з наступними ефектами:<ul><li>Ви знаєте поточну локацію, ОЗ, Ухилення, Е-Захист, та Тепло всіх персонажів в зоні дії.</li><li>Ворожі персонажі не можуть Ховатись в цьому полі, і якщо вони закінчують свій хід в зоні дії, то вони перестають бути Прихованими.</li><li>Ворожі персонажі не можуть отримувати переваг від Невидимості поки вони в полі.</li></ul>Ви можете відкликати та перерозмістити ваш дрон швидкою дією."
       }
     ],
-    "description": "Mech-mounted Lotus Projectors are designed to launch small, actively camouflaged scout drones. The projector fires the single-use drones at subsonic speeds in bursts of ten, blanketing a wide area in order to relay information about terrain and targets within.",
-    "license_id": "mf_swallowtail"
+    "description": "Проектори Lotus, встановлені на механічних системах, призначені для запуску невеликих розвідувальних дронів з активним камуфляжем. Проектор запускає одноразові дрони з дозвуковою швидкістю серіями по десять разів, покриваючи широку територію для передачі інформації про місцевість та цілі всередині.",
+    "license_id": "ua_mf_swallowtail"
   },
   {
-    "id": "ms_markerlight",
-    "name": "Markerlight",
+    "id": "ua_ms_markerlight",
+    "name": "Маркерне Світло",
     "type": "Tech",
     "sp": 2,
     "source": "SSC",
-    "license": "Swallowtail",
+    "license": "Махаон",
     "license_level": 1,
     "actions": [
       {
         "activation": "Full Tech",
         "tech_attack": true,
-        "detail": "Make a tech attack against a character within Sensors and line of sight. On a success, they take 2 heat, Lock On, and cannot benefit from soft cover until the Lock On is cleared; additionally, once before the start of your next turn, when an allied character hits your target, you may declare as a reaction that they have hit a weak spot. If it wasn’t already, the attack becomes a critical hit."
+        "detail": "Зробіть тех.атаку проти персонажа в межах Радарів та лінії видимості. В раіз успіху, вони отримують 2 Тепла, Мітку, та не можуть отримувати переваги від легкого укриття поки вони не позбудуться Мітки; також, один раз перед початком вашого наступного ходу, коли союзник попадає по вашій цілі, ви можете реакцією заявити, що вони попали в слабке місце. Атака стає критичним попаданням, якщо вона ним не була до цього."
       }
     ],
-    "description": "“Out, damned spot! Out, I say! – One, two. Why, then, ‘tis time to do’t. Hell is murky! – Fie, my lord, fie! A soldier, and afeard? What need we fear who knows it, when none can call our power to account?”<ul><li>Shakespeare, Macbeth, act 5, sc. 1.</li></ul>",
-    "license_id": "mf_swallowtail"
+    "description": "«Геть, проклята плямо! Геть, кажу я! – Раз, два. То чому ж час цього не робити? Пекло темне! – Тьху, мій пане, тьху! Солдат, та ще й наляканий? Чого нам боятися, хто знає це, коли ніхто не може покликати на звіт нашу силу?»<ul><li>Шекспір, «Макбет», дія 5, гл. 1.</li></ul>",
+    "license_id": "ua_mf_swallowtail"
   },
   {
-    "id": "ms_retractable_profile",
-    "name": "Retractable Profile",
+    "id": "ua_ms_retractable_profile",
+    "name": "Компактний Профіль",
     "type": "Tech",
     "sp": 1,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "SSC",
-    "license": "Swallowtail",
+    "license": "Махаон",
     "license_level": 2,
     "actions": [
       {
         "activation": "Protocol",
-        "detail": "Your mech can retract its major systems to reduce its profile. While active:<ul><li>rolls to locate you receive +1 difficulty while you are Hidden;</li><li>ranged and tech attacks against you receive +1 difficulty;</li><li>you become Slowed and can’t make attacks of any kind;</li><li>you may take other actions (e.g., Hide, Activate, and so on).</li></ul>You may end this effect as a quick action."
+        "detail": "Ваш мех може забрати свої великі системи та зменшити свій профіль. Коли активовано:<ul><li>кидки ан визначення вашої позиції отримуютьe +1 Ускладнення поки ви Приховані;</li><li>дальні та тех. атаки проти вас отримують +1 Ускладнення;</li><li>ви стаєте Сповільненими та не можете робити будь-які атаки;</li><li>ви можете виконувати інші дії (наприклад Сховатись, Активувати, і тд.).</li></ul>Ви можете закінчити цей ефект швидкою дією."
       }
     ],
-    "description": "The hallmark of a well thought out mech frame is the opportunity for pilots to adapt their stock models to the specifications of the environments in which they operate. A retractable profile enables on-the-fly removal of extraneous protrusions, tuning of broadcast software, and masking of heat signatures – all serving to reduce optical and scanner signatures.",
-    "license_id": "mf_swallowtail"
+    "description": "Відмінною рисою добре продуманої механічної рами є можливість для пілотів адаптувати свої стандартні моделі до специфікацій середовища, в якому вони працюють. Висувний профіль дозволяє видаляти сторонні виступи на льоту, налаштовувати програмне забезпечення для трансляції та маскувати теплові сигнатури – все це сприяє зменшенню оптичних та сканерних сигнатур.",
+    "license_id": "ua_mf_swallowtail"
   },
   {
-    "id": "ms_athena_class_nhp",
-    "name": "ATHENA-Class NHP",
+    "id": "ua_ms_athena_class_nhp",
+    "name": "НЛП Класу АФІНА",
     "type": "AI",
     "sp": 3,
     "tags": [
@@ -1780,43 +1795,53 @@
       },
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_ai"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "SSC",
-    "license": "Swallowtail",
+    "license": "Махаон",
     "license_level": 3,
-    "effect": "Your mech gains the AI tag and Simulacrum.",
+    "effect": "Ваш мех отримує тег ШІ та Симулякр.",
     "actions": [
       {
-        "name": "Simulacrum",
+        "name": "Симулякр",
         "activation": "Quick",
-        "detail": "ATHENA constructs a perfect, real-time, and fully interactive 3D model of a blast 3 area within range 50, including moving characters, all rendered in lovingly extreme detail. The following effects apply:<ul><li>You have full visibility within the affected area, but it doesn’t count as line of sight.</li><li>You know all statistics, weapons, and systems of characters within the affected area.</li><li>Hostile characters within the affected area don’t benefit from cover and can’t Hide or become Invisible.</li><li>Hostile characters that end their turn in the affected area receive Lock On and cease to be Invisible or Hidden.</li></ul>ATHENA’s simulation lasts until the end of the scene, or about 30 minutes within the narrative. You may target a new area as a quick action."
+        "detail": "АФІНА в реальному часі створює ідеальну, повністю інтерактиву 3D модель зони Вибух 3 в радіусі 50, включно з рухомими персонажами, відтворених з любовю та неймовірною деталізацією. Накладаються наступні ефекти:<ul><li>Ви маєте повний огляд цієї зони, але це не рахується лінією видимості.</li><li>Ви знаєте всі характеристики, зброю, та системи персонажів в зоні дії.</li><li>Ворожі персонажі в зоні не можуть отримувати переваги від укриття та не можуть Сховатись або ставати Невидимими.</li><li>Ворожі персонажі, що закінчують свій хід в зоні дії отримують Мітку та перестають бути Невидимими чи Прихованими.</li></ul>Симуляція АФІНИ триває до кінця сцени, або біля 30 хвилин в наративній грі. Ви можете вибрати іншу область швидкою дією."
       }
     ],
-    "description": "Smith-Shimano’s ATHENA is the pinnacle of total hyperspectral environmental facsimiles. Through a combination of unfettered omninet access, hyperspectral relays fired out from a Cloudscout TACSIM projector, sub-networked squadmates, and active/hostile intrusion protocols, ATHENA bootstraps a near-flawless reconstruction of the immediate environment around its host core. ATHENA is unparalleled in its processing power, and with this reconstructed environment, it provides trustworthy, accurate advice to pilots in need of strategic counsel.<br>ATHENA clones tend to be patient, cautious, and measured in their relations with their pilots.",
-    "license_id": "mf_swallowtail"
+    "description": "ATHENA від Smith-Shimano — це вершина створення гіперспектральних факсиміле навколишнього середовища. Завдяки поєднанню необмеженого доступу до всесвітньої мережі, гіперспектральних реле, що випромінюються з проектора Cloudscout TACSIM, підмережевих членів команди та протоколів активного/ворожого вторгнення, ATHENA створює майже бездоганну реконструкцію безпосереднього оточення навколо свого ядра. ATHENA не має собі рівних за своєю обчислювальною потужністю, і завдяки цьому реконструйованому середовищу вона надає надійні та точні поради пілотам, які потребують стратегічної консультації.<br>Клони ATHENA, як правило, терплячі, обережні та виважені у стосунках зі своїми пілотами.",
+    "license_id": "ua_mf_swallowtail"
   },
   {
-    "id": "ms_lb_oc_cloaking_field",
-    "name": "LB/OC Cloaking Field",
+    "id": "ua_ms_lb_oc_cloaking_field",
+    "name": "Поле Заломлення Світла",
     "sp": 4,
     "tags": [
       {
         "id": "tg_heat_self",
         "val": 2
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 2
       }
     ],
     "source": "SSC",
-    "license": "Swallowtail",
+    "license": "Махаон",
     "license_level": 3,
     "actions": [
       {
         "activation": "Quick",
-        "detail": "You become Slowed, but your Mech and all allied characters within a burst 2 area become Invisible as long as they remain completely inside the area. This effect lasts until the end of your next turn, or until you are Stunned, take damage, or deactivate it as a quick action."
+        "detail": "Ви стаєте Сповільненими, проте ваш мех та всі союзники в зоні Спалах 2 стають Невидимими поки вони повністю залишаються в зоні. Цей ефект триває до кінця вашого наступного ходу, або до моменту, коли ви стаєте Паралізованими, отримуєте шкоду, або деактивуєте систему швидкою дією."
       }
     ],
-    "description": "SSC’s mil-spec cloaking field is the result of extensive experimentation in cooling and light-reflecting sciences. Born from a need to reflect harmful radiation away from ships and EVA modules in deep space, the Lightbend/Overcloak (LB/OC) cloaking field is often used by rangers and long-patrol scout pilots to ensure not only radiation protection, but optical concealment as well. The light- and radiation-bending properties of the LB/OC conceals anything inside of its projected bubble from sensor suites and optical spotting.",
-    "license_id": "mf_swallowtail"
+    "description": "Маскувальне поле військової специфікації SSC є результатом масштабних експериментів у галузі охолодження та світловідбиття. Виникло з потреби відбивати шкідливе випромінювання від кораблів та модулів EVA у глибокому космосі, маскувальне поле Lightbend/Overcloak (LB/OC) часто використовується рейнджерами та пілотами-розвідниками далеких патрулів для забезпечення не лише радіаційного захисту, але й оптичного приховування. Властивості LB/OC щодо викривлення світла та випромінювання приховують все, що знаходиться всередині його проектованої бульбашки, від сенсорних комплексів та оптичного спостереження.",
+    "license_id": "ua_mf_swallowtail"
   },
   {
     "id": "ms_hive_drone",
