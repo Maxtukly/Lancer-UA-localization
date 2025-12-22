@@ -138,23 +138,29 @@
   },
   {
     "id": "ua_wm_nanocomposite_adaptation",
-    "name": "Nanocomposite Adaptation",
+    "name": "Нанокомпозитна Адаптація",
     "sp": 2,
     "allowed_types": ["Melee", "CQB", "Rifle", "Launcher", "Cannon", "Nexus"],
     "source": "HORUS",
-    "license": "Balor",
+    "license": "Балор",
     "license_level": 2,
-    "effect": "the weapon this mod is applied to gains Smart and Seeking.",
-    "description": "Nanocomposite weapons take aggressive drone swarms and condense them into individual rounds, a coherent beam, or the edge of a blade.<br>Adapted projectile weapons fire shaped CONSUME/HIVE rounds that shatter on impact, releasing their payload of autonomous nanite maniples. Once freed, the maniples begin eating away at surrounding tissue or superstructure. They proceed until burnout or total target consumption, whichever occurs first. In flight, the maniples are able to hive-link and make slight adjustments to the trajectory of their round, ensuring positive impact.<br>Coherent beam weapons transport maniples directly, while conventional melee weapons are replaced by analogs composed entirely of nanobots.",
+    "effect": "Зброя з цією модифікацією отримує теги Розумна та Шукаюча.",
+    "description": "Нанокомпозитна зброя бере агресивні рої дронів та конденсує їх в окремі снаряди, когерентний промінь або лезо.<br>Адаптована метальна зброя стріляє спеціально розробленими снарядами CONSUME/HIVE, які розбиваються при ударі, вивільняючи корисний вантаж автономних наноботів. Після звільнення маніпули починають роз'їдати навколишні тканини або надбудову. Вони продовжують до вигорання або повного знищення цілі, залежно від того, що настане раніше. Під час польоту маніпули здатні з'єднуватися з ролями та вносити незначні корективи в траєкторію свого снаряда, забезпечуючи позитивний вплив.<br>Когерентна променева зброя транспортує маніпули безпосередньо, тоді як звичайна зброя ближнього бою замінюється аналогами, що повністю складаються з наноботів.",
     "added_tags": [
       {
         "id": "tg_smart"
       },
       {
         "id": "tg_seeking"
+      },
+      {
+        "id": "ua_tg_smart"
+      },
+      {
+        "id": "ua_tg_seeking"
       }
     ],
-    "license_id": "mf_balor"
+    "license_id": "ua_mf_balor"
   },
   {
     "id": "ua_wm_phase_ready_mod",

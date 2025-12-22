@@ -1980,7 +1980,7 @@
   },
   {
     "id": "ua_mw_nanobot_whip",
-    "name": "Nanobot Whip",
+    "name": "Нанітовий Батіг",
     "mount": "Heavy",
     "type": "Melee",
     "damage": [
@@ -1998,19 +1998,22 @@
     "tags": [
       {
         "id": "tg_smart"
+      },
+      {
+        "id": "ua_tg_smart"
       }
     ],
     "source": "HORUS",
-    "license": "Balor",
+    "license": "Балор",
     "license_level": 3,
-    "on_crit": "Pull your target to a free space adjacent to you, or as close as possible.",
-    "description": "Using swarm-coding and legion directives, HORUS collectivists created a framework to organize a swarm of nanites into a whip-like weapon. Nanobot whips can retract into their base blister for stowing, detach in melee combat to restrain nearby enemies, and return to their base unit when summoned.",
+    "on_crit": "Притягніть вашу ціль в клітинку біля вас, або максимально близько.",
+    "description": "Використовуючи ройове кодування та директиви легіону, колективісти HORUS створили структуру для організації рою наноботів у зброю, схожу на батіг. Батоги наноботів можуть втягуватися в свій базовий блістер для зберігання, від'єднуватися в ближньому бою, щоб стримувати ворогів поблизу, та повертатися до свого базового підрозділу після виклику.",
     "sp": 2,
-    "license_id": "mf_balor"
+    "license_id": "ua_mf_balor"
   },
   {
     "id": "ua_mw_swarm_hive_nanites",
-    "name": "Swarm/Hive Nanites",
+    "name": "Наніти РІЙ/КУПА",
     "mount": "Main",
     "type": "Nexus",
     "damage": [
@@ -2035,13 +2038,19 @@
       },
       {
         "id": "tg_seeking"
+      },
+      {
+        "id": "ua_tg_smart"
+      },
+      {
+        "id": "ua_tg_seeking"
       }
     ],
     "source": "HORUS",
-    "license": "Balor",
+    "license": "Балор",
     "license_level": 3,
-    "description": "SWARM/HIVE nanites are among the more insidious weapons produced by HORUS: dispatched in maniples – single “swarm” units carrying enough nanites to fill a square meter – SWARM/HIVE nanites combine the systemic invasion properties of BOOST/HIVE code with the aggressive consumption of a CONSUME/HIVE maniple. Launched from mounted blisters, SWARM/HIVE nanite maniples fall upon their targets as great clouds of teeth, infiltrating sensitive compartments and modules before consuming any organic and inorganic material they touch.",
-    "license_id": "mf_balor"
+    "description": "Наніти SWARM/HIVE є однією з найпідступніших видів зброї, що виробляється HORUS: розміщуються в маніпулах – окремих одиницях-\"роях\", що несуть достатню кількість нанітів, щоб заповнити квадратний метр – наніти SWARM/HIVE поєднують у собі властивості системного вторгнення коду BOOST/HIVE з агресивним споживанням маніпули CONSUME/HIVE. Запущені з встановлених пухирців, наніти SWARM/HIVE падають на свої цілі у вигляді величезних хмар зубів, проникаючи в чутливі відсіки та модулі, перш ніж поглинути будь-який органічний та неорганічний матеріал, до якого вони торкаються.",
+    "license_id": "ua_mf_balor"
   },
   {
     "id": "ua_mw_autopod",
@@ -2094,7 +2103,7 @@
   },
   {
     "id": "ua_mw_vorpal_gun",
-    "name": "Vorpal Gun",
+    "name": "Ворпальна Гармата",
     "mount": "Main",
     "type": "Cannon",
     "no_attack": true,
@@ -2111,20 +2120,20 @@
       }
     ],
     "source": "HORUS",
-    "license": "Gorgon",
+    "license": "Горгона",
     "license_level": 3,
-    "effect": "Gain the Snicker-Snack reaction, which is the only way you can attack with this weapon.",
+    "effect": "Ви отримуєте реакцію Свист, це єдиний спосіб атакувати цією зброєю.",
     "actions": [
       {
-        "name": "Snicker-Snack",
+        "name": "Свист",
         "activation": "Reaction",
         "frequency": "1/round",
-        "trigger": "A hostile character within Range of the Vorpal Gun and line of sight deals damage to an allied character.",
-        "detail": "You may make an attack against the hostile character with the Vorpal Gun."
+        "trigger": "Ворожий персонаж в межах ураження Ворпальної Гармати та лінії видимості наносить шкоду союзнику.",
+        "detail": "Ви можете атакувати нападника Ворпальною Гарматою."
       }
     ],
-    "description": "DO NOT STARE DIRECTLY INTO THE APERTURE.",
-    "license_id": "mf_gorgon"
+    "description": "НЕ ДИВІТЬСЯ ПРЯМО В ОТВІРКУ.",
+    "license_id": "ua_mf_gorgon"
   },
   {
     "id": "ua_mw_ghoul_nexus",

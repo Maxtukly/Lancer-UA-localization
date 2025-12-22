@@ -267,7 +267,7 @@
     "source": "GMS",
     "license": "GMS",
     "license_level": 0,
-    "effect": "Ви отримуєте +1 до Точності під час рятівного кидка, щоб уникнути Лягання пляцком або Відкидання.",
+    "effect": "Ви отримуєте +1 до Точності під час рятівного кидка, щоб уникнути Збиття з ніг або Відкидання.",
     "license_id": ""
   },
   {
@@ -1844,67 +1844,78 @@
     "license_id": "ua_mf_swallowtail"
   },
   {
-    "id": "ms_hive_drone",
-    "name": "Hive Drone",
+    "id": "ua_ms_hive_drone",
+    "name": "Дрон ГНІЗДО",
     "type": "Drone",
     "sp": 2,
+    "tags":[
+      {
+        "id": "ua_tg_drone"
+      }
+    ],
     "source": "HORUS",
-    "license": "Balor",
+    "license": "Балор",
     "license_level": 1,
-    "effect": "This hive drone can be deployed to a free space within Sensors and line of sight, where it releases a burst 2 greywash swarm with the following effects:<ul><li>Allied characters at least partially within the affected area gain soft cover, as does the hive drone.</li><li>Hostile characters take 1 AP kinetic damage when they start their turn in the affected area or enter it for the first time in a round. Damage from areas created by multiple hive drones does not stack.</li></ul>The drone can be deployed to a different space or recalled as a quick action.",
+    "effect": "Цей дрон може бути розміщений в вільному місці в межах Радарів та лінії видимості, де він створює сірий рій в зоні Спалах 2 з такими ефектами:<ul><li>Союзники, які хоча б частково в зоні дії, отримують легке укриття, вкючно з самим дроном.</li><li>Ворожі персонажі отримують 1 ББ Кінетичної шкоди, коли починають свій хід в зоні дії або заходять туди вперше за раунд. Шкода від декількох таких дронів не додається.</li></ul>Дрон може бути розміщений в іншому місці або відкликаний швидкою дією.",
     "deployables": [
       {
         "type": "Drone",
-        "name": "Hive Drone",
+        "name": "Дрон ГНІЗДО",
         "size": 0.5,
         "hp": 5,
         "edef": 10,
         "evasion": 10,
         "recall": "Quick",
         "redeploy": "Quick",
-        "detail": "This hive drone can be deployed to a free space within Sensors and line of sight, where it releases a burst 2 greywash swarm with the following effects:<ul><li>Allied characters at least partially within the affected area gain soft cover, as does the hive drone.</li><li>Hostile characters take 1 AP kinetic damage when they start their turn in the affected area or enter it for the first time in a round. Damage from areas created by multiple hive drones does not stack.</li></ul>The drone can be deployed to a different space or recalled as a quick action."
+        "detail": "Цей дрон може бути розміщений в вільному місці в межах Радарів та лінії видимості, де він створює сірий рій в зоні Спалах 2 з такими ефектами:<ul><li>Союзники, які хоча б частково в зоні дії, отримують легке укриття, вкючно з самим дроном.</li><li>Ворожі персонажі отримують 1 ББ Кінетичної шкоди, коли починають свій хід в зоні дії або заходять туди вперше за раунд. Шкода від декількох таких дронів не додається.</li></ul>Дрон може бути розміщений в іншому місці або відкликаний швидкою дією."
       }
     ],
-    "description": "It looks, at first, like a roiling cloud of gray fog, churning and fizzing – smoking soda water spilled across concrete. It advances with curious motion, stretching and snapping back. A confusion of snakes, writhing forward with speed that betrays intent.<br>Color flashes across the gray cloud, a swarm-luminescence – the light created by millions of nanites glowing with heat as they consume whatever they cross.<br>This is greywash, and it is never sated.",
-    "license_id": "mf_balor"
+    "description": "Спочатку це виглядає як клубоча хмара сірого туману, що вирує та шипить – димляча газована вода, розлита по бетону. Вона просувається з дивними рухами, розтягуючись та різко повертаючись назад. Суміш змій, що звиваються вперед зі швидкістю, що видає намір.<br>Кольори спалахують крізь сіру хмару, рій-люмінесценція – світло, створене мільйонами нанонітів, що світяться від жару, поглинаючи все, через що проходять.<br>Це сірий потік, і він ніколи не насичується.",
+    "license_id": "ua_mf_balor"
   },
   {
-    "id": "ms_scanner_swarm",
-    "name": "Scanner Swarm",
+    "id": "ua_ms_scanner_swarm",
+    "name": "Рій Сканер",
     "type": "Tech",
     "sp": 1,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HORUS",
-    "license": "Balor",
+    "license": "Балор",
     "license_level": 1,
-    "effect": "You gain +1 accuracy on tech attacks against adjacent characters.",
-    "description": "HORUS-coded scanner swarms establish oculus-form nanite protocols around defined objects or areas, ensuring constant circulation and data capture. The nanites ingest and process full-spectrum information, relaying it back to their pilot/parent in return for an endorphic code-impulse that prompts continued scanning.",
-    "license_id": "mf_balor"
+    "effect": "Ви отримуєте +1 Точність до тех. атак проти сусідніх персонажів.",
+    "description": "Рої сканерів з кодом HORUS встановлюють протоколи наночастинок у формі окулюса навколо визначених об'єктів або областей, забезпечуючи постійну циркуляцію та збір даних. Наночастинки поглинають та обробляють повноспектрову інформацію, передаючи її назад своєму пілоту/батькові в обмін на ендорфічний кодовий імпульс, який спонукає до продовження сканування.",
+    "license_id": "ua_mf_balor"
   },
   {
-    "id": "ms_swarm_body",
-    "name": "Swarm Body",
+    "id": "ua_ms_swarm_body",
+    "name": "Тіло Рій",
     "sp": 2,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HORUS",
-    "license": "Balor",
+    "license": "Балор",
     "license_level": 2,
     "actions": [
       {
         "activation": "Quick",
-        "detail": "After activating this system, a burst 1 swarm is released at the end of your turn. Characters of your choice that start their turn in the area or enter it on their turn must succeed on a Systems save or take 3 kinetic. This amount increases by +3 damage for each of your turns that you have remained stationary, up to a maximum of 9 kinetic.<br>This effect lasts until you move, including involuntary movement."
+        "detail": "Після активації цієї системи, рій розміром Спалах 1 створюється в кінці вашого ходу. Вибрані вами персонажі, що починають свій хід в зоні дії або заходять туди на своєму ході, повинні пройти контркидок Систем або отримати 3 Кінетичної шкоди. Ця шкода збільшується на +3 за кожен ваш хід, в якому ви не рухались, до максимуму 9 Кінетичної шкоди.<br>Цей ефект триває, поки ви не рухаєтесь, враховуючи примусовий рух."
       }
     ],
-    "description": "What must it have been like for him? For the man who called himself Maw? For all of his followers? Certainly they had families before. Memories. Loves. Fears. Private thoughts. All gone. All of their bodies shattered. All of their minds spread across a billion lesser forms. Translated from the singular – all of its imperfections and lesser-lesser-thans – to become as air, and the clouds that fill it, and the wind that shapes the world.",
-    "license_id": "mf_balor"
+    "description": "Яким це, мабуть, було для нього? Для людини, яка називала себе Мау? Для всіх його послідовників? Звичайно, у них раніше були сім'ї. Спогади. Кохання. Страхи. Особисті думки. Усе зникло. Усі їхні тіла розбиті. Усі їхні розуми розсипалися по мільярду менших форм. Перетворені з одиниці – всі її недосконалості та менші-менші-ніж – щоб стати як повітря, і хмари, що його наповнюють, і вітер, що формує світ.",
+    "license_id": "ua_mf_balor"
   },
   {
     "id": "ua_ms_h0r_os_system_upgrade_i",
@@ -2067,110 +2078,124 @@
     "license_id": "ua_mf_goblin"
   },
   {
-    "id": "ms_mimic_mesh",
-    "name": "Mimic Mesh",
+    "id": "ua_ms_mimic_mesh",
+    "name": "Імітаційна Сітка",
     "sp": 2,
     "tags": [
       {
         "id": "tg_unique"
-      }
-    ],
-    "source": "HORUS",
-    "license": "Gorgon",
-    "license_level": 1,
-    "effect": "On activation, choose an allied character within SENSORS: until the end of your next turn, you gain the Battlefield Awareness reaction.",
-    "actions": [
-      {
-        "name": "Activate Mimic Mesh",
-        "activation": "Quick",
-        "detail": "Until the end of your next turn, you may use the Battlefield Awareness reaction."
       },
       {
-        "name": "Battlefield Awareness",
-        "activation": "Reaction",
-        "frequency": "Unlimited",
-        "trigger": "A hostile action is taken against your target.",
-        "detail": "You may move 3 spaces towards your target, by the most direct route possible. This movement interrupts and resolves before the triggering action, ignores engagement and doesn’t provoke reactions. This reaction can be taken as many times per round as it is triggered."
+        "id": "ua_tg_unique"
       }
     ],
-    "description": "Derived from a rather benign HORUS script, mimic meshes extend across projected sensor ranges to feed live positional and superpositional data to the pilot. This multidimensional data equips an effective leader to coordinate their allies’ movement with the assurance of survival.",
-    "license_id": "mf_gorgon"
+    "source": "HORUS",
+    "license": "Горгона",
+    "license_level": 1,
+    "effect": "При активації, виберіть союзника в межах Радарів: до кінця вашого наступного ходу ви отримуєте реакцію Ситуаційна Обізнаність.",
+    "actions": [
+      {
+        "name": "Активувати Імітаційну Сітку",
+        "activation": "Quick",
+        "detail": "До кінця вашого наступного ходу ви отримуєте реакцію Ситуаційна Обізнаність."
+      },
+      {
+        "name": "Ситуаційна Обізнаність",
+        "activation": "Reaction",
+        "frequency": "Unlimited",
+        "trigger": "Ворожа дія виконується проти вашої цілі.",
+        "detail": "Ви можете переміститись на 3 клітинки в напрямку вашої цілі, максимально коротким шляхом. Цей рух перериває дію, якою він спровокований, та закінчується перед цією дією, ігноруючи реакції та Залучення. Цю реакцію можна виконувати стільки раз, скільки її провокують."
+      }
+    ],
+    "description": "Похідні від досить доброякісного сценарію HORUS, сітки імітації поширюються на проектовані діапазони датчиків, щоб передавати пілоту дані про положення в реальному часі та суперпозиційні дані. Ці багатовимірні дані дозволяють ефективному лідеру координувати рухи своїх союзників з гарантією виживання.",
+    "license_id": "ua_mf_gorgon"
   },
   {
-    "id": "ms_sentinel_drone",
-    "name": "Sentinel Drone",
+    "id": "ua_ms_sentinel_drone",
+    "name": "Дрон Сторож",
     "type": "Drone",
     "sp": 2,
+    "tg":[
+      {
+        "id": "ua_tg_drone"
+      }
+    ],
     "source": "HORUS",
-    "license": "Gorgon",
+    "license": "Горгона",
     "license_level": 1,
-    "effect": "The sentinel drone can be deployed to any free space within Sensors and line of sight, where it establishes a burst 2 security perimeter. Hostile characters within the affected area take 3 kinetic damage from the drone’s automatic fire before making any attack.<br>The sentinel drone can be redeployed to a new location or recalled as a quick action.",
+    "effect": "Дрон Сторож може бути розміщений у вільному місці в межах Радарів та лінії видимості, де він створює периметр охорони Спалах 2. Ворожі персонажі в зоні дії отримують 3 Кінетичної шкоди від автоматичного вогню дрона перед тим, як зробити будь-яку атаку.<br>Дрон Сторож може бути перерозміщений в іншу локацію або відкликаний швидкою дією.",
     "deployables": [
       {
         "type": "Drone",
-        "name": "Sentinel Drone",
+        "name": "Дрон Сторож",
         "size": 0.5,
         "hp": 5,
         "edef": 10,
         "evasion": 10,
-        "detail": "The sentinel drone can be deployed to any free space within Sensors and line of sight, where it establishes a burst 2 security perimeter. Hostile characters within the affected area take 3 kinetic damage from the drone’s automatic fire before making any attack.<br>The sentinel drone can be redeployed to a new location or recalled as a quick action.",
+        "detail": "Дрон Сторож може бути розміщений у вільному місці в межах Радарів та лінії видимості, де він створює периметр охорони Спалах 2. Ворожі персонажі в зоні дії отримують 3 Кінетичної шкоди від автоматичного вогню дрона перед тим, як зробити будь-яку атаку.<br>Дрон Сторож може бути перерозміщений в іншу локацію або відкликаний швидкою дією.",
         "recall": "Quick",
         "redeploy": "Quick"
       }
     ],
-    "description": "Sentinel drones watch for aggressive enemy actions and move quickly to intervene. The precise appearance, manner of locomotion, and means of operation of a given class of sentinel drone may vary, but regardless they conform to one objective portfolio: deny the enemy and protect the master unit.",
-    "license_id": "mf_gorgon"
+    "description": "Безпілотники-сторожі стежать за агресивними діями противника та швидко переміщуються, щоб втрутитися. Зовнішній вигляд, спосіб пересування та засоби роботи певного класу безпілотників-сторожів можуть відрізнятися, але незалежно від цього вони відповідають одній меті: перешкодити ворогу та захистити головний підрозділ.",
+    "license_id": "ua_mf_gorgon"
   },
   {
-    "id": "ms___scorpion_v70.1",
-    "name": "//SCORPION V70.1",
+    "id": "ua_ms___scorpion_v70.1",
+    "name": "//СКОРПІОН В70.1",
     "type": "Tech",
     "sp": 2,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HORUS",
-    "license": "Gorgon",
+    "license": "Горгона",
     "license_level": 2,
-    "effect": "Any time you or any allied character adjacent to you is missed by a tech attack or succeed on a save against a hostile tech action, choose one of the following:<ul><li>The attacker becomes Impaired until the end of their next turn and takes 2 heat.</li><li>The attacker becomes Jammed until the end of their next turn.</li></ul>",
-    "description": "The //SCORPION program has a long history on the omninet despite its rather mundane operation (for HORUS-tagged code, at least). Traced back to pre-Deimos theorycode found on an obscure research paper discussing pre-NHP machine mind reflex-responses, //SCORPION evolved from a simple packet interpreter to a robust anti-incursion program, nimble enough to adapt to most any market-line system that receives its broadcast.",
-    "license_id": "mf_gorgon"
+    "effect": "Кожен раз, коли ви або сусідній союзний персонаж ухиляєтесь від тех. атаки або успішно проходите контркидок проти ворожої тех. дії, виберіть один варіант:<ul><li>Нападник стає Ослабленим до кінця їх наступного ходу та отримує 2 Тепла.</li><li>Нападник стає Заглушеним до кінця їх наступного ходу.</li></ul>",
+    "description": "Програма //SCORPION має довгу історію в омнінеті, незважаючи на свою досить буденну роботу (принаймні, для коду з тегами HORUS). Походження програми //SCORPION походить з теорії до появи Деймоса, знайденої в маловідомій дослідницькій роботі, що обговорює рефлекси машинного розуму до появи NHP, і вона еволюціонувала від простого інтерпретатора пакетів до надійної програми боротьби з вторгненням, достатньо гнучкої, щоб адаптуватися до більшості ринкових систем, які отримують її трансляції.",
+    "license_id": "ua_mf_gorgon"
   },
   {
-    "id": "ms_monitor_module",
-    "name": "Monitor Module",
+    "id": "ua_ms_monitor_module",
+    "name": "Модуль Моніторингу",
     "sp": 2,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HORUS",
-    "license": "Gorgon",
+    "license": "Горгона",
     "license_level": 2,
     "actions": [
       {
         "activation": "Quick",
-        "detail": "When activated, gain 1d3 Charges and choose an adjacent allied character: until the end of your next turn, whenever your target is attacked while adjacent to you, expend a Charge to Skirmish against their attacker as a reaction, dealing half damage, heat or burn on hit. All charges are lost when this effect ends."
+        "detail": "При активації, ви отримуєте 1к3 Зарядів та виберіть сусіднього союзного персонажа: до кінця вашого наступного ходу, коли ваша ціль атакується і вони досі біля вас, витратьте Заряд, щоб виконати Атаку проти нападника реакцією, наносячи половину шкоди, Тепла та Полум'я поціливши. Всі заряди зникають, коли ефект закінчується."
       }
     ],
     "counters": [
       {
-        "id": "ctr_monitor_module",
-        "name": "Monitor Module",
+        "id": "ua_ctr_monitor_module",
+        "name": "Модуль Моніторингу",
         "default_value": 0,
         "min": 0,
         "max": 3
       }
     ],
-    "description": "“Good friend. Knows many tricks.”<ul><li>Author inscription found in MONITOR codebase, later deleted.</li></ul>",
-    "license_id": "mf_gorgon"
+    "description": "«Добрий друг. Знає багато трюків».<ul><li>Напис автора знайдено в кодовій базі MONITOR, пізніше видалено.</li></ul>",
+    "license_id": "ua_mf_gorgon"
   },
   {
-    "id": "ms_scylla_class_nhp",
-    "name": "SCYLLA-Class NHP",
+    "id": "ua_ms_scylla_class_nhp",
+    "name": "НЛП Класу СКІЛЛА",
     "type": "AI",
     "sp": 3,
     "tags": [
@@ -2183,29 +2208,39 @@
       {
         "id": "tg_heat_self",
         "val": 2
+      },
+      {
+        "id": "ua_tg_ai"
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 2
       }
     ],
     "source": "HORUS",
-    "license": "Gorgon",
+    "license": "Горгона",
     "license_level": 3,
-    "effect": "Your mech gains the AI tag and Unleash SCYLLA.",
+    "effect": "Ваш мех отримує тег ШІ та дію Випустити СКІЛЛУ.",
     "actions": [
       {
-        "name": "Unleash SCYLLA",
+        "name": "Випустити СКІЛЛУ",
         "activation": "Quick",
-        "detail": "Until the start of your next turn, you gain two special reactions that allow you to Skirmish in response to one of the following triggers (chosen when you take this action):<ul><li>A hostile character makes an attack against you or an allied character within range 3 of you.</li><li>A hostile character attempts to attack or interact with an object chosen when you take Unleash Scylla and within line of sight. Characters are aware of the object chosen.</li></ul>These reactions deal half damage, heat or burn on hit and must target the character that triggered them."
+        "detail": "До початку вашого наступного ходу, ви отримуєте дві особливі реакції, що дозволяють вам Атакувати у відповідь на такі тригери(виберіть один коли робите цю дію):<ul><li>Ворожий персонаж атакує вас або союзника в межах 3 клітинки від вас.</li><li>Ворожий персонаж намагається атакувати або взаємодіяти з об'єктом, вибраним коли ви робите дію Випустити СКІЛЛУ та в межах лінії видимості. Персонажі знають про обраний об'єкт.</li></ul>Ці реакції наносять половину шкоди, Тепла або Полум'я при попаданні та повинні бути направлені на персонажа, що спровокував реакцію."
       },
       {
-        "name": "Unleash SCYLLA Reaction",
+        "name": "Реакція Випустити СКІЛЛУ",
         "activation": "Reaction",
         "frequency": "2/round",
         "init": "",
-        "trigger": "One of the following, chosen when the Unleash SCYLLA action is taken:<ul><li>A hostile character makes an attack against you or an allied character within range 3 of you.</li><li>A hostile character attempts to attack or interact with an object chosen when you take Unleash Scylla and within line of sight. Characters are aware of the object chosen.</li></ul>",
-        "detail": "Skirmish against the character that triggered the reaction. This skirmish deals half damage, heat or burn on hit."
+        "trigger": "Один з цих тригерів, вибраний коли ви робите дію Випустити СКІЛЛУ:<ul><li>Ворожий персонаж атакує вас або союзника в межах 3 клітинки від вас.</li><li>Ворожий персонаж намагається атакувати або взаємодіяти з об'єктом, вибраним коли ви робите дію Випустити СКІЛЛУ та в межах лінії видимості. Персонажі знають про обраний об'єкт.</li></ul>",
+        "detail": "Ви можуту Атакувати персонажа, що спровокував реакцію. Ця Атака наносить половину шкоди, Тепла чи Полум'я при попаданні."
       }
     ],
-    "description": "The first specifications for the Gorgon pattern group hid a secret: SCYLLA, a dormant NHP unknown to Union until its first manifestation in 4852u, when it woke after Union Science Bureau officers ran a test-fax Gorgon through a Balwinder-Bolaño test.<br>SCYLLA proved challenging: USB ontologicians were unable to pin down a stable subjectivity, and SCYLLA reached cascade threshold within minutes of manifestation. To prevent further metastatic cascade, site security engaged SCYLLA's prime unit, defabricating it with a steady bombardment of kinetic and energy weapons.<br><span class='horus--subtle'>[there, a little history, a little background. a little knowledge of where this little one came from. treat it with kindness, and it will love you as a loyal dog does its master.]</span>",
-    "license_id": "mf_gorgon"
+    "description": "Перші специфікації для групи патернів Горгон приховували таємницю: SCYLLA, сплячий NHP, невідомий Союзу до його першого прояву в 4852u, коли він прокинувся після того, як офіцери Наукового бюро Союзу провели тестовий факс Горгони через тест Балвіндера-Боланьо.<br>SCYLLA виявилася складною: онтологи USB не змогли визначити стабільну суб'єктивність, і SCYLLA досягла каскадного порогу протягом кількох хвилин після прояву. Щоб запобігти подальшому метастатичному каскаду, охорона сайту задіяла основний блок SCYLLA, дефабрикуючи його постійним бомбардуванням кінетичною та енергетичною зброєю.<br><span class='horus--subtle'>[ось, трохи історії, трохи передісторії. трохи знань про те, звідки взялася ця крихітка. Ставтеся до нього з добротою, і він любитиме вас, як вірний собака любить свого господаря.]</span>",
+    "license_id": "ua_mf_gorgon"
   },
   {
     "id": "ms_puppetmaster",
