@@ -2137,7 +2137,7 @@
   },
   {
     "id": "ua_mw_ghoul_nexus",
-    "name": "Ghoul Nexus",
+    "name": "Нексус УПИР",
     "mount": "Main",
     "type": "Nexus",
     "damage": [
@@ -2158,18 +2158,21 @@
       },
       {
         "id": "tg_set_damage_type"
+      },
+      {
+        "id": "ua_tg_smart"
       }
     ],
     "source": "HORUS",
-    "license": "Hydra",
+    "license": "Гідра",
     "license_level": 1,
-    "on_attack": "Choose this weapon’s damage type.",
-    "description": "Ghoul nexuses command some of the largest viable drones in modern combat. These drones are slightly smaller than an average human—metal cylinders bristling with hardpoints suitable for most infantry-level anti-mech weapons. Propelled by VTOL/hover-capable jet systems, Ghoul drones are fearsome, all-theater autonomous units that are difficult to track and take down.",
-    "license_id": "mf_hydra"
+    "on_attack": "Виберіть тип шкоди для атаки.",
+    "description": "Нексуси Гулів керують одними з найбільших життєздатних дронів у сучасному бою. Ці дрони трохи менші за середньостатистичну людину — металеві циліндри, вся начинена вузлами підвіски, що підходять для більшості протимеханічних видів зброї піхотного рівня. Дрони Гулів, що рухаються за допомогою реактивних систем вертикального зльоту та посадки, здатних зависати в повітрі, є грізними автономними одиницями, що працюють на всіх театрах бойових дій, які важко відстежити та знищити.",
+    "license_id": "ua_mf_hydra"
   },
   {
     "id": "ua_mw_ghast_nexus",
-    "name": "Ghast Nexus",
+    "name": "Нексус ПРИВИД",
     "mount": "Heavy",
     "type": "Nexus",
     "damage": [
@@ -2187,15 +2190,18 @@
     "tags": [
       {
         "id": "tg_smart"
+      },
+      {
+        "id": "ua_tg_smart"
       }
     ],
     "source": "HORUS",
-    "license": "Hydra",
+    "license": "Гідра",
     "license_level": 2,
-    "effect": "This weapon may be used to attack as normal, or deployed as a Drone",
+    "effect": "Ця зброя може бути використана для звичайної атаки, або розміщена як Дрон",
     "deployables": [
       {
-        "name": "Ghast Drone",
+        "name": "Дрон ПРИВИД",
         "type": "Drone",
         "activation": "Free",
         "recall": "Quick",
@@ -2205,15 +2211,15 @@
         "armor": 2,
         "edef": 10,
         "evasion": 10,
-        "detail": "This Ghast nexus can be deployed to a free space within Sensors and line of sight as a free action, where it becomes a stationary, hovering Drone. Once deployed, you may still use it for Skirmish and Barrage attacks as though it is still a weapon, but with line of sight and Range traced from its location.<br>You may recall or redeploy the Ghast nexus as a quick action. Until recalled or destroyed, it remains deployed until the end of the scene. If destroyed, it follows the rules for destroyed Drones and can’t be used until repaired."
+        "detail": "Цей нексус ПРИВИД може бути розміщений у вільному місці в межах Радарів та лінії видимості вільною дією, да він стає стаціонарним, левітуючим Дроном. Коли розміщений, ви досі можете використовувати його для Атаки та Баражу на це досі зброя, проте лінія видимості та Дальність рахується від локації дрона.<br>Ви можете відкликати та перерозмістити дрон ПРИВИД швидкою дією. Якщо не відкликаний та не знищений, він залишається до кінця сцени. Якщо знищений, він підпорядковується правилам знищених Дронів та не може бути використаний, поки не відремонтований."
       }
     ],
-    "description": "The Ghast is an up-armored, up-armed version of the smaller Ghoul drone; Ghast drones boast an upgraded flight system capable of wielding mech-tier weapons within optimum parameters, and can operate independently from their host chassis or as an integrated weapon. In Hydras, Ghast drones generally act as thoracic segments, providing armor to core systems: powerplant, cockpit, NHP caskets, etc.",
-    "license_id": "mf_hydra"
+    "description": "«Гаст» — це покращена броньована та озброєна версія меншого дрона «Гуль»; дрони «Гаст» можуть похвалитися покращеною системою польоту, здатною використовувати зброю мех-рівня в оптимальних параметрах, і можуть працювати незалежно від свого шасі або як інтегрована зброя. У «Гідрах» дрони «Гаст» зазвичай діють як грудні сегменти, забезпечуючи броню для основних систем: силової установки, кабіни, корпусів NHP тощо.",
+    "license_id": "ua_mf_hydra"
   },
   {
     "id": "ua_mw_annihilation_nexus",
-    "name": "Annihilation Nexus",
+    "name": "Нексус АНІГІЛЯТОР",
     "mount": "Superheavy",
     "type": "Nexus",
     "damage": [
@@ -2234,25 +2240,31 @@
       },
       {
         "id": "tg_smart"
+      },
+      {
+        "id": "ua_tg_ap"
+      },
+      {
+        "id": "ua_tg_smart"
       }
     ],
     "source": "HORUS",
-    "license": "Hydra",
+    "license": "Гідра",
     "license_level": 3,
-    "on_attack": "You can make a second attack with this weapon at the start of your next turn as a protocol. This secondary attack can’t deal bonus damage, and doesn't trigger additional secondary attacks.<br>You may center this weapon’s attack on either yourself or any of your Drones within Sensors.",
+    "on_attack": "Ви можете зробити другу атаку цією зброєю на початку вашого наступного ходу як протокол. Друга атака не наносить бонусної шкоди, і не активує додаткові другі атаки.<br>Ви можете рахувати центром атаки себе або будь-який ваш дрон в межах Радарів.",
     "actions": [
       {
-        "name": "Annihilation Nexus Secondary Attack",
+        "name": "Друга Атака АНІГІЛЯТОРА",
         "activation": "Protocol",
-        "detail": "If you made an attack with the Annihilation Nexus on your last turn, you can make a second attack with this weapon. This secondary attack can’t deal bonus damage, and doesn't trigger additional secondary attacks.<br>You may center this weapon’s attack on either yourself or any of your Drones within Sensors."
+        "detail": "Якщо ви атакували нексусом АНІГІЛЯТОР в своєму минулому ході, ви можете зробити другу атаку цією зброєю. Друга атака не наносить бонусної шкоди, і не активує додаткові другі атаки.<br>Ви можете рахувати центром атаки себе або будь-який ваш дрон в межах Радарів."
       }
     ],
-    "description": "“A storm of bladed death” – nanites organized into maniples, released from a chassis’ onboard nexuses or single-use firing tubes in a burst of filament rings so sharp they slice away at their targets on the molecular level. The visual effect of a maniple being launched is often compared to tinsel being fired through atmosphere.",
-    "license_id": "mf_hydra"
+    "description": "«Шторм лез смерті» – наночастинки, організовані в маніпули, вивільняються з бортових нексусів шасі або одноразових стріляючих трубок у вигляді сплесків кілець з ниток, настільки гострих, що вони розрізають цілі на молекулярному рівні. Візуальний ефект запуску маніпули часто порівнюють з мішурою, що вистрілюється крізь атмосферу.",
+    "license_id": "ua_mf_hydra"
   },
   {
     "id": "ua_mw_catalyst_pistol",
-    "name": "Catalyst Pistol",
+    "name": "Каталітичний Пістолет",
     "mount": "Auxiliary",
     "type": "CQB",
     "damage": [
@@ -2275,17 +2287,21 @@
       {
         "id": "tg_heat_self",
         "val": 2
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 2
       }
     ],
     "source": "HORUS",
-    "license": "Manticore",
+    "license": "Мантикора",
     "license_level": 1,
-    "description": "“Burn, thou fiend, before the fire of the Eye of RA!”",
-    "license_id": "mf_manticore"
+    "description": "«Згори, дияволе, перед вогнем Ока РА!»",
+    "license_id": "ua_mf_manticore"
   },
   {
     "id": "ua_mw_arc_projector",
-    "name": "Arc Projector",
+    "name": "Дуговий Проєктор",
     "mount": "Heavy",
     "type": "CQB",
     "damage": [
@@ -2304,14 +2320,18 @@
       {
         "id": "tg_heat_self",
         "val": 1
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 1
       }
     ],
     "source": "HORUS",
-    "license": "Manticore",
+    "license": "Мантикора",
     "license_level": 2,
-    "on_hit": "You may also make a secondary attack against a different character within range 3 of the first target. You can continue making secondary attacks on hits, as long as there are new, valid targets within range; however, each attack generates 1 heat, and secondary attacks can’t deal bonus damage. Characters can’t be hit more than once with the same firing of this weapon.",
-    "description": "“Fire be upon thee, APEP! Thy flesh is seared from thy bones; The Lord of the Duat will never enable thy shade to rise again!”",
-    "license_id": "mf_manticore"
+    "on_hit": "Ви також можете зробити додаткову атаку проти іншого персонажа в радіусі 3 від першої цілі. Ви можете продовжувати робити додаткові атаки, поки ви знаходите нові цілі в радіусі; проте, кожна атака дає вам 1 Тепло, і додаткові атаки не можуть наносити бонусної шкоди. Персонажі не можуть бути уражені біьше, ніж раз за один постріл цієї зброї.",
+    "description": "«Вогонь на тебе, АПЕП! Твоя плоть випалена з твоїх кісток; Володар Дуату ніколи більше не дозволить твоїй тіні піднятися!»",
+    "license_id": "ua_mf_manticore"
   },
   {
     "id": "ua_mw_smartgun",

@@ -2243,56 +2243,62 @@
     "license_id": "ua_mf_gorgon"
   },
   {
-    "id": "ms_puppetmaster",
-    "name": "PUPPETMASTER",
+    "id": "ua_ms_puppetmaster",
+    "name": "ЛЯЛЬКОВОД",
     "type": "Tech",
     "sp": 2,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HORUS",
-    "license": "Hydra",
+    "license": "Гідра",
     "license_level": 1,
     "actions": [
       {
-        "name": "Guide the Flock",
+        "name": "Вести Зграю",
         "activation": "Quick Tech",
-        "detail": "Move any number of drones within Sensors – including those belonging to other characters – up to 4 spaces in any direction."
+        "detail": "Пересуньте будь-яку кількість дронів в межах Радарів – враховуючи чужі дрони – до 4 клітинок в будь-якому напрямку."
       },
       {
-        "name": "Electropulse",
+        "name": "Електроімпульс",
         "activation": "Quick Tech",
-        "detail": "Characters of your choice within Sensors adjacent to any Drone or Deployable, even those they own, take 2 energy damage."
+        "detail": "Вибрані вами персонажі в межах Радарів та біля будь-якого дрона чи апарату, навіть їхніх, отримують 2 шкоди Енергією."
       }
     ],
-    "description": "Developed by HORUS collectivists, H0r_OS-Rv60 EXP PUPPETMASTER is an interesting piece of anti-drone software. It doesn’t invade a target’s main systems, instead attacking their auxiliary drone-command systems. This sideways attack evades most electronic countermeasures by targeting the subcognitive networks of enemy drones. Once inside a network, PUPPETMASTER spreads ontological-kill memes like wildfire through enemy swarms, eventually following the network traces back to their origin and corrupting the parent nexus.",
-    "license_id": "mf_hydra"
+    "description": "Розроблений колективістами HORUS, H0r_OS-Rv60 EXP PUPPETMASTER – це цікаве програмне забезпечення для боротьби з дронів. Воно не вторгається в основні системи цілі, а атакує її допоміжні системи управління дронами. Ця бічна атака обходить більшість електронних контрзаходів, націлюючись на підкогнітивні мережі ворожих дронів. Потрапивши в мережу, PUPPETMASTER поширює меми онтологічного знищення, як лісову пожежу, через ворожі рої, зрештою простежуючи сліди мережі до їхнього походження та руйнуючи батьківський зв'язок.",
+    "license_id": "ua_mf_hydra"
   },
   {
-    "id": "ms_tempest_drone",
-    "name": "Tempest Drone",
+    "id": "ua_ms_tempest_drone",
+    "name": "Дрон ГРОЗА",
     "type": "Drone",
     "sp": 2,
     "source": "HORUS",
-    "license": "Hydra",
+    "license": "Гідра",
     "license_level": 2,
-    "effect": "This large, armored tempest drone may be deployed to a free space within Sensors and line of sight.",
+    "effect": "Цей великий, броньваний дрон ГРОЗА може бути розміщений у вільному місці в межах Радарів та лінії видимості.",
     "deployables": [
       {
         "type": "Drone",
-        "name": "Tempest Drone",
+        "name": "Дрон ГРОЗА",
         "size": 0.5,
         "hp": 5,
         "edef": 10,
         "evasion": 10,
-        "detail": "Any character that starts their turn adjacent to the tempest drone or moves adjacent to it for the first time in a round must succeed on a Hull save or take 4 energy damage and be knocked 3 spaces directly away from the drone.<br>You may recall or redeploy the tempest drone as a quick action. Until recalled or destroyed, it remains deployed until the end of the scene.",
+        "detail": "Будь-який персонажі, що починають свій хід біля дрону ГРОЗА або або проходять біля нього вперше за раунд, повинні пройти контркидок Корпусу або отримати 4 шкоди Енергією та бути відкинутими на 3 клітинки від дрона.<br>Ви можете відкликати або перерозмістити дрон ГРОЗА швидкою дією. Якщо не відкликаний та не знищений, він залишається до кінця сцени.",
         "recall": "Quick",
         "redeploy": "Quick",
         "tags": [
           {
             "id": "tg_resistall"
+          },
+          {
+            "id": "ua_tg_resistall"
           }
         ]
       }
@@ -2300,125 +2306,137 @@
     "tags": [
       {
         "id": "tg_resistall"
+      },
+      {
+        "id": "ua_tg_resistall"
       }
     ],
-    "description": "The Tempest protocol is a cunning little piece of code that can be uploaded to any broadcast-forward drone, making it – in true HORUS fashion – difficult to detect prior to activation. The protocol is a simple one: an aggressive zone-denial memetic that blasts target systems and NHPs with a strong subjective override, instilling a sharp aversion to certain subjects, areas, and ideas.",
-    "license_id": "mf_hydra"
+    "description": "Протокол Tempest — це хитрий маленький фрагмент коду, який можна завантажити на будь-який дрон, що працює з прямою трансляцією, що ускладнює його виявлення до активації, як це робить справжній HORUS. Протокол простий: агресивний меметик заперечення зони, який обрушує на цільові системи та NHP сильний суб'єктивний вплив, вселяючи різку відразу до певних тем, областей та ідей.",
+    "license_id": "ua_mf_hydra"
   },
   {
-    "id": "ms_assassin_drone",
-    "name": "Assassin Drone",
+    "id": "ua_ms_assassin_drone",
+    "name": "Дрон ВБИВЦЯ",
     "type": "Drone",
     "sp": 2,
     "source": "HORUS",
-    "license": "Hydra",
+    "license": "Гідра",
     "license_level": 3,
-    "effect": "This assassin drone may be deployed to any free, adjacent space.",
+    "effect": "Цей дрон ВБИВЦЯ може бути розміщений у вільному сусідньому місці.",
     "deployables": [
       {
         "type": "Drone",
-        "name": "Assassin Drone",
+        "name": "Дрон ВБИВЦЯ",
         "size": 0.5,
         "hp": 5,
         "edef": 10,
         "evasion": 10,
-        "detail": "Upon deployment, it targets a blast 2 area of your choice within line of sight and Sensors and you gain the Area Denial reaction (usable any number of times a round).<br>You may recall or redeploy the assassin drone as a quick action. Until recalled or destroyed, it remains deployed until the end of the scene.",
+        "detail": "При розміщені, дрон націлюється на вибрану вами зону Вибух 2 в межах лінії видимості та Радарів та ви отримуєте реакцію Закриття Території (необмежена кількість використань на раунд).<br>Ви можете відкликати або перерозмістити дрон ВБИВЦЯ швидкою дією. Якщо не відкликаний та не знищений, він залишається до кінця сцени.",
         "recall": "Quick",
         "redeploy": "Quick",
         "actions": [
           {
-            "name": "Area Denial",
+            "name": "Закриття Території",
             "activation": "Reaction",
             "frequency": "Unlimited",
-            "trigger": "A hostile character starts movement in or enters the area targeted by your assassin drone.",
-            "detail": "You can make a ranged attack against them with the drone, gaining your Grit as a bonus to its roll, and dealing 3 Kinetic Damage."
+            "trigger": "Ворожий персонаж починає рух в зоні дії дрона або заходить туди.",
+            "detail": "Ви можете зробити дальню атаку цим дроном проти цього персонажа, додаючи ваш Гарт до кидка попадання, та наносячи 3 Кінетичної шкоди при попаданні."
           }
         ]
       }
     ],
-    "description": "Assassin drones are used as area-denial weapons – persistent systems intended to occupy or deny an area against enemy combatants. Fired from a launcher, given simple directives, and equipped with a nearly inexhaustible power supply, assassin drones are capable of securing an area indefinitely.",
-    "license_id": "mf_hydra"
+    "description": "Дрони-ассасини використовуються як зброя для запобігання утримуванню території – це стійкі системи, призначені для захоплення або утримання території проти ворожих бойовиків. Запущені з пускової установки, за допомогою простих команд та оснащені майже невичерпним джерелом живлення, дрони-ассасини здатні утримувати територію необмежений час.",
+    "license_id": "ua_mf_hydra"
   },
   {
-    "id": "ms_beckoner",
-    "name": "Beckoner",
+    "id": "ua_ms_beckoner",
+    "name": "Покличник",
     "type": "Tech",
     "sp": 2,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HORUS",
-    "license": "Manticore",
+    "license": "Мантикора",
     "license_level": 1,
     "actions": [
       {
-        "name": "Beckon",
+        "name": "Манити",
         "activation": "Invade",
-        "detail": "You take 1d6+2 AP energy damage and swap places with your target, both characters teleporting to the other’s position. Your target must be a Mech and be the same Size as you or larger, or this action fails. Characters can only be swapped to spaces they could normally stand or move on (i.e., if a character cannot fly it can’t be swapped midair)."
+        "detail": "Ви отримуєте 1к6+2 ББ шкоди Енергією та міняєтесь місцями з вашою ціллю, обидва телепортуючись на місця один одного. Ваша ціль має бути мехом та такого ж розміру, що і ви, або більше, в іншому випадку ця дія провалюється. Персонажів таким способом можна переміщувати в місця, де вони можуть стояти або рухатись(тобто якщо персонаж не може літати, не можна його телепортувати в повітря)."
       },
       {
-        "name": "Summon",
+        "name": "Викликати",
         "activation": "Invade",
-        "detail": "All characters within range 3 of your target are pulled adjacent to them, or as close as possible."
+        "detail": "Всі персонажі в радіусі 3 від вашої цілі притягуються до них в сусідні клітинки, або макимально близько."
       }
     ],
-    "description": "“I am heard in the House of Stillness; I am clad in the Magick of RA. Know this, blasphemer: what exists is within my grasp.”",
-    "license_id": "mf_manticore"
+    "description": "«Мене чують у Домі Спокою; я одягнений у Магію РА. Знай це, богохульнику: те, що існує, знаходиться в моїх руках».",
+    "license_id": "ua_mf_manticore"
   },
   {
-    "id": "ms_smite",
-    "name": "Smite",
+    "id": "ua_ms_smite",
+    "name": "Кара",
     "type": "Tech",
     "sp": 3,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HORUS",
-    "license": "Manticore",
+    "license": "Мантикора",
     "license_level": 2,
     "actions": [
       {
-        "name": "Smite",
+        "name": "Покарати",
         "activation": "Invade",
-        "detail": "You take 1d6 AP energy damage and your target must succeed on a Systems save or become Stunned until the end of their next turn. Each character can only be Stunned by this effect once per scene."
+        "detail": "Ви отримуєте 1к6 ББ шкоди Енергією та ваша ціль має пройти контркидок Систем або стати Паралізованою до кінця їх наступного ходу. Кожен персонаж може бути Паралізованим таким чином лише раз на сцену."
       },
       {
-        "name": "Sear",
+        "name": "Спопелити",
         "activation": "Invade",
-        "detail": "You take 1d6 AP energy damage and you deal 2 heat to your target for each other character of Size 1 or larger that is Engaged with or adjacent to them – including you – up to a maximum of 6 heat."
+        "detail": "Ви отримуєте 1к6 ББ шкоди Енергією та наносите 2 Тепла вашій цілі за кожного персонажа Розміру 1 або більше, що є Залучений з ними або біля них – включно з вами – до максимум 6 Тепла."
       }
     ],
-    "description": "“Go with thy face averted, thou emission of chaos! The hidden ones have overthrown thy words, thy face is turned backward, thy head is divided in two at the sides; thy skull is ripped from thy spine. Taste thou death!”",
-    "license_id": "mf_manticore"
+    "description": "«Іди, відвернувши обличчя, ти, витвір хаосу! Приховані перевернули твої слова, твоє обличчя повернуте назад, твоя голова розділена навпіл з боків; твій череп відірвано від хребта. Скуштуй смерть!»",
+    "license_id": "ua_mf_manticore"
   },
   {
-    "id": "ms_emp_pulse",
-    "name": "EMP Pulse",
+    "id": "ua_ms_emp_pulse",
+    "name": "ЕМІ Пульс",
     "sp": 2,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HORUS",
-    "license": "Manticore",
+    "license": "Мантикора",
     "license_level": 3,
     "actions": [
       {
         "activation": "Quick",
-        "detail": "You become Stunned until the end of your next turn and all characters within burst 1 without the Biological tag must succeed on a Systems save or also become Stunned until the end of their next turn. Characters other than yourself can only be Stunned 1/scene by this effect."
+        "detail": "Ви стаєте Паралізованими до кінця вашого наступного ходу та всі персонажі в межах Спалах 1 без Біологічного тегу мають пройти контркидок Систем або також стати Паралізованими до кінця їх наступного ходу. Персонажі окрім вас можуть бути Паралізовані таким чином лише 1/сцену."
       }
     ],
-    "description": "“Crawl away, APEP! Thou hateful serpent; thou shalt not copulate. Thou art put in chains and taken to the place of execution; there thy slaying shall be carried out.”",
-    "license_id": "mf_manticore"
+    "description": "«Відповзи геть, АПЕП! Ти мерзенний змію; тобі не лягати на пари. Тебе закують у кайдани та відведуть на місце страти; там тебе й стратять».",
+    "license_id": "ua_mf_manticore"
   },
   {
-    "id": "ms_lightning_generator",
-    "name": "Lightning Generator",
+    "id": "ua_ms_lightning_generator",
+    "name": "Генератор Розрядів",
     "sp": 3,
     "tags": [
       {
@@ -2427,19 +2445,26 @@
       {
         "id": "tg_heat_self",
         "val": 1
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 1
       }
     ],
     "source": "HORUS",
-    "license": "Manticore",
+    "license": "Мантикора",
     "license_level": 3,
     "actions": [
       {
         "activation": "Protocol",
-        "detail": "When you activate this protocol, take 1 heat and deal 2 energy to all characters and objects adjacent to you.<br>If you are in the Danger Zone at the start of your turn, this protocol activates automatically, but the damage increases to 4 AP energy."
+        "detail": "Коли ви активуєте цей протокол, ви отримуєте 1 Тепло та наносите 2 шкоди Енергією всім персонажам та об'єктам біля вас.<br>Якщо ви На Межі на початку свого ходу, цей протокол активується автоматично, але шкода збільшується до 4 ББ Енергією."
       }
     ],
-    "description": "“I feed upon my own fire. I am RA, who protects myself. Nothing can harm me.”",
-    "license_id": "mf_manticore"
+    "description": "«Я живлюся власним вогнем. Я — РА, який захищає себе. Ніщо не може мені зашкодити».",
+    "license_id": "ua_mf_manticore"
   },
   {
     "id": "ms_mesmer_charges",
