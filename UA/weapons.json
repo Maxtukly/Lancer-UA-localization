@@ -2335,7 +2335,7 @@
   },
   {
     "id": "ua_mw_smartgun",
-    "name": "Smartgun",
+    "name": "Розумна Гвинтівка",
     "mount": "Main",
     "type": "Rifle",
     "damage": [
@@ -2359,18 +2359,27 @@
       },
       {
         "id": "tg_smart"
+      },
+      {
+        "id": "ua_tg_accurate"
+      },
+      {
+        "id": "ua_tg_seeking"
+      },
+      {
+        "id": "ua_tg_smart"
       }
     ],
     "source": "HORUS",
-    "license": "Pegasus",
+    "license": "Пегас",
     "license_level": 1,
-    "description": "“Smart weapon” is a broad term that describes any and all weapons capable of interacting with onboard systems in order to boost their combat efficacy. Smartguns are weapons that come pre-loaded with companion software and the necessary hardware in order to interact with targeting systems and host NHPs. A popular addition to many HORUS mechs, smart weapons make for reliable kinetic delivery systems.",
+    "description": "«Розумна зброя» – це широкий термін, який описує будь-яку зброю, здатну взаємодіяти з бортовими системами для підвищення їхньої бойової ефективності. Розумні гармати – це зброя, яка постачається з попередньо завантаженим супутнім програмним забезпеченням та необхідним обладнанням для взаємодії з системами прицілювання та розміщення NHP. Розумна зброя, популярне доповнення до багатьох мехів HORUS, забезпечує надійні кінетичні системи доставки.",
     "sp": 2,
-    "license_id": "mf_pegasus"
+    "license_id": "ua_mf_pegasus"
   },
   {
     "id": "ua_mw_mimic_gun",
-    "name": "Mimic Gun",
+    "name": "Гармата Мімік",
     "mount": "Heavy",
     "type": "???",
     "no_mods": true,
@@ -2390,22 +2399,22 @@
       }
     ],
     "source": "HORUS",
-    "license": "Pegasus",
+    "license": "Пегас",
     "license_level": 2,
-    "effect": "This horrifying weapon has no basic form; it constantly contorts itself into different shapes, mimicking the weapons of other combatants. It counts as all ranged weapon types simultaneously (e.g., CQB, Rifle, etc.), but it can’t take Mods or benefit from core bonuses, although it still benefits from talents as normal.<br>At the start of combat, roll 3d20 and note the results in order: X, Y, and Z. X is its starting base Range (before modifications from talents). At the start of each of your turns after the first, the mimic gun cycles to the next result, taking that as its base Range. After Z, it cycles back to X.<br>The mimic gun does kinetic equal to 1 + half of its current base Range.<br>You may provoke the mimic gun as a full action, rolling a new set of 3d20.",
+    "effect": "Ця жахлива зброя не має однієї форми; вона постійно змінює форму, імітуючи зброю інших. Вона рахується як всі типи дальньої зброї одночасно (тобто ЗББ, Гвинтівка тощо), але вона не може бути покращина Модифікаціями або отримувати переваги від Основних Бонусів, проте вона досі отримує переваги від талантів.<br>На початку бою, киньте 3к20 та запишіть числа по порядку: X, Y, та Z. X це її початкова Дальність (перед покращенням від Талантів). На початку кожного вашого ходу окрім першого, гармата переходить до наступного результату, беручи його за свою початкову Дальність. Після Z, вона повертається до X.<br>Гармата Мімік наносить Кінетичну шкоду рівну 1 + половина початкової Дальності.<br>Ви можете провокувати Гармату Мімік повною дією, кидаючи новий набір 3к20.",
     "actions": [
       {
-        "name": "Provoke Mimic Gun",
+        "name": "Провокувати Гармату Мімік",
         "activation": "Full",
-        "detail": "Roll a new set of 3d20 to set the Mimic Gun's values."
+        "detail": "Кинье новий набір 3к20 для характеристик Гармати Міміка."
       }
     ],
-    "description": "This is not a gun.",
-    "license_id": "mf_pegasus"
+    "description": "Це не гармата.",
+    "license_id": "ua_mf_pegasus"
   },
   {
     "id": "ua_mw_autogun",
-    "name": "Autogun",
+    "name": "Автогармата",
     "mount": "Main",
     "type": "Cannon",
     "no_attack": true,
@@ -2423,19 +2432,19 @@
       }
     ],
     "source": "HORUS",
-    "license": "Pegasus",
+    "license": "Пегас",
     "license_level": 3,
     "actions": [
       {
-        "name": "Fire Autogun",
+        "name": "Вистрілити Автогарматою",
         "activation": "Free",
-        "detail": "This weapon can’t make normal attacks. Instead, you can attack with it as a free action at the end of your turn. It doesn’t benefit from or trigger your talents."
+        "detail": "Ця зброя не може робити звичайні атаки. Замість цього, ви можете атакувати нею в кінці вашого ходу вільною дією. Вона не отримує переваг від Талантів та не активує їх ефекти."
       }
     ],
-    "effect": "This weapon can’t make normal attacks. Instead, you can attack with it as a free action at the end of your turn. It doesn’t benefit from or trigger your talents.",
-    "description": "As the name implies, autoguns are automated weapons. Similar to point-defense systems, autoguns are chambered to provide effective fire against armored targets. Typically mounted on a stabilized, secondary arm, a reliably tuned autogun can be trusted to track and eliminate designated enemy units while a pilot concentrates on more specialized weapons or processes. Cheap, with malleable codebases, autoguns are common among active, armed HORUS cells.",
+    "effect": "Ця зброя не може робити звичайні атаки. Замість цього, ви можете атакувати нею в кінці вашого ходу вільною дією. Вона не отримує переваг від Талантів та не активує їх ефекти.",
+    "description": "Як випливає з назви, автогармати – це автоматизована зброя. Подібно до систем точкової оборони, автогармати мають патронники для забезпечення ефективного вогню по броньованих цілях. Зазвичай, встановлені на стабілізованій вторинній руці, надійно налаштованій автогарматі можна довірити відстеження та знищення визначених ворожих підрозділів, поки пілот зосереджується на більш спеціалізованій зброї або процесах. Дешеві, з гнучкими кодовими базами, автогармати поширені серед активних, озброєних осередків HORUS.",
     "sp": 1,
-    "license_id": "mf_pegasus"
+    "license_id": "ua_mf_pegasus"
   },
   {
     "id": "ua_mw_siege_cannon",

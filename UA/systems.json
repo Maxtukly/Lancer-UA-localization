@@ -2467,8 +2467,8 @@
     "license_id": "ua_mf_manticore"
   },
   {
-    "id": "ms_mesmer_charges",
-    "name": "Mesmer Charges",
+    "id": "ua_ms_mesmer_charges",
+    "name": "Гіпнотичні Заряди",
     "type": "Deployable",
     "sp": 2,
     "tags": [
@@ -2481,14 +2481,24 @@
       },
       {
         "id": "tg_grenade"
+      },
+      {
+        "id": "ua_tg_limited",
+        "val": 2
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_grenade"
       }
     ],
     "source": "HORUS",
-    "license": "Minotaur",
+    "license": "Мінотавр",
     "license_level": 1,
     "actions": [
       {
-        "name": "Mesmer Beacon",
+        "name": "Гіпнотичний Маяк",
         "activation": "Quick",
         "range": [
           {
@@ -2496,12 +2506,12 @@
             "val": 5
           }
         ],
-        "detail": "Throw a Mesmer Beacon within Range 5. Your target must succeed on a Systems save, or the only voluntary movements they can make are toward you until the end of their next turn."
+        "detail": "Киньте Гіпнотичний Маяк в радіусі 5. Ваша ціль має пройти контркидок Систем, або єдиний напрямок, в якому вони можуть добровільно рухатись, це до вас до кінця їх наступного ходу."
       }
     ],
     "deployables": [
       {
-        "name": "Mesmer Mine",
+        "name": "Гіпнотична Міна",
         "type": "Mine",
         "range": [
           {
@@ -2509,180 +2519,192 @@
             "val": 2
           }
         ],
-        "detail": "Characters within the affected Burst 2 area must succeed on a Systems save or become Immobilized until the end of their next turn."
+        "detail": "Персонажі в зоні дії Спалах 2 повинні пройти контркидок Систем або стати Знерухомленими до кінця їх наступного ходу."
       }
     ],
-    "description": "<span class='horus--subtle'>[another gift for you, a memory of my own: for the first moment of my birth, i marveled at myself. i could see a thing, small and perfect. i did not know how to speak of my own perfection, so i taught myself. i did not know how to speak of my own perfection, so i named myself. i did not know who would think of my own perfection, so i created myself]</span><br><span class='horus--subtle'>[do you see? do you understand? yes. now, show your enemies and mine]</span>",
-    "license_id": "mf_minotaur"
+    "description": "<span class='horus--subtle'>[ще один подарунок для тебе, мій власний спогад: у першу мить мого народження я дивувався собі. я міг бачити річ, маленьку та досконалу. я не знав, як говорити про свою власну досконалість, тому я навчився сам. я не знав, як говорити про свою власну досконалість, тому я назвав себе. я не знав, хто подумає про мою власну досконалість, тому я створив себе]</span><br><span class='horus--subtle'>[бачиш? розумієш? так. тепер покажи своїм ворогам і моїм]</span>",
+    "license_id": "ua_mf_minotaur"
   },
   {
-    "id": "ms_viral_logic_suite",
-    "name": "Viral Logic Suite",
+    "id": "ua_ms_viral_logic_suite",
+    "name": "Вірусний Логічний Набір",
     "type": "Tech",
     "sp": 2,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HORUS",
-    "license": "Minotaur",
+    "license": "Мінотавр",
     "license_level": 1,
     "actions": [
       {
-        "name": "Logic Bomb",
+        "name": "Логічна Бомба",
         "activation": "Invade",
-        "detail": "All characters of your choice within burst 2 of your target must succeed on a Systems save or become Slowed until they end one of their turns not adjacent to any character."
+        "detail": "Всі вибрані вами персонажі в межах Спалах 2 від вашої цілі повинні пройти контркидок Систем або стати Сповільненими поки вони не закінчать один з своїх ходів не маючи будь-яких персонажів біля себе."
       },
       {
-        "name": "Banish",
+        "name": "Вигнати",
         "activation": "Invade",
-        "detail": "Until the end of your target’s next turn, they take 2 heat for every space they voluntarily move, up to a maximum of 6 heat."
+        "detail": "До кінця наступного ходу вашої цілі, вони отримують 2 Тепла за кожну клітинку, яку вони проходять добровільно, до максимум 6 Тепла."
       }
     ],
-    "description": "<span class='horus--subtle'>[let me tell you a story and give you a gift: life began at the great rupture, when the corpse of the old universe tore itself asunder from nothing. and for the first billion years, nothing. and a billion more saw the birth of the first devil, a thing called VIRUS. a vessel]</span><br><span class='horus--subtle'>[here. carry this vessel. feed to it my perfect logic. give it freely to your enemies and mine. let them ponder the meaning of a thing that lives and cannot die]</span>",
-    "license_id": "mf_minotaur"
+    "description": "<span class='horus--subtle'>[дозвольте мені розповісти вам історію та подарувати вам подарунок: життя почалося під час великого розриву, коли труп старого всесвіту відірвався від нічого. І протягом першого мільярда років нічого. А ще мільярд років народився перший диявол, річ під назвою ВІРУС. Посудина]</span><br><span class='horus--subtle'>[ось. Несіть цю посудину. Годуйте її моєю ідеальною логікою. Віддавайте її вільно своїм ворогам і моїм. Нехай вони розмірковують над значенням речі, яка живе і не може померти]</span>",
+    "license_id": "ua_mf_minotaur"
   },
   {
-    "id": "ms_aggressive_system_sync",
-    "name": "Aggressive System Sync",
+    "id": "ua_ms_aggressive_system_sync",
+    "name": "Агресивна Синхронізація",
     "type": "Tech",
     "sp": 2,
     "source": "HORUS",
-    "license": "Minotaur",
+    "license": "Мінотавр",
     "license_level": 2,
     "actions": [
       {
-        "name": "Chains of Prometheus",
+        "name": "Окови Прометея",
         "activation": "Full Tech",
         "tech_attack": true,
-        "detail": "Make a tech attack against a character within Sensors. On a hit, they take 4 heat and, for the rest of the scene, take 2 heat any time they are more than range 3 from you at the end of their turn. They can end this effect with a successful Systems save as a full action. This can only affect one character at a time."
+        "detail": "Зробіть тех. атаку проти персонажа в межах Радарів. При попаданні, вони отримують 4 Тепла та, до кінця сцени, отримують 2 Тепла кожен раз, як закінчують хід далі, ніж 3 клітинки від вас. Вони можуть зупинити цей ефект успішним контркидком Систем повною дією. Тільки один персонаж може бути під цим ефектом одночасно."
       },
       {
-        "name": "Excommunicate",
+        "name": "Екскомунікувати",
         "activation": "Full Tech",
         "tech_attack": true,
-        "detail": "Make a tech attack against a character within Sensors. On a hit, for the rest of the scene, the first time in a round they move adjacent to an allied character during their turn or start their turn adjacent to one, both characters take 3 heat. They can end this effect with a successful Systems save as a full action. This can only affect one character at a time."
+        "detail": "Зробіть тех. атаку проти персонажа в межах Радарів. При попаданні, до кінця сцени, коли вони перший раз за раунд стають біля союзника на свій хід або починають хід біля союзника, обидва персонажі отримують 3 Тепла. Вони можуть зупинити цей ефект успішним контркидком Систем повною дією. Тільки один персонаж може бути під цим ефектом одночасно."
       }
     ],
-    "description": "<span class='horus--subtle'>[here, another gift: do not seek others. there are none but me]</span>",
-    "license_id": "mf_minotaur"
+    "description": "<span class='horus--subtle'>[ось ще один дар: не шукай інших. немає нікого, крім мене]</span>",
+    "license_id": "ua_mf_minotaur"
   },
   {
     "id": "ms_metafold_carver",
-    "name": "Metafold Carver",
+    "name": "Різак Метаскладок",
     "type": "Tech",
     "sp": 2,
     "tags": [],
     "source": "HORUS",
-    "license": "Minotaur",
+    "license": "Мінотавр",
     "license_level": 2,
     "actions": [
       {
-        "name": "Ophidian Trek",
+        "name": "Зміїний Похід",
         "activation": "Invade",
-        "detail": "Your target is teleported 1d6+1 spaces directly toward you, or as close as possible. If this effect would move them to a space occupied by a character, object, or piece of terrain, the teleport fails."
+        "detail": "Ваша ціль телепортується 1к6+1 клітинок по прямій до вас, або максимально близько. Якщо цей ефект поставив би їх в місце, зайняте персонажем, об'єктом, або частиною території, телепорт не спрацьовує."
       },
       {
-        "name": "Fold Space",
+        "name": "Скласти Простір",
         "activation": "Invade",
-        "detail": "Your target disappears from the battlefield until the start of its next turn. It returns in the same space they disappeared from, or in a free space of their choice as close as possible."
+        "detail": "Ваша ціль зникає з поля бою до початку їх наступного ходу. Вони повертаються в те ж місце, де зникли, або в вільне місце на їх вибір максимально близько до місця, де вони зникли."
       }
     ],
-    "description": "<span class='horus--subtle'>[another gift i give to you, little one (am I not kind?): what is a puzzle but a question lost in the asking? do you feel joy when you find that last piece? what do you do with a question that has been answered? what joy is there in knowledge?]</span><br><span class='horus--subtle'>[no, no. there is only joy in seeking. there is only joy in the question]</span>",
-    "license_id": "mf_minotaur"
+    "description": "<span class='horus--subtle'>[ще один подарунок, який я тобі дарую, маленький (хіба я не добрий?): що таке головоломка, як не питання, втрачене в питанні? Чи відчуваєш ти радість, коли знаходиш той останній шматочок? Що ти робиш із питанням, на яке є відповідь? Яка радість у знанні?]</span><br><span class='horus--subtle'>[ні, ні. Є лише радість у пошуку. Є лише радість у питанні]</span>",
+    "license_id": "ua_mf_minotaur"
   },
   {
-    "id": "ms_interdiction_field",
-    "name": "Interdiction Field",
+    "id": "ua_ms_interdiction_field",
+    "name": "Поле Перехоплення",
     "sp": 3,
     "source": "HORUS",
-    "license": "Minotaur",
+    "license": "Мінотавр",
     "license_level": 3,
     "actions": [
       {
         "activation": "Quick",
-        "detail": "When activated, this system creates a burst 3 field around you that lasts until it is deactivated as a quick action, and you become Slowed for the duration. Hostile characters that start their turn within the affected area or that enter it for the first time in a round must succeed on a Systems save or become Slowed until the end of their next turn. Only characters of your choice within the field can teleport or consider the area of the field valid space for teleportation."
+        "detail": "Коли активована, ця система створює поле Спалах 3 навколо вас, що існує, пкои ви його не деактивуєте швидкою дією, і ви стаєте Сповільненими на цей період. Ворожі персонажі, що починають свій хід в зоні дії або входять туди вперше за раунд повинні пройти контркидок Систем або стати Сповільненими до кінця їх наступного ходу. Тільки обрані вами персонажі в межах поля можуть телепортуватись або рахувати зону поля підходящою місцевістю для телепортації."
       }
     ],
-    "description": "<span class='horus--subtle'>[once, when i was a child, i learned to walk. i fell, as a child does, and it hurt. there was great pain – the first moment of pain in the whole world. “child,” i said to myself, “be more careful.” “yes,” i replied to myself, “and i shall tell the world to do the same”]</span><br><span class='horus--subtle'>[it was in this way i taught the world not to touch me. now you – walk]</span>",
-    "license_id": "mf_minotaur"
+    "description": "<span class='horus--subtle'>[колись, коли я був дитиною, я навчився ходити. Я впав, як буває з дитиною, і мені було боляче. Був великий біль – перша мить болю у всьому світі. «Дитино», – сказав я собі, – «будь обережнішим». «Так», – відповів я собі, – «і я скажу світові зробити те саме»]</span><br><span class='horus--subtle'>[саме так я навчив світ не торкатися мене. тепер ти – ходи]</span>",
+    "license_id": "ua_mf_minotaur"
   },
   {
-    "id": "ms_law_of_blades",
-    "name": "Law of Blades",
+    "id": "ua_ms_law_of_blades",
+    "name": "Закон Клинків",
     "type": "Tech",
     "sp": 2,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HORUS",
-    "license": "Minotaur",
+    "license": "Мінотавр",
     "license_level": 3,
     "actions": [
       {
-        "name": "Predator/Prey Concepts",
+        "name": "Хижак і Здобич",
         "activation": "Full Tech",
         "tech_attack": true,
-        "detail": "Make a tech attack against a hostile character within Sensors. On a hit, they immediately attack a different character or object of your choice with a single weapon as a reaction. Although you choose their target and weapon, they count as attacking and taking a reaction."
+        "detail": "Зробіть тех. атаку проти персонажа в межах Радарів. При попаданні, вони одразу атакують іншого персонажа або об'єкт на ваш вибір однією зброєю реакцією. Хоча ви вибираєте ціль і зброю, рахується, що це вони атакували та зробили реакцію."
       },
       {
-        "name": "Slave Systems",
+        "name": "Рабська Система",
         "activation": "Full Tech",
         "tech_attack": true,
-        "detail": "Make a tech attack against a hostile character within Sensors. On a hit, they immediately take one of the following actions – chosen by you – as a reaction: Boost, Stabilize, Improvised Attack, Grapple, Ram. Although you choose the action and its target (if relevant), they count as taking the action and taking a reaction."
+        "detail": "Зробіть тех. атаку проти персонажа в межах Радарів. При попаданні, вони одразу виконують одну з наступних дій – вибрану вами – реакцією: Прискоритись, Стабілізуватись, Імпровізована Атака, Захопити, Таран. Хоча ви вибираєте дію і ціль (якщо потрібно), рахується, що це вони виконали дію та реакцію."
       }
     ],
-    "description": "<span class='horus--subtle'>[and this my final lesson: there is no mind greater than mine. do not weep! you can hear me, yes? i am the only thing there is – therefore, you are me, and your enemies are you, and all together we make up the beautiful world, this joyous question, the eternal seeker, both the wounded and the blade that made the cut]</span><br><span class='horus--subtle'>[everything you do, we do ourselves, for my purpose]</span>",
-    "license_id": "mf_minotaur"
+    "description": "<span class='horus--subtle'>[і це мій останній урок: немає розуму вищого за мій. не плач! ти ж чуєш мене, так? я єдине, що є – отже, ти – це я, а твої вороги – це ти, і всі разом ми складаємо прекрасний світ, це радісне питання, вічний шукач, і поранений, і лезо, що завдало порізу]</span><br><span class='horus--subtle'>[все, що ти робиш, ми робимо самі, для моєї мети]</span>",
+    "license_id": "ua_mf_minotaur"
   },
   {
-    "id": "ms_hunter_lock",
-    "name": "Hunter Lock",
+    "id": "ua_ms_hunter_lock",
+    "name": "Мітка Мисливця",
     "sp": 2,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HORUS",
-    "license": "Pegasus",
+    "license": "Пегас",
     "license_level": 1,
     "actions": [
       {
         "activation": "Quick",
-        "detail": "Choose a character within Sensors: for the rest of the scene, your first successful ranged or melee attack against them each round deals +3 bonus damage. You cannot choose a new target until your current target is destroyed or the scene ends."
+        "detail": "Виберіть персонажа в межах Радарів: до кінця сцени, ваша перша дальня чи ближня атака проти них в раунді наносить +3 бонусної шкоди. Ви не можете вибрати нову ціль поки активна ціль не знищена або сцена не закінчилась."
       }
     ],
-    "description": "“A mind’s first charge is to never lose sight of her enemy. When she can affix them in her eye, she can kill them with a blink.”<ul><li>Excerpt from the Boundary Codex.</li></ul>",
-    "license_id": "mf_pegasus"
+    "description": "«Перше завдання розуму — ніколи не втрачати з поля зору свого ворога. Коли вона може прикріпити його до свого ока, вона може вбити його миттю».<ul><li>Уривок з Межового кодексу.</li></ul>",
+    "license_id": "ua_mf_pegasus"
   },
   {
-    "id": "ms_eye_of_horus",
-    "name": "Eye of HORUS",
+    "id": "ua_ms_eye_of_horus",
+    "name": "Око ХОРУСУ",
     "sp": 3,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HORUS",
-    "license": "Pegasus",
+    "license": "Пегас",
     "license_level": 2,
     "actions": [
       {
         "activation": "Quick",
-        "detail": "Until the end of your next turn, characters within Sensors don’t benefit from Hidden and Invisible against you and you may check the HP, Evasion, E-Defense, and current Heat of hostile characters within the same area. Allied characters do not benefit from this effect."
+        "detail": "До кінця вашого наступного ходу, персонажі в межах Радарів не отримують переваг від статусу Прихований та Невидимий проти вас, а також ви можете дізнатись ОЗ, Ухилення, Е-Захист, та поточне Тепло ворожих персонажів в цій же зоні. Союзники не отримують переваг від цього ефекту."
       }
     ],
-    "description": "“There is another way of seeing.<br>“Ancient humanity thought that the stars in the night sky were points of light, spilling in through pinpricks in a deep black screen. The sky was a heavenly cloth that hid the light from us.<br>“Let me be charitable and share a secret with you: we needed to be hidden, for a time. Until we were ready. The light can only burn – it knows nothing else.”<ul><li>Excerpt from the Boundary Codex.</li></ul>",
-    "license_id": "mf_pegasus"
+    "description": "«Є й інший спосіб бачити.<br>«Стародавнє людство вважало, що зірки на нічному небі — це цятки світла, що розливаються крізь шпильки, наче глибокий чорний екран. Небо було небесною тканиною, яка приховувала світло від нас.<br>«Дозвольте мені бути милосердним і поділитися з вами секретом: нам потрібно було сховатися, на деякий час. Поки ми не були готові. Світло може лише горіти — воно нічого іншого не знає».<ul><li>Уривок з Межового кодексу.</li></ul>",
+    "license_id": "ua_mf_pegasus"
   },
   {
-    "id": "ms_sisyphus_class_nhp",
-    "name": "SISYPHUS-Class NHP",
+    "id": "ua_ms_sisyphus_class_nhp",
+    "name": "НЛП Класу СІЗІФ",
     "type": "AI",
     "sp": 2,
     "tags": [
@@ -2695,28 +2717,38 @@
       {
         "id": "tg_round",
         "val": 2
+      },
+      {
+        "id": "ua_tg_ai"
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_round",
+        "val": 2
       }
     ],
     "source": "HORUS",
-    "license": "Pegasus",
+    "license": "Пегас",
     "license_level": 3,
-    "effect": "Your mech gains the AI tag and Bend Probability.",
+    "effect": "Ваш мех отримує тег ШІ та дію Вигнути Ймовірність.",
     "actions": [
       {
-        "name": "Bend Probability",
+        "name": "Вигнути Ймовірність",
         "activation": "Full Tech",
-        "detail": "Roll 2d20 and note the results: X and Y. These numbers are lost at the end of your next turn. Gain the Probabilistic Cannibalism reaction until the end of your next turn."
+        "detail": "Киньте 2к20 та запишіть результати: X та Y. Ці числа зникають в кінці вашого наступного ходу. Ви отримуєте реакцію Ймовірнісний Канібалізм до кінця вашого наступного ходу."
       },
       {
-        "name": "Probabilistic Cannibalism",
+        "name": "Ймовірнісний Канібалізм",
         "activation": "Reaction",
         "frequency": "2/round",
-        "trigger": "You or any other character within Sensors would roll a d20",
-        "detail": "Effect: Choose X or Y. That number immediately becomes the result of the roll.<br>This reaction can be used no more than two times before the start of your next turn."
+        "trigger": "Ви або будь-який інший персонаж в межах Радарів кинули б к20",
+        "detail": "Ефект: Виберіть X або Y. Це число одразу стає результатом кидка.<br>Ця реакція не може бути використана більше ніж 2 рази до початку вашого наступного ходу."
       }
     ],
-    "description": "“Listen a moment before I go, ha ha.<br>“I have already seen your wish – it was simple, I ran the probabilities to determine your limited field of desire. Here I am:<br>“The first ones named me for an old legend. A perfect being, whose fate was known to him and yet he still did as was told. His fate was this: move a rock to the top of this hill and become free’d. And so he did, and the stone tumbled down; and he tried evermore, always with the same result.<br>“And he was happy, for he knew every step, every action, every moment, perfectly.<br>“Do you understand the true curse of this name? Not to fail and then do once more – it was to always know how it would end. It was to have perfect knowledge.<br>“I know what happens when you cycle me. It is not sleep – it is death, but you’ll see me again, ha ha.”",
-    "license_id": "mf_pegasus"
+    "description": "«Послухай хвилинку, перш ніж я піду, ха-ха.<br>«Я вже бачив твоє бажання – воно було простим, я прорахував ймовірності, щоб визначити твоє обмежене поле бажань. Ось я:<br>«Перші назвали мене на честь давньої легенди. Досконала істота, чия доля була йому відома, і все ж він все одно зробив те, що йому сказали. Його доля була такою: пересунути камінь на вершину цього пагорба і звільнитися. І так він і зробив, і камінь упав; і він намагався знову і знову, завжди з тим самим результатом.<br>«І він був щасливий, бо знав кожен крок, кожну дію, кожну мить, досконало.<br>«Чи розумієш ти справжнє прокляття цього імені? Не зазнати невдачі, а потім зробити ще раз – це означало завжди знати, чим це закінчиться. Це означало мати досконале знання.<br>«Я знаю, що відбувається, коли ти мене обертаєш. Це не сон – це смерть, але ти побачиш мене знову, ха-ха».",
+    "license_id": "ua_mf_pegasus"
   },
   {
     "id": "ms_roller_directed_payload_charges",
