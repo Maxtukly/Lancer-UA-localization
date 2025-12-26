@@ -2448,15 +2448,15 @@
   },
   {
     "id": "ua_mw_siege_cannon",
-    "name": "Siege Cannon",
+    "name": "Облогова Гармата",
     "mount": "Superheavy",
     "type": "Cannon",
     "source": "HA",
-    "license": "Barbarossa",
+    "license": "Барбаросса",
     "license_level": 3,
     "profiles": [
       {
-        "name": "Siege Mode",
+        "name": "Режим Облоги",
         "range": [
           {
             "type": "Range",
@@ -2473,7 +2473,7 @@
             "val": "3d6"
           }
         ],
-        "on_attack": "Choose to fire in either siege mode or direct fire mode.",
+        "on_attack": "Виберіть облоговий режим або режим прямого вогню.",
         "tags": [
           {
             "id": "tg_arcing"
@@ -2487,11 +2487,24 @@
           {
             "id": "tg_heat_self",
             "val": 4
+          },
+          {
+            "id": "ua_tg_arcing"
+          },
+          {
+            "id": "ua_tg_ordnance"
+          },
+          {
+            "id": "ua_tg_loading"
+          },
+          {
+            "id": "ua_tg_heat_self",
+            "val": 4
           }
         ]
       },
       {
-        "name": "Direct Fire Mode",
+        "name": "Режим Прямого Вогню",
         "range": [
           {
             "type": "Range",
@@ -2504,7 +2517,7 @@
             "val": "3d6"
           }
         ],
-        "on_attack": "Choose to fire in either siege mode or direct fire mode.",
+        "on_attack": "Виберіть облоговий режим або режим прямого вогню.",
         "tags": [
           {
             "id": "tg_knockback",
@@ -2513,12 +2526,20 @@
           {
             "id": "tg_heat_self",
             "val": 2
+          },
+          {
+            "id": "ua_tg_knockback",
+            "val": 2
+          },
+          {
+            "id": "ua_tg_heat_self",
+            "val": 2
           }
         ]
       }
     ],
-    "description": "The siege cannon is the Armory’s quintessential artillery piece: a howitzer cannon fed by an automated loading system. Typically mounted on long-range mechs deployed in artillery or squad-support roles, siege cannons are capable of both indirect and direct fire as the situation demands with variable ammunition options.",
-    "license_id": "mf_barbarossa"
+    "description": "Облогова гармата — це квінтесенція артилерійської зброї: гаубиця, що живиться автоматизованою системою заряджання. Зазвичай вона встановлюється на далекобійних механізмах, що використовуються в артилерійських або допоміжних ролях, і здатні вести як прямий, так і непрямий вогонь, залежно від ситуації, зі змінними варіантами боєприпасів.",
+    "license_id": "ua_mf_barbarossa"
   },
   {
     "id": "ua_mw_krakatoa_thermobaric_flamethrower",

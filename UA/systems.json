@@ -2751,8 +2751,8 @@
     "license_id": "ua_mf_pegasus"
   },
   {
-    "id": "ms_roller_directed_payload_charges",
-    "name": "“Roller” Directed Payload Charges",
+    "id": "ua_ms_roller_directed_payload_charges",
+    "name": "Заряди Напрямленої Дії “Перекотиполе”",
     "type": "Deployable",
     "sp": 2,
     "tags": [
@@ -2765,26 +2765,36 @@
       },
       {
         "id": "tg_grenade"
+      },
+      {
+        "id": "ua_tg_limited",
+        "val": 2
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_grenade"
       }
     ],
     "source": "HA",
-    "license": "Barbarossa",
+    "license": "Барбаросса",
     "license_level": 1,
     "actions": [
       {
-        "name": "Roller Grenade",
+        "name": "Бродяча Граната",
         "damage": [
           {
             "type": "Explosive",
             "val": "1d6+3"
           }
         ],
-        "detail": "Instead of throwing this grenade, it rolls along a line 10 path directly from you, bouncing over obstructions and objects up to Size 1 and passing through holes or gaps no smaller than Size 1/2. It detonates when it moves through or adjacent to the space occupied by any character: they must succeed on an Agility save or take 1d6+3 explosive damage and be knocked 3 spaces in the direction the grenade was rolled. On a success, they take half damage and aren’t knocked back."
+        "detail": "Замість того, щоб кидати цю гранату, вона котиться по шляху Лінія 10 прямо від вас, перескакуючи перешкоди і об'єкти не більше Розміру 1 та проскакуючи крізь отвори та щілини не менше Розміру 1/2. Вона детонує коли вона прокочується крізь місце або біля місця зайнятого будь-яким іншим персонажем: вони мають пройти контркидок Спритності або отримати 1к6+3 шкоди Вибухом та бути відштовхнутими на 3 клітинки в напрямку руху гранати. За успіху, вони отримують половину шкоди та не відштовхуються."
       }
     ],
     "deployables": [
       {
-        "name": "Bouncing Mine",
+        "name": "Стрибаюча Міна",
         "type": "Mine",
         "range": [
           {
@@ -2792,41 +2802,47 @@
             "val": 1
           }
         ],
-        "detail": "This mine detonates when a flying character passes over or adjacent to it, up to 10 spaces high. The mine launches itself upwards and detonates: all characters within the affected area must succeed on a Systems save or take 2d6 explosive damage and immediately land (this counts as falling without any damage); additionally, they can’t fly until the end of their next turn. On a success, they take half damage and are otherwise unaffected.",
+        "detail": "Ця міна детонує, коли літаючий персонаж проходить над нею або біля неї, не вище 10 клітинок над нею. Міна вистрілює в гору і детонує: всі персонажі в зоні дії повинні пройти контркидок Систем або отримати 2к6 шкоди Вибухом та негайно приземлитись (рахується як падіння без шкоди); також вони не можуть літати до кінця свого наступного ходу. За успіху, вони отримують половину шкоди та не попадають під інші ефекти міни.",
         "tags": [
           {
             "id": "tg_smart"
+          },
+          {
+            "id": "ua_tg_smart"
           }
         ]
       }
     ],
-    "description": "Semi-Autonomous Directed Payload Charges – “roller charges” in the colloquial – propel themselves around cover, through corridors, and across uneven terrain, seeking out and detonating near hostile targets. Armory legionnaires have taken to naming individual rollers, but mascot-attachment is unadvisable.",
-    "license_id": "mf_barbarossa"
+    "description": "Напівавтономні заряди спрямованого корисного навантаження – розмовною мовою «роликові заряди» – переміщуються по укриттях, коридорах та по нерівній місцевості, шукаючи та детонуючи поблизу ворожих цілей. Легіонери збройової армії почали давати назви окремим каткам, але прикріплення до них талісманів недоцільно.",
+    "license_id": "ua_mf_barbarossa"
   },
   {
-    "id": "ms_siege_stabilizers",
-    "name": "Siege Stabilizers",
+    "id": "ua_ms_siege_stabilizers",
+    "name": "Облогові Стабілізатори",
     "sp": 1,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HA",
-    "license": "Barbarossa",
+    "license": "Барбаросса",
     "license_level": 1,
     "actions": [
       {
         "activation": "Quick",
-        "detail": "Your mech’s stabilizers extend (or retract). While they are extended, your ranged attacks gain +5 range, but you become Immobilized, can’t make melee attacks, and can’t make ranged attacks against or centered on characters, objects, or spaces within range 5."
+        "detail": "Стабілізатори вашого меха висуваються(або засуваються). Поки вони висунуті, ваші дальні атаки отримують +5 Дальності, але ви стаєте Знерухомленими, не можете робити ближні атаки, та не можете робити атаки проти або з центром на персонажах, об'єктах, або місцях в межах радіусу 5."
       }
     ],
-    "description": "Some weapons require further stabilization for optimal use. With Armory-designed siege stabilizers installed, a mech becomes a stable firing platform for any weapon.",
-    "license_id": "mf_barbarossa"
+    "description": "Деяка зброя потребує додаткової стабілізації для оптимального використання. Завдяки встановленню стабілізаторів облоги, розроблених Armory, мех стає стабільною вогневою платформою для будь-якої зброї.",
+    "license_id": "ua_mf_barbarossa"
   },
   {
-    "id": "ms_autoloader_drone",
-    "name": "Autoloader Drone",
+    "id": "ua_ms_autoloader_drone",
+    "name": "Перезарядний Дрон",
     "type": "Drone",
     "sp": 2,
     "tags": [
@@ -2836,45 +2852,52 @@
       },
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_limited",
+        "val": 1
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HA",
-    "license": "Barbarossa",
+    "license": "Барбаросса",
     "license_level": 2,
-    "effect": "Expend a charge to deploy this autoloader drone to any adjacent space.",
+    "effect": "Витратьте заряд, щоб розмістити Перезарядний Дрон в будь-якому сусідньому місці.",
     "deployables": [
       {
         "type": "Drone",
-        "name": "Autoloader Drone",
+        "name": "Перезарядний Дрон",
         "size": 0.5,
         "hp": 5,
         "edef": 10,
         "evasion": 10,
-        "detail": "1/round, one character adjacent to it may reload a Loading weapon as a quick action. It deactivates at the end of the scene."
+        "detail": "1/раунд, один персонаж біля дрона може може перезарядити одну Зарядну зброю швидкою дією. Дрон деактивується в кінці сцени."
       }
     ],
-    "description": "Autoloader drones are many-limbed machines that assist their team by loading ordnance, maintaining powerline hookups, and cycling magazine-fed weapons, in addition to many other physical tasks.",
-    "license_id": "mf_barbarossa"
+    "description": "Дрони з автозаряджанням — це машини з багатьма кінцівками, які допомагають своїй команді завантажувати боєприпаси, підтримувати підключення до ліній електропередач та перезаряджати зброю з магазинного живлення, окрім багатьох інших фізичних завдань.",
+    "license_id": "ua_mf_barbarossa"
   },
   {
-    "id": "ms_flak_launcher",
-    "name": "Flak Launcher",
+    "id": "ua_ms_flak_launcher",
+    "name": "Зенітна Гармата",
     "sp": 2,
     "source": "HA",
-    "license": "Barbarossa",
+    "license": "Барбаросса",
     "license_level": 2,
     "actions": [
       {
         "activation": "Quick",
-        "detail": "Choose a flying character within range 15 and line of sight. They must succeed on an Agility save or immediately land (this counts as falling without any damage), and additionally become Slowed and can’t fly until the end of their next turn."
+        "detail": "Виберіть літаючого персонажа в межах радіусу 15 та лінії видимості. Вони повинні пройти контркидок Спритності або негайно приземлитись (рахується як падіння без шкоди), а також стають Сповільненими і не можуть літати до кінця їх наступного ходу."
       }
     ],
-    "description": "Designed for use against atmospheric fliers, these anti-air autocannons fire simple, proximity or impact-detonated shells effective against light armor, organic, and subaltern targets.",
-    "license_id": "mf_barbarossa"
+    "description": "Розроблені для боротьби з атмосферними літаючими апаратами, ці зенітні автоматичні гармати стріляють простими снарядами, що детонують на близькій відстані або від удару, ефективними проти легкоброньованих, органічних та нижчих цілей.",
+    "license_id": "ua_mf_barbarossa"
   },
   {
-    "id": "ms_external_ammo_feed",
-    "name": "External Ammo Feed",
+    "id": "ua_ms_external_ammo_feed",
+    "name": "Зовнішнє Подання Набоїв",
     "sp": 3,
     "tags": [
       {
@@ -2883,19 +2906,26 @@
       {
         "id": "tg_heat_self",
         "val": "1d3+1"
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": "1d3+1"
       }
     ],
     "source": "HA",
-    "license": "Barbarossa",
+    "license": "Барбаросса",
     "license_level": 3,
     "actions": [
       {
         "activation": "Quick",
-        "detail": "1/round, you can activate this system to reload a Loading weapon."
+        "detail": "1/раунд, ви можете активувати цю систему, щоб перезарядити одну Зарядну зброю."
       }
     ],
-    "description": "An external ammo feed is any sort of ammunition beyond what is carried in a mech’s integrated storage: from magazines strapped to bodies or limbs; battery packs attached to hip clasps; or massive, dorsal-mounted ammunition and charge packs, externals ensure that pilots have more than enough boom to get the job done.",
-    "license_id": "mf_barbarossa"
+    "description": "Зовнішня подача боєприпасів — це будь-які боєприпаси, окрім тих, що перевозяться у вбудованому сховищі меха: від магазинів, прикріплених до тіла або кінцівок; акумуляторних блоків, прикріплених до стегон; або масивних, встановлених на спині блоків боєприпасів та зарядів, зовнішні пристрої гарантують, що пілоти мають більш ніж достатньо стріли для виконання завдання.",
+    "license_id": "ua_mf_barbarossa"
   },
   {
     "id": "ms_explosive_vents",
