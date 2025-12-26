@@ -2543,7 +2543,7 @@
   },
   {
     "id": "ua_mw_krakatoa_thermobaric_flamethrower",
-    "name": "Krakatoa Thermobaric Flamethrower",
+    "name": "Термобаричний Вогнемет КРАКАТОА",
     "mount": "Heavy",
     "type": "CQB",
     "damage": [
@@ -2563,14 +2563,14 @@
       }
     ],
     "source": "HA",
-    "license": "Genghis",
+    "license": "Чингісхан",
     "license_level": 1,
-    "description": "Between the thick arboreal environment of Hercynia, the swarm tactics of the Egregorians, and the ineffectual performance of slug ammunition, the need for wide-effect weapons was apparent. GMS quick developed the Krakatoa – a thermobaric flamethrower – and disseminated it to affiliates. The Krakatoa was quickly adopted by Union’s Marine Expeditionary Forces, seeing heavy use in the depths of the Hercynian continental jungles thanks to its stability, reliability, and stopping power.<br>Later reworked and adopted by the Armory following the resolution of the Hercynian Crisis, the Krakatoa has become a popular tool for the creation of area-of-denial firebreaks.",
-    "license_id": "mf_genghis"
+    "description": "Через густий деревний ландшафт Герцинії, ройову тактику егрегоріанців та неефективну дію кулеметних боєприпасів, потреба в зброї широкого заходу була очевидною. GMS швидко розробила Krakatoa – термобаричний вогнемет – та поширила його серед своїх філій. Krakatoa був швидко прийнятий на озброєння Морськими експедиційними силами Союзу, широко застосовуючись у глибинах континентальних джунглів Герцинії завдяки своїй стабільності, надійності та зупиняючій силі.<br>Пізніше, перероблений та прийнятий Арсеналом після вирішення Герцинської кризи, Krakatoa став популярним інструментом для створення протипожежних смуг.",
+    "license_id": "ua_mf_genghis"
   },
   {
     "id": "ua_mw_plasma_thrower",
-    "name": "Plasma Thrower",
+    "name": "Плазмомет",
     "mount": "Superheavy",
     "type": "CQB",
     "damage": [
@@ -2597,19 +2597,23 @@
       {
         "id": "tg_heat_self",
         "val": 4
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 4
       }
     ],
     "source": "HA",
-    "license": "Genghis",
+    "license": "Чингісхан",
     "license_level": 3,
-    "effect": "Can be fired as Cone 7 <i>or</i> Line 10",
-    "on_attack": "White-hot flames continue to burn in 3 free spaces of your choice within the affected area, lasting for the rest of the scene. When characters start their turn in one of these spaces or enter one for the first time in a round, they take 1d6 energy damage.",
-    "description": "The plasma thrower emerged too late in the Hercynian Crisis to see widespread use in the field. The scarce data gathered from the MEF squadrons that used it suggest that plasma throwers would have had a tremendous impact on the outcomes of several major battles that occurred during the bloodiest phase of the Crisis.",
-    "license_id": "mf_genghis"
+    "effect": "Може бути використаний в Конус 7 <i>або</i> Лінія 10",
+    "on_attack": "Розпечені вогні продовжують горіти у 3 вільних місцях в межах зони дії, залишаючись до кінця сцени. Коли персонажі починають свій хід в такому місці або заходять туди вперше за раунд, вони отримують 1к6 Шкоди Енергією.",
+    "description": "Плазмомети з'явилися занадто пізно під час Герцинської кризи, щоб отримати широке застосування в польових умовах. Обмежені дані, зібрані від ескадрилей MEF, які їх використовували, свідчать про те, що плазмомети мали величезний вплив на результати кількох великих битв, що відбулися під час найкривавішої фази кризи.",
+    "license_id": "ua_mf_genghis"
   },
   {
     "id": "ua_mw_stub_cannon",
-    "name": "Stub Cannon",
+    "name": "Гармата ПЕНЬ",
     "mount": "Auxiliary",
     "type": "Cannon",
     "damage": [
@@ -2632,17 +2636,25 @@
       {
         "id": "tg_knockback",
         "val": 1
+      },
+      {
+        "id": "ua_tg_limited",
+        "val": 6
+      },
+      {
+        "id": "ua_tg_knockback",
+        "val": 1
       }
     ],
     "source": "HA",
-    "license": "Iskander",
+    "license": "Іскандер",
     "license_level": 1,
-    "description": "The stub cannon is a supercompact rotary cannon – short-range, but suitable for integration into hardpoints and manipulators.",
-    "license_id": "mf_iskander"
+    "description": "Одноствольна гармата — це надкомпактна роторна гармата — малої дальності, але придатна для інтеграції у вузли підвіски та маніпулятори.",
+    "license_id": "ua_mf_iskander"
   },
   {
     "id": "ua_mw_gravity_gun",
-    "name": "Gravity Gun",
+    "name": "Гравітаційна Гвинтівка",
     "no_mods": true,
     "no_core_bonus": true,
     "mount": "Heavy",
@@ -2659,15 +2671,15 @@
       }
     ],
     "source": "HA",
-    "license": "Iskander",
+    "license": "Іскандер",
     "license_level": 2,
-    "on_attack": "Characters within the affected area must succeed on a Hull save or take 1d6 energy damage and be pulled as close to the center of the blast possible. This weapon cannot be modified or benefit from core bonuses.",
-    "description": "“The complex negotiations of gravity and time, shattered in an instant by a machine that can pluck waves like a player strums the strings of a guitar.<br>We’ve weaponized the force that holds all things in its embrace. What could go wrong?”",
-    "license_id": "mf_iskander"
+    "on_attack": "Персонажі в зоні дії мають пройти контркидок Корпусу або отримати 1к6 шкоди Енергією та бути притягнутими максимально близько до центру вибуху. Ця зброя не може бути модифікована, та не може отримувати переваг від Основних Бонусів.",
+    "description": "«Складні переговори гравітації та часу, миттєво зруйновані машиною, здатною виривати хвилі, як музикант перебирає струни гітари.<br>Ми перетворили силу, яка тримає все в своїх обіймах, на зброю. Що може піти не так?»",
+    "license_id": "ua_mf_iskander"
   },
   {
     "id": "ua_mw_displacer",
-    "name": "Displacer",
+    "name": "Зміщувач",
     "mount": "Main",
     "type": "Rifle",
     "damage": [
@@ -2699,13 +2711,26 @@
       {
         "id": "tg_heat_self",
         "val": 10
+      },
+      {
+        "id": "ua_tg_ap"
+      },
+      {
+        "id": "ua_tg_loading"
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 10
       }
     ],
     "source": "HA",
-    "license": "Napoleon",
+    "license": "Наполеон",
     "license_level": 3,
-    "description": "The Displacer is the result of ongoing blinkspace exposure tests and refinement of standard interstellar travel methods. In terms of appearance, the Displacer could be mistaken for a conventional energy rifle, but it requires a massive secondary, dorsal-mounted reactor: when fired, the Displacer identifies a bubble of local space (size and location determined on an ad hoc basis by the user) and snaps it into blinkspace. The destination of the bubble is unknown, but the effect is dramatic: anything inside simply ceases to exist in this dimension, transported somewhere in the void of blinkspace. The Displacer makes no sound when fired, but the sudden and necessary venting of its power supply is tremendous; similarly, the heatwave of its backblast vent is deadly to any unshielded personnel exposed to it.",
-    "license_id": "mf_napoleon"
+    "description": "«Витісняльник» – це результат поточних випробувань впливу блискавкового простору та вдосконалення стандартних методів міжзоряних подорожей. З точки зору зовнішнього вигляду, «Витісняльник» можна сплутати зі звичайною енергетичною гвинтівкою, але він вимагає масивного вторинного реактора, встановленого на спині: під час пострілу «Витісняльник» ідентифікує бульбашку в локальному просторі (розмір і розташування визначаються користувачем на індивідуальній основі) і переміщує її в блискавковий простір. Пункт призначення бульбашки невідомий, але ефект вражаючий: все, що знаходиться всередині, просто перестає існувати в цьому вимірі, переносячись кудись у порожнечу блискавкового простору. «Витісняльник» не видає жодного звуку під час пострілу, але раптове та необхідне вивільнення його джерела живлення є величезним; так само теплова хвиля його зворотного випромінювання смертельно небезпечна для будь-якого незахищеного персоналу, який піддається її впливу.",
+    "license_id": "ua_mf_napoleon"
   },
   {
     "id": "ua_mw_shatterhead_colony_missiles",

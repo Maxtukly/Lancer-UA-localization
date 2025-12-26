@@ -2928,8 +2928,8 @@
     "license_id": "ua_mf_barbarossa"
   },
   {
-    "id": "ms_explosive_vents",
-    "name": "Explosive Vents",
+    "id": "ua_ms_explosive_vents",
+    "name": "Вибухові Клапани",
     "sp": 2,
     "tags": [
       {
@@ -2938,18 +2938,25 @@
       {
         "id": "tg_round",
         "val": 1
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_round",
+        "val": 1
       }
     ],
     "source": "HA",
-    "license": "Genghis",
+    "license": "Чингісхан",
     "license_level": 1,
-    "effect": "When you clear all heat or take stress, your mech’s cooling vents open and unleash a burst 1 explosion. Characters within the affected area take 2 heat and 2 burn.",
-    "description": "With the right tweaks, it becomes possible to dump excess heat into the area directly surrounding a chassis. Explosive venting is an unsanctioned, unsafe method of sudden cooling that has nevertheless been adopted by many pilots.",
-    "license_id": "mf_genghis"
+    "effect": "Коли ви позбуваєтесь всього Тепла або отримуєте шкоду до Стресу, охолоджувальні клапани вашого меха відкриваються та випускають вибух розміру Спалах 1. Персонажі в зоні дії отримують 2 Тепла та 2 Полум'я.",
+    "description": "За допомогою правильних налаштувань стає можливим скидати надлишкове тепло в область, що безпосередньо оточує шасі. Вибухове вентилювання – це несанкціонований, небезпечний метод раптового охолодження, який, тим не менш, застосовується багатьма пілотами.",
+    "license_id": "ua_mf_genghis"
   },
   {
-    "id": "ms_havok_charges",
-    "name": "HAVOK Charges",
+    "id": "ua_ms_havok_charges",
+    "name": "Заряди ЗНИЩЕННЯ",
     "type": "Deployable",
     "sp": 2,
     "tags": [
@@ -2962,14 +2969,24 @@
       },
       {
         "id": "tg_grenade"
+      },
+      {
+        "id": "ua_tg_limited",
+        "val": 2
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_grenade"
       }
     ],
     "source": "HA",
-    "license": "Genghis",
+    "license": "Чингісхан",
     "license_level": 2,
     "actions": [
       {
-        "name": "Napalm Grenade",
+        "name": "Напалмова Граната",
         "range": [
           {
             "type": "Range",
@@ -2986,12 +3003,12 @@
             "val": 2
           }
         ],
-        "detail": "Throw a Napalm Grenade within Range 5. This grenade releases a spray of napalm in a line 5 path of your choice from its impact location. Characters within the affected area must succeed on an Agility save or take 2 burn. On a success, they take 1 burn."
+        "detail": "Киньте Напалмову Гранату в радіусі 5. Ця граната виприскує струмінь напалму Лінія 5 на ваш вибір від місця падіння. Персонажі в зоні дії повинні пройти контркидок Спритності або отримати 2 Полум'я. За успіху, вони отримують 1 Полум'я."
       }
     ],
     "deployables": [
       {
-        "name": "HAVOK Mine",
+        "name": "Міна ЗНИЩЕННЯ",
         "type": "Mine",
         "range": [
           {
@@ -2999,36 +3016,39 @@
             "val": 5
           }
         ],
-        "detail": "When a character moves over or adjacent to this mine, it detonates with a focused explosion in a line 5 path in the direction of the character who triggered it. Characters within the affected area must succeed on an Agility save or take 4 burn. On a success, they take 2 burn."
+        "detail": "Коле персонажі рухається по міні або біля неї, вона детонує та створює концентрований вибух форми Лінія 5 в напрямку персонажа, що спровокував вибух. Персонажі в зоні дії повинні пройти контркидок Спритності або отримати 4 Полум'я. За успіху, вони отримують 2 Полум'я."
       }
     ],
-    "description": "FOR USE IN: Urban, post-urban, and high-density terrestrial environments. High O2 concentration preferred.<br>FOR USE AGAINST: Organic targets; hardened targets vulnerable to caustic/corrosive degradation; most foliage.<br>NOTES: Dispersion is true directional and involves aerosolized component – avoid danger by supplying end-users with respiratory equipment (specifications noted on canister).",
-    "license_id": "mf_genghis"
+    "description": "ДЛЯ ВИКОРИСТАННЯ: У міських, післяміських та щільно заселених наземних середовищах. Бажано використовувати у місцях з високою концентрацією O2.<br>ДЛЯ ВИКОРИСТАННЯ ПРОТИ: Органічних цілей; затверділих цілей, схильних до їдкого/корозійного розкладання; більшості рослинності.<br>ПРИМІТКИ: Розсіювання є справді спрямованим та включає аерозольний компонент – уникайте небезпеки, надаючи кінцевим користувачам респіраторне обладнання (характеристики вказані на балончику).",
+    "license_id": "ua_mf_genghis"
   },
   {
-    "id": "ms_auto_cooler",
-    "name": "Auto-Cooler",
+    "id": "ua_ms_auto_cooler",
+    "name": "Авто-Куллер",
     "sp": 2,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HA",
-    "license": "Genghis",
+    "license": "Чингісхан",
     "license_level": 2,
     "actions": [
       {
         "activation": "Protocol",
-        "detail": "As long as you don’t take damage, move, or exceed your Heat Cap, you clear all heat at the start of your next turn."
+        "detail": "Поки ви не отримуєте шкоди, не рухаєтесь, та не перевищуєте вашу теплову межу, ви позбуваєтесь всього тепла на почтку вашого наступного ходу."
       }
     ],
-    "description": "The Armory-designed auto-cooler is a simple, persistent system that actively mitigates heat generation.<br>Thermal dump thresholds are determined by fleet engineers, though pilots can adjust levels on the fly – this automatic management frees the pilot up to focus on other, more pressing tactical concerns.",
-    "license_id": "mf_genghis"
+    "description": "Автоматичний охолоджувач, розроблений Armory, — це проста, постійна система, яка активно зменшує теплоутворення.<br>Пороги теплового скидання визначаються інженерами флоту, хоча пілоти можуть регулювати рівні на льоту — це автоматичне керування звільняє пілота, щоб він міг зосередитися на інших, більш нагальних тактичних питаннях.",
+    "license_id": "ua_mf_genghis"
   },
   {
-    "id": "ms_agni_class_nhp",
-    "name": "AGNI-Class NHP",
+    "id": "ua_ms_agni_class_nhp",
+    "name": "НЛП Класу АГНІ",
     "type": "AI",
     "sp": 3,
     "tags": [
@@ -3041,25 +3061,35 @@
       {
         "id": "tg_limited",
         "val": 1
+      },
+      {
+        "id": "ua_tg_ai"
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_limited",
+        "val": 1
       }
     ],
     "source": "HA",
-    "license": "Genghis",
+    "license": "Чингісхан",
     "license_level": 3,
-    "effect": "Your mech gains the AI tag and the AGNI Protocol.",
+    "effect": "Ваш мех отримує тег ШІ та протокол АГНІ.",
     "actions": [
       {
-        "name": "AGNI Protocol",
+        "name": "Протокол АГНІ",
         "activation": "Protocol",
-        "detail": "1/scene, expend a charge to automatically clear all heat at the end of your turn, venting it in a burst 2 wave. Characters within the affected area must succeed on an Engineering save or take 2 burn and be pushed outside the area (or as far as possible). Until the end of your next turn, characters within the affected area receive soft cover."
+        "detail": "1/сцену, використайте заряд, щоб автоматично прибрати все Тепло в кінці вашого ходу, випускаючи хвилю розміру Спалах 2. Персонажі в зоні дії повинні пройти контркидок Інженерії або отримати 2 Полму'я та бути відштовхнутими за межі зони дії (або максимально далеко). До кінця вашого наступного ходу, персонажі в зоні дії отримують легке укриття."
       }
     ],
-    "description": "AGNI was developed during the Hercynian Crisis using a combination of combat performance data recorded by extant subsentient artificial intelligences (weapons systems, COMP/CONs, co-pilot systems, tactic-minds, general combat data) and the modeled neural network of an Egregorian overmind captured and vivisected by the Union Science Bureau.<br>AGNI Prime was used to devise systems of heat management that have since been disseminated throughout core space, ensuring unparalleled heat processing, recycling, and shielding. Further developments into radiation shielding, omninet capability, and nanite control are forthcoming; meanwhile, AGNI clones have been optimized to support mech core systems.<br>Pilots report that AGNI clones are generally cold and efficient. An insignificant percentage have reported instances of memory recitation and command rejection, followed days later by total breakdown through attempted self-emancipation. Pilots are recommended to cycle their AGNI clones at least once every six standard months.",
-    "license_id": "mf_genghis"
+    "description": "AGNI був розроблений під час Герцинської кризи з використанням комбінації даних про бойові дії, записаних існуючими суброзумними штучними інтелектами (системи озброєння, COMP/CON, системи другого пілота, тактичні розуми, загальні бойові дані), та змодельованої нейронної мережі егрегоріанського надрозуму, захопленої та вівісекційованої Науковим бюро Союзу.<br>AGNI Prime був використаний для розробки систем управління теплом, які з того часу були поширені по всьому основному простору, забезпечуючи неперевершену обробку, переробку та екранування тепла. Подальші розробки в галузі радіаційного екранування, можливостей омнімережі та управління наночастинками очікуються; тим часом клони AGNI були оптимізовані для підтримки механічних основних систем.<br>Пілоти повідомляють, що клони AGNI загалом холодні та ефективні. Незначний відсоток повідомляв про випадки повторення спогадів та відхилення команд, після чого через кілька днів відбувався повний зрив через спробу самозвільнення. Пілотам рекомендується циклічно використовувати свої клони AGNI принаймні раз на шість стандартних місяців.",
+    "license_id": "ua_mf_genghis"
   },
   {
-    "id": "ms_grounding_charges",
-    "name": "Grounding Charges",
+    "id": "ua_ms_grounding_charges",
+    "name": "Заземляючі Заряди",
     "type": "Deployable",
     "sp": 2,
     "tags": [
@@ -3072,43 +3102,53 @@
       },
       {
         "id": "tg_grenade"
+      },
+      {
+        "id": "ua_tg_limited",
+        "val": 2
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_grenade"
       }
     ],
     "source": "HA",
-    "license": "Iskander",
+    "license": "Іскандер",
     "license_level": 1,
     "actions": [
       {
-        "name": "Gravity Grenade",
+        "name": "Гравітаційна Граната",
         "range": [
           {
             "type": "Range",
             "val": 5
           }
         ],
-        "detail": "Throw a Gravity Grenade within Range 5. Your target must succeed on an Agility save or be Slowed until they make no voluntary movements for a full turn on their own turn."
+        "detail": "Киньте Гравітаційну Гранату в радіусі 5. Ваша ціль має пройти контркидок Спритності або стати Заповільненими поки вони не робитимуть добровільних рухів цільний хід на свій хід."
       }
     ],
     "deployables": [
       {
-        "name": "Grounding Mine",
+        "name": "Заземляюча Міна",
         "type": "Mine",
-        "detail": "This mine must be detonated remotely as a quick action, affecting a single character within range 5 of the mine: they must succeed on a Hull save or be pulled as far as possible toward the mine and knocked Prone. Flying characters that fail the save are affected the same way, except they are also forced to land (this counts as falling but without damage).",
+        "detail": "Ця міна має бути детонована швидкою дією, діючи на одного персонажа в радіусі 5 від міни: вони повинні пройти контркидок Корпусу або або бути притягнутими максимально близько до міни та Збитими з ніг. Літаючі персонажі, що провалили контркидок, попадають під такий же ефект, проте вони також змушені приземлитись (рахується як падіння без шкоди).",
         "actions": [
           {
-            "name": "Detonate Grounding Mine",
+            "name": "Детонувати Заземляючу Міну",
             "activation": "Quick",
-            "detail": "Detonating the Grounding Mine affects a single character within range 5 of the mine: they must succeed on a Hull save or be pulled as far as possible toward the mine and knocked Prone. Flying characters that fail the save are affected the same way, except they are also forced to land (this counts as falling but without damage)."
+            "detail": "Детонація Заземляючої Міни діє на одного персонажа в радіусі 5 від міни: вони повинні пройти контркидок Корпусу або або бути притягнутими максимально близько до міни та Збитими з ніг. Літаючі персонажі, що провалили контркидок, попадають під такий же ефект, проте вони також змушені приземлитись (рахується як падіння без шкоди)."
           }
         ]
       }
     ],
-    "description": "Grounding charges take a simple pulse/wave principle and apply a second dimension: gravitic generation. When triggered, the grounding charge triggers a gravity well that pulls all destabilized materiel towards it. A potent anti-positional weapon, grounding charges are commonly used to disrupt prepared positions and pull enemies from cover.",
-    "license_id": "mf_iskander"
+    "description": "Заземлюючі заряди працюють за простим імпульсно-хвильовим принципом і застосовують другий вимір: генерацію гравітації. При спрацьовуванні заземлюючий заряд запускає гравітаційний колодязь, який притягує до себе всі дестабілізовані матеріали. Заземлюючі заряди, потужна антипозиційна зброя, зазвичай використовуються для руйнування підготовлених позицій та витягування ворогів з укриттів.",
+    "license_id": "ua_mf_iskander"
   },
   {
-    "id": "ms_repulser_field",
-    "name": "Repulser Field",
+    "id": "ua_ms_repulser_field",
+    "name": "Репульсорне Поле",
     "sp": 1,
     "tags": [
       {
@@ -3117,23 +3157,30 @@
       {
         "id": "tg_heat_self",
         "val": 1
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 1
       }
     ],
     "source": "HA",
-    "license": "Iskander",
+    "license": "Іскандер",
     "license_level": 2,
     "actions": [
       {
         "activation": "Quick",
-        "detail": "This system emits a burst 2 pulse around you. Characters within the affected area must succeed on a Hull save or be knocked 2 spaces directly away from you; then, all Mines within the affected area detonate simultaneously.<br>You count as having Immunity to any damage or effects immediately forced by mines detonated using this system, although persistent effects still affect you."
+        "detail": "Ця система створює пульс Спалах 2 навколо вас. Персонажі в зоні дії повинні пройти контркидок Корпусу або бути відштовхнутими на 2 клітинки по прямій від вас; тодф, всі Міни в зоні дії детонують одночасно.<br>Рахується, що у вас Імунітет до всієї шкоди і ефектів нанесеними в цей момент Мінами, які детонували від використання цієї системи, проте довгострокові ефекти досі на вас поширюються."
       }
     ],
-    "description": "Utilizing a subsonic pressure wave, repulser fields emit tremendous single-wave pulses that stun, deter, and dissuade close-proximity hostiles.",
-    "license_id": "mf_iskander"
+    "description": "Використовуючи дозвукову хвилю тиску, поля відлякувача випромінюють потужні однохвильові імпульси, які приголомшують, стримують та відлякують ворогів, що знаходяться поблизу.",
+    "license_id": "ua_mf_iskander"
   },
   {
-    "id": "ms_clamp_bombs",
-    "name": "Clamp Bombs",
+    "id": "ua_ms_clamp_bombs",
+    "name": "Бомби-Лещата",
     "sp": 2,
     "tags": [
       {
@@ -3142,52 +3189,62 @@
       },
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_limited",
+        "val": 4
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HA",
-    "license": "Iskander",
+    "license": "Іскандер",
     "license_level": 3,
     "actions": [
       {
-        "name": "Launch Clamp Bombs",
+        "name": "Запустити Лещата",
         "activation": "Quick",
-        "detail": "Expend a charge to fire a cluster of miniature bombs at a character within Sensors. They must succeed on an Engineering save, or the bombs clamp on. At the end of their next turn, the bombs detonate, dealing 1d6+3 AP explosive damage. All characters adjacent to your target take half damage. The target can disarm and detach the bombs by voluntarily moving at least 4 spaces before the end of their turn."
+        "detail": "Використайте заряд, щоб запустити кластер мініатюрних бомб у персонажа в межах Радарів. Вони мають пройти контркидок Інженерії, або бомби закріплюються. В кінці їх наступного ходу бомби детонують, наносячи 1к6+3 ББ шкоди Вибухом. Всі персонажі біля вашої цілі отримують половину шкоди. Ціль може зкинути бомби, якщо добровільно переміститься хоча б на 4 клітинки перед кінцем їх ходу."
       }
     ],
-    "description": "Built using similar grapple-head technology to IPS-N’s assault grapples, clamp bombs can affix to designated or proximal targets before detonating, ensuring total target contact. Clamping on soft targets typically results in total termination prior to detonation.",
-    "license_id": "mf_iskander"
+    "description": "Побудовані з використанням технології грейферних головок, подібної до штурмових грейферів IPS-N, затискні бомби можуть кріпитися до визначених або близьких до них цілей перед детонацією, забезпечуючи повний контакт з ціллю. Затискання на м'яких цілях зазвичай призводить до повного знищення до детонації.",
+    "license_id": "ua_mf_iskander"
   },
   {
-    "id": "ms_tesseract",
-    "name": "Tesseract",
+    "id": "ua_ms_tesseract",
+    "name": "Тессеракт",
     "type": "Tech",
     "sp": 2,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HA",
-    "license": "Iskander",
+    "license": "Іскандер",
     "license_level": 3,
     "actions": [
       {
-        "name": "Spread Focus",
+        "name": "Розфокусувати",
         "activation": "Quick Tech",
-        "detail": "Choose a blast 3 area within Sensors: this area, extending 6 spaces high, becomes a zero-g area. In addition to the usual rules for zero-g movement, objects that enter the affected area float in place, and objects or characters that are knocked, moved, or pulled out of the area sink harmlessly to the ground at the end of their turn instead of falling. This area disperses if you create a new one. Otherwise, the effect persists until the end of the scene. When the zone disperses, everything within floats harmlessly to the ground."
+        "detail": "Виберіть зону Вибух 3 в межах Радарів: ця зона, продовжуючись на 6 клітинок вгору, втрачає гравітацію. В додаток до звичайних правил руху в невагомості, об'єкти, що входять в зону дії, левітують на місці, а об'єкти та персонажі, що Виштовхнуті, переміщені, або витягнуті з зони дії повільно опускаються вниз в кінці їх ходу, замість того, щоб падати. Ця зона зникає, якщо ви створюєте нову. В іншому випадку, ефект триває до кінця сцени. Коли зона зникає, все в ній безпечно опускається в низ."
       },
       {
-        "name": "Pinpoint Focus",
+        "name": "Зфокусувати",
         "activation": "Quick Tech",
-        "detail": "Choose a hostile or willing allied character within Sensors. If they are allied, they float 6 spaces into the air, becoming Immobilized while in the air but counting as flying and unable to fall. They can choose to sink harmlessly to the ground at the end of any of their turns or the start of any of yours. If they are hostile, they must succeed on an Engineering save or experience the same effect as an allied character; however, they sink harmlessly to the ground at the end of their next turn. Hostile characters can each be affected 1/scene."
+        "detail": "Виберіть ворожого персонажа або бажаючого союзника в межах Радарів. Якщо це союзник, вони взлітають на 6 клітинок вгору, стаючи Знерухомленими поки в повітрі, проте рахується, що вони літають та не можуть впасти. Вони можуть обрати безпечно спуститись на землю в кінці будь-якого їх ходу абона початку будь-якого вашого. Якщо це ворожий персонаж, вони мають пройти контркидок Інженерії або піддатись такому ж ефекту; проте вони безпечно опускаються в низ в кінці їх наступного ходу. Ворожі персонажі можуть попасти під цей ефект лише 1/сцену."
       }
     ],
-    "description": "Hold sand above the water: feel it, permanent and cohesive. Place that same sand in the water: watch it drift away, weightless. This is the tool I have made for you: a way to imbue the weighted with mass-as-feathers.<br>— TT-AUDATA, Think Tank paramind.",
-    "license_id": "mf_iskander"
+    "description": "Тримайте пісок над водою: відчуйте його, постійний та цілісний. Помістіть той самий пісок у воду: спостерігайте, як він відпливає, невагомий. Це інструмент, який я створив для вас: спосіб наповнити обтяжене масою-як-пір'я.<br>— TT-AUDATA, парамозг аналітичного центру.",
+    "license_id": "ua_mf_iskander"
   },
   {
-    "id": "ms_stasis_bolt",
-    "name": "Stasis Bolt",
+    "id": "ua_ms_stasis_bolt",
+    "name": "Стазисний Болт",
     "type": "Shield",
     "sp": 1,
     "tags": [
@@ -3196,32 +3253,38 @@
       },
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_shield"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HA",
-    "license": "Napoleon",
+    "license": "Наполеон",
     "license_level": 1,
-    "effect": "This system charges as a quick action, readying a projected stasis point. While it is charged, you gain the Interdiction Point reaction. It can only hold one charge at a time, but charges last for the rest of the scene or until used.",
+    "effect": "Ця система заряджається швидкою дією, підготовлюючи стазисну точку. Поки система заряджена, ви отримуєте реакцію Точка Перехоплення. Система може мати тільки один заряд одночасно, проте заряд залишається до кінця сцени або поки не використаний.",
     "actions": [
       {
-        "name": "Charge Stasis Bolt",
+        "name": "Зарядити Стазисний Болт",
         "activation": "Quick",
-        "detail": "Charge the Stasis Bolt, gaining the Interdiction Point Reaction"
+        "detail": "Зарядіть Стазисний Болт, отримуючи реакцію Точка Перехоплення."
       },
       {
-        "name": "Interdiction Point",
+        "name": "Точка Перехоплення",
         "activation": "Reaction",
         "frequency": "1/round",
-        "trigger": "You or an allied character within range 5 are targeted by a ranged attack.",
-        "detail": "Make a contested ranged attack roll: if you win the contested roll, the attack automatically misses. The Stasis Bolt loses its charge."
+        "trigger": "Ви або союзник в межах радіусу 5 стаєте ціллю дальньої атаки.",
+        "detail": "Зробіть кидок-змагання дальньої атаки: якщо ви перемагаєте, атака автоматично промахується. Стазисний Болт втрачає заряд."
       }
     ],
-    "description": "To better protect Armory personnel beyond the Purview, the Think Tank developed the Stasis Bolt, a portable stasis-projection system designed to interdict shrapnel and projectiles from unseen, hidden, or unknown assailants. When the Stasis Bolt detects a proximal explosion or incoming projectile, it projects a delimited stasis point that blocks projectiles before impact.",
-    "license_id": "mf_napoleon"
+    "description": "Щоб краще захистити персонал Збройової палати поза межами її компетенції, Аналітичний центр розробив «Стазисну болт» – портативну систему стазисної проекції, призначену для блокування осколків та снарядів від невидимих, прихованих або невідомих нападників. Коли «Стазисна болт» виявляє проксимальний вибух або снаряд, що наближається, вона проектує обмежену точку стазису, яка блокує снаряди перед ударом.",
+    "license_id": "ua_mf_napoleon"
   },
   {
-    "id": "ms_stasis_generator",
-    "name": "Stasis Generator",
+    "id": "ua_ms_stasis_generator",
+    "name": "Стазисний Генератор",
     "type": "Shield",
     "sp": 2,
     "tags": [
@@ -3230,23 +3293,29 @@
       },
       {
         "id": "tg_shield"
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_shield"
       }
     ],
     "source": "HA",
-    "license": "Napoleon",
+    "license": "Наполеон",
     "license_level": 1,
     "actions": [
       {
         "activation": "Quick",
-        "detail": "Choose a hostile character or willing allied character within line of sight and range 5: until the end of their next turn, they become Stunned, gain Immunity to all damage and effects, and can’t be moved, targeted, or affected by any other character or effect. This can be used on each character 1/scene. Hostile characters can succeed on an Engineering save to ignore this effect."
+        "detail": "Виберіть ворожого персонажа або бажаючого союзника в межах лінії видимості та радіусу 5: до кінця їх наступного ходу, вони стають Паралізованими, отримують Імунітет до всієї шкоди і ефектів, не можуть бути пересунуті, ставати цілями, та жоден персонажабо ефект не може на них вплинути. Це може бути використано на кожному персонажі лише 1/сцену. Ворожі персонажі можуть пройти контркидок Інженерії, щоб ігнорувати цей ефект."
       }
     ],
-    "description": "The skies of Creighton boiled black as ink, marbled by shuddering light. Screaming, angels fell wreathed in flame. The ones who could still run fled for the shelters; for seven days, they crouched in a deeper dark and felt the world shake itself apart.<br>—A.V. Wynyard, “The Killing of Creighton” [epic prose poem, banned throughout the Purview]",
-    "license_id": "mf_napoleon"
+    "description": "Небо над Крейтоном кипіло чорним, як чорнило, мармурованим тремтячим світлом. З криками падали ангели, оповиті полум'ям. Ті, хто ще міг бігти, тікали до укриттів; сім днів вони тулилися в ще глибшій темряві та відчували, як світ розбивається на шматки.<br>— А.В. Віньярд, «Вбивство Крейтона» [епічна прозова поема, заборонена по всій території]",
+    "license_id": "ua_mf_napoleon"
   },
   {
-    "id": "ms_stasis_barrier",
-    "name": "Stasis Barrier",
+    "id": "ua_ms_stasis_barrier",
+    "name": "Стазисний Бар'єр",
     "type": "Deployable",
     "sp": 2,
     "tags": [
@@ -3262,32 +3331,48 @@
       },
       {
         "id": "tg_invulnerable"
+      },
+      {
+        "id": "ua_tg_limited",
+        "val": 1
+      },
+      {
+        "id": "ua_tg_shield"
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_invulnerable"
       }
     ],
     "source": "HA",
-    "license": "Napoleon",
+    "license": "Наполеон",
     "license_level": 2,
-    "effect": "Expend a charge to activate this stasis barrier, generating a line 4 barrier 4 spaces high in free spaces with at least one space adjacent to you.",
+    "effect": "Використайте заряд, щоб активувати Стазисний Бар'єр, генеруючи бар'єр Лінія 4 та 4 клітинки в висоту у вільних місцях, хоча б одне має бути біля вас.",
     "deployables": [
       {
         "type": "Deployable",
-        "name": "Stasis Barrier",
+        "name": "Стазисний Бар'єр",
         "activation": "Quick",
         "deactivation": "Quick",
-        "detail": "Generate a line 4 barrier 4 spaces high in free spaces with at least one space adjacent to you. It counts as an obstruction and provides soft cover, but doesn’t block line of sight.<br>When an attack is made against a character that benefits from this barrier’s soft cover, roll 1d6: on 4+, the attack is consumed by the barrier and has no effect whatsoever. The barrier lasts for the rest of the scene, or until you deactivate it as a quick action. This effect does not stack with Invisible.",
+        "detail": "Ви генеруєте бар'єр Лінія 4 та 4 клітинки в висоту у вільних місцях, хоча б одне має бути біля вас. Він рахується перешкодою та деє легке укриття, але не блокує лінію видимості.<br>Коли робиться атака, проти персонажа, який отримує укриття від бар'єру, киньте 1к6: якщо результат 4+, атака поглинається бар'єром та нема жодного ефекту. Бар'єр залишається до кінця сцени, або до того, яки ви деактивуєте його швидкою дією. Цей ефект не складується з ефектом Невидимості.",
         "tags": [
           {
             "id": "tg_invulnerable"
+          },
+          {
+            "id": "ua_tg_invulnerable"
           }
         ]
       }
     ],
-    "description": "Stasis barriers are the result of Harrison Armory’s interest in gravitic manipulation and superpositional negotiation. Guided by solid-state generation–projection units, stasis barriers are deployable walls of antigravity that deny almost all incoming kinetic and energetic attacks. By twisting local gravity, a stasis barrier denies both particles and waves on a molecular level—matter that impacts the barrier simply ceases to exist, although anomalous fluctuations may allow some projectiles to pass through.",
-    "license_id": "mf_napoleon"
+    "description": "Стазисні бар'єри є результатом інтересу Гаррісона Арморі до гравітаційних маніпуляцій та суперпозиційних переговорів. Керовані твердотільними генераційно-проекційними блоками, стазисні бар'єри є розгортаними стінами антигравітації, які блокують майже всі вхідні кінетичні та енергетичні атаки. Скручуючи локальну гравітацію, стазисний бар'єр блокує як частинки, так і хвилі на молекулярному рівні — матерія, яка впливає на бар'єр, просто перестає існувати, хоча аномальні коливання можуть дозволити деяким снарядам пройти крізь нього.",
+    "license_id": "ua_mf_napoleon"
   },
   {
-    "id": "ms_blinkshield",
-    "name": "Blinkshield",
+    "id": "ua_ms_blinkshield",
+    "name": "Підпростірний Щит",
     "type": "Shield",
     "sp": 2,
     "tags": [
@@ -3300,19 +3385,29 @@
       {
         "id": "tg_heat_self",
         "val": 4
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_shield"
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 4
       }
     ],
     "source": "HA",
-    "license": "Napoleon",
+    "license": "Наполеон",
     "license_level": 3,
     "actions": [
       {
         "activation": "Full",
-        "detail": "This system generates a burst 4 bubble around your mech, within which the flow of time is altered drastically. Nothing can enter or exit the bubble, not even light – it’s both impermeable and has Immunity to all damage and effects. Line of sight can’t be drawn through the border of the area, and it can’t be crossed by any action or effect – even those that don’t require line of sight – but time passes normally on both sides. For characters within the affected area, the world outside goes totally black; likewise, characters outside the affected area see a perfect black sphere.<br>When the Blinkshield is activated, characters partially within the affected area must make an Agility save: on a success, they move to the nearest free space on the side of their choice, inside or outside the area; on a failure, you choose.<br>This effect remains stationary even if you move, and lasts until the end of your next turn."
+        "detail": "Ця система генерує бульбашку Спалах 4 навколо вашого меха, в якій час сильно викривляється. Ніщо не може зайти або вийти з бульбашки, навіть світло – вона водночас непроникна та має Імунітет до всієї шкоди та ефектів. Лінія видимості не може перетинати межу зони дії, і крізь неї не може пройти жодна дія чи ефект – навіть ті, що не потребують лінії видимості – але час проходить нормально з обох сторін. Для персонажів в бульбашці, світ повністю чорніє; персонажі ззовні бачать ідеальну чорну сферу.<br>Коли Підпростріний Щит активований, персонажі, що лише частково в зоні дії, мають пройти контркидок Спритності: за успіху, вони переміщуються на найближче вільне місце з сторони на їх вибір, ззовні або всередині; за провалу, ви вибираєте.<br>Цей ефект залишається стаціонарним, навіть якщо ви рухаєтесь, і триває до кінця вашого наступного ходу."
       }
     ],
-    "description": "Characteristically for a weapon based on Think Tank research, Harrison Armory’s Blinkshield leans into the fuzzy nature of quantum manipulation. Operating in a similar fashion to a blinkspace gate, the Blinkshield generates a spherical sheath of energy that allows its operator to pierce realspace and exist, for a moment, in the null-environment of blinkspace. Think Tank spokespeople acknowledge the tactical benefits of (un)momentary (non)existence in blinkspace, but caution against repeated exposure without sufficient pre- and post-exposure conditioning and counseling.",
-    "license_id": "mf_napoleon"
+    "description": "Характерно для зброї, заснованої на дослідженнях аналітичного центру, що Блінкщит Гаррісона Арморі спирається на нечітку природу квантової маніпуляції. Працюючи подібно до воріт блік-простору, Блінкщит генерує сферичну оболонку енергії, яка дозволяє його оператору проникати в реальний простір і на мить існувати в нульовому середовищі блік-простору. Речники аналітичного центру визнають тактичні переваги (не)миттєвого (не)існування в блік-просторі, але застерігають від повторного впливу без достатньої до- та післяекспозиційної підготовки та консультування.",
+    "license_id": "ua_mf_napoleon"
   },
   {
     "id": "ms_enclave_pattern_support_shield",

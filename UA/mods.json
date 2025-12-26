@@ -164,15 +164,15 @@
   },
   {
     "id": "ua_wm_phase_ready_mod",
-    "name": "Phase-Ready Mod",
+    "name": "Фазова Модифікація",
     "sp": 2,
     "allowed_types": ["Melee", "CQB", "Rifle", "Launcher", "Cannon", "Nexus"],
     "source": "HA",
-    "license": "Napoleon",
+    "license": "Наполеон",
     "license_level": 2,
-    "effect": "As long as you know the rough location of your target, the weapon this mod is applied to can attack through solid walls and obstructions, doesn’t require line of sight, and ignores all cover, but targets attacked this way count as Invisible.",
-    "description": "As it was named following its first use during the civil hostilities on Luna de Oro, phase-ready ammunition is the “devil’s bullets”. Each round contains a nanoprocessor suite networked with its weapon of origin that calculates and translates the specific nature of that round’s superpositional relation with a projected future doppelgänger that manifests in the space immediately before its intended target. To put it simply, phase-ready rounds, when fired, exist in two places at once: exiting the barrel of the weapon they were fired from, and directly in front of the target, prior to impact. The prime round may never hit its target, but given it already exists at the moment of impact, the doppelgänger round will reliably reach its mark.",
-    "license_id": "mf_napoleon"
+    "effect": "Поки ви знаєте приблизну локацію вашої цілі, зброя з цією модифікацією може атакувати крізь перешкоди та стіни, не потребує лінії видимості, та ігнорує всі укриття, але цілі атаковані таким способом рахуються Невидимими.",
+    "description": "Як було названо після першого використання під час громадянських бойових дій на Луна-де-Оро, фазово-готові боєприпаси – це «диявольські кулі». Кожен снаряд містить нанопроцесорний комплекс, з'єднаний з його зброєю походження, який обчислює та перетворює специфічний характер суперпозиційного зв'язку цього снаряда з прогнозованим майбутнім двійником, що проявляється в просторі безпосередньо перед цільовою ціллю. Простіше кажучи, фазово-готові снаряди після пострілу існують одночасно у двох місцях: виходячи зі ствола зброї, з якої вони були випущені, та безпосередньо перед ціллю, до удару. Основний снаряд може ніколи не вразити ціль, але враховуючи, що вона вже існує в момент удару, снаряд-двійник надійно досягне своєї мети.",
+    "license_id": "ua_mf_napoleon"
   },
   {
     "id": "ua_wm_paracausal_mod",
