@@ -1,0 +1,1346 @@
+[
+  {
+    "id": "ua_t_ace",
+    "name": "Ас",
+    "icon": "ACE",
+    "terse": "Ви покращуєте ваші двигуни для блискавичного пересування та мобільності",
+    "description": "Кожен пілот хвалиться своїми вчинками; іноді деякі навіть мають репутацію, яка це підтверджує. Гармонійний Доместісіті — один із таких пілотів. Як ас, вони не просто входять до числа найкваліфікованіших пілотів — вони є одними з найкваліфікованіших уланів.<br>Незалежно від того, чи ви талановитий новачок, чи загартований ветеран, ви один із цих асів. Ваші навички як пілота настільки відомі, що ваш позивний відомий у всій системі.",
+    "ranks": [
+      {
+        "name": "Акробатика",
+        "description": "Коли ви літаєте, ви отримуєте такі переваги:<ul><li>Ви робите перевірки та контркидки Спритності з +1 Точністю</li><li>Коли по вам промахується атака, реакцією ви можете пролетіти 2 клітинки в будь-якому напрямку.</li></ul>",
+        "synergies": [
+          {
+            "locations": ["agility, active_effects"],
+            "detail": "Ви робите перевірки та контркидки Спритності з +1 Точністю."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Акробатика",
+            "activation": "Reaction",
+            "trigger": "Кожен раз, коли по вам промахується атака.",
+            "detail": "Ви можете пролетіти до 2 клітинок в будь-якому напрямку."
+          }
+        ]
+      },
+      {
+        "name": "Afterburners",
+        "description": "When you Boost while flying, you may move an additional 1d6 spaces, but take heat equal to half that amount.",
+        "synergies": [
+          {
+            "locations": ["boost"],
+            "detail": "When you Boost while flying, you may move an additional 1d6 spaces, but take heat equal to half that amount."
+          }
+        ]
+      },
+      {
+        "name": "Supersonic",
+        "description": "As a quick action on your turn, you may <b>spin up your thrusters</b>. If you end your turn flying, you may nominate a character within a Range equal to your Speed and within line of sight, and gain the <b>Supersonic</b> Reaction.",
+        "actions": [
+          {
+            "name": "Spin Up Thrusters",
+            "activation": "Quick",
+            "detail": "As a quick action on your turn, you may spin up your thrusters. If you end your turn flying, you may nominate a character within a Range equal to your Speed and within line of sight, and gain the Supersonic reaction."
+          },
+          {
+            "name": "Supersonic",
+            "activation": "Reaction",
+            "frequency": "1/round",
+            "init": "Requires activation of the <b>Spin Up Thrusters</b> quick action on your turn. If you end your turn flying, you may nominate a character within a Range equal to your Speed and within line of sight, you may use this reaction.",
+            "trigger": "Your target’s turn ends.",
+            "detail": "You fly to a space free and adjacent to them. There must be a path to do so but you can move even if the nominated character is no longer within your movement range or line of sight. This ignores engagement and does not provoke reactions."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_bonded",
+    "name": "Зв'язані",
+    "icon": "BONDED",
+    "terse": "Зв'яжіться з напарником та захистіть їх від небезпек",
+    "description": "Галактика — небезпечне місце, і в кожного має бути друг, який прикриватиме його спину. На щастя, ви знайшли свого. Можливо, ви разом записалися до лав або були єдиними, хто вижив у кривавій сутичці. Можливо, ви не починали як друзі, або, можливо, вас виховували, щоб воювати пліч-о-пліч — як би не склалася ваша дружба, коли все іде коту під хвіст, немає нікого іншого, кого б ви воліли бачити поруч. Наодинці ви смертельні; разом ви — сила природи.",
+    "ranks": [
+      {
+        "name": "Я Твоя Половинка",
+        "description": "Коли вибираєте цей талант, оберіть іншого пілота(бажано Гравця, але можна НІП з дозволу майстра), вони стають вашим Напарником. Будь-яка перевірка чи контркидок, яку хтось з вас робить, коли ви один біля одного, отримують +1 Точність. Якщо двоє персонажів мають цей талант, то +2 Точності, але більша кількість персонажів не збільшує бонус далі. Між міссіями ви можете поміняти Напарника, але тільки якщо ваші стосунки з ними змінились.",
+        "synergies": [
+          {
+            "locations": ["skill_check, active_effects"],
+            "detail": "Будь-яка перевірка чи контркидок, яку хтось з вас робить, коли ви один біля одного, отримують +1 Точність. Якщо двоє персонажів мають цей талант, то +2 Точності."
+          }
+        ]
+      },
+      {
+        "name": "Sundance",
+        "description": "Gain the <b>Intercede</b> Reaction.",
+        "actions": [
+          {
+            "name": "Intercede",
+            "activation": "Reaction",
+            "frequency": "1/round",
+            "trigger": "You are adjacent to your Bondmate (pilot or mech) and they take damage from a source within your line of sight.",
+            "detail": "You may take the damage instead."
+          }
+        ]
+      },
+      {
+        "name": "Cover Me!",
+        "description": "If a character within your line of sight attempts to attack your Bondmate, you can spend your Overwatch to threaten the attacker, forcing them to either choose a different target or attack anyway: if they attack a different target, your Overwatch is expended without effect; if they choose to attack anyway, you can immediately attack them with Overwatch, as long as they are within Range and line of sight. This attack resolves before the triggering attack.",
+        "synergies": [
+          {
+            "locations": ["overwatch, active_effects"],
+            "detail": "If a character within your line of sight attempts to attack your Bondmate, you can spend your Overwatch to threaten the attacker, forcing them to either choose a different target or attack anyway: if they attack a different target, your Overwatch is expended without effect; if they choose to attack anyway, you can immediately attack them with Overwatch, as long as they are within Range and line of sight. This attack resolves before the triggering attack."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_brawler",
+    "name": "Забіяка",
+    "icon": "BRAWLER",
+    "terse": "Покращте ефективність ваших імпровізованих атак та захоплень",
+    "description": "Зблизька та особисто. Як битва велася з зорі часів, а потім забута з першою іскрою пороху. Темпест Глоар — одна з пілоток, яка віддає перевагу старим методам: рукопашний бій, відкинута зброя, сила лише своєї машини проти сили всіх інших. Ви обидві знаєте, що найсолодша перемога досягається в кульмінації танцю, старого, як сама війна, з першим трюком, відомим людству: кулаком в обличчя ворога.",
+    "ranks": [
+      {
+        "name": "Утримання",
+        "description": "Ви отримуєте +1 Точність до ближніх атак проти персонажів, яких ви Захопили.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Melee"],
+            "weapon_sizes": ["any"],
+            "detail": "Ви отримуєте +1 Точність до ближніх атак проти персонажів, яких ви Захопили."
+          }
+        ]
+      },
+      {
+        "name": "Sledgehammer",
+        "description": "Your Improvised Attacks gain Knockback 2 and deal 2d6+2 Kinetic damage.",
+        "synergies": [
+          {
+            "locations": ["improvised_attack"],
+            "detail": "Your Improvised Attacks gain Knockback 2 and deal 2d6+2 Kinetic damage."
+          }
+        ]
+      },
+      {
+        "name": "Knockout Blow",
+        "description": "Gain a Brawler Die, 1d6 starting at 6. Each time you Grapple, Ram, or make an Improvised Attack, lower the value of the Brawler Die by 1. When the Brawler Die reaches 1, you may reset it to 6 and, as a full action, make a Knockout Blow against an adjacent character. The value of your Brawler Die persists between scenes, but it resets to 6 when you rest or perform a Full Repair.",
+        "synergies": [
+          {
+            "locations": ["grapple", "ram", "improvised_attack"],
+            "detail": "Lowers the value of your Brawler Die by 1"
+          }
+        ],
+        "actions": [
+          {
+            "name": "Knockout Blow",
+            "activation": "Full",
+            "detail": "Reset your Brawler Die to 6 and, as a full action, make a Knockout Blow against an adjacent character. They must pass a Hull save, or take 2d6+2 Kinetic damage and become Stunned until the end of their next turn.<br>This action can only be taken when the value of your Brawler Die is 1."
+          }
+        ],
+        "counters": [
+          {
+            "id": "ctr_brawler",
+            "name": "Brawler Die",
+            "default_value": 6,
+            "min": 1,
+            "max": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_brutal",
+    "name": "Брутальні",
+    "icon": "BRUTAL",
+    "terse": "Покращте ваші критичні попадання, з додатковими бонусами для натуральних двацяток",
+    "description": "Як на тренувальному рингу, так і в живому бою, Обрі Декард знає лише один спосіб битися: якомога швидше та безладніше. Коли інші діють агресивно, вона діє агресивно; коли наказ знищити ворога, вона робить це з упередженням. Це не танець, це не гра – це війна, і Жорстокі улани мають намір довести її до кінця. Якщо це означає стати трохи монстром, то нехай так і буде: мертві можуть ненавидіти з могили.",
+    "ranks": [
+      {
+        "name": "Хижак",
+        "description": "Коли ви викидуєте 20 на кубику атаки та виконуєте критичне попадання, ви наносите максимально можливу шкоду та бонусну шкоду.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "detail": "ВИ наносите максимально можливу шкоду, коли ви отримуєте 20 на кубику атаки та робите критичне попадання."
+          }
+        ]
+      },
+      {
+        "name": "Cull the Herd",
+        "description": "Your critical hits gain Knockback 1.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "detail": "Inflict Knockback 1 on a critical hit."
+          }
+        ]
+      },
+      {
+        "name": "Relentless",
+        "description": "When you make an attack roll and miss, your next attack roll gains +1 Accuracy. This effect stacks and persists until you hit.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "detail": "On a miss, your next attack roll gains +1 Accuracy. This effect stacks and persists until you hit."
+          }
+        ],
+        "counters": [
+          {
+            "id": "ctr_brutal",
+            "name": "Brutal Die",
+            "default_value": 0,
+            "min": 0,
+            "max": 100
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_crack_shot",
+    "name": "Чудова Стрільба",
+    "icon": "CRACK SHOT",
+    "terse": "Покращте ваше прицілювання для точності, бонусної шкоди, та накладання негативних ефектів",
+    "description": "Завдяки сучасним технологіям, сьогодні кожен може вразити будь-що. Допомога прицілюванню. Розумна зброя. Штучний інтелект, що шепоче людям у вуха, рухає їхніми руками, натискає на курок за них: робить усе, що завгодно, тільки не приписує собі заслугу за вбивство. Але Стрімон Буліс інший. Він вважає, що вразити ціль так само просто, як дивитися на неї, всередині свого меха і зовні. Йому не потрібна допомога прицілюванню; не потрібен штучний інтелект. Все, що йому потрібно, це налаштований приціл, свіжий магазин і ціль на відстані...",
+    "ranks": [
+      {
+        "name": "Приготуватись",
+        "description": "Протоколом, ви можете вибрати <b>зафіксувати приціл</b>. Якщо ви обираєте цей варіант, ви стаєте Знерухомленими до початку вашого наступного ходу, але ви отримуєте +1 Точність на всі атаки, зроблені за допомогою Гвинтівок.",
+        "actions": [
+          {
+            "name": "Зафіксувати приціл",
+            "activation": "Protocol",
+            "detail": "Ви стаєте Знерухомленими до початку вашого наступного ходу, але ви отримуєте +1 Точність на всі атаки, зроблені за допомогою Гвинтівок."
+          }
+        ],
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Rifle"],
+            "weapon_sizes": ["any"],
+            "detail": "Ви отримуєте +1 до Точності до всіх атак зроблених цією зброєю якщо ви використали протокол <b>Зафіксувати приціл</b> в цьому ході."
+          }
+        ]
+      },
+      {
+        "name": "Zero In",
+        "description": "1/round, while <b>steadying your aim</b> and making a ranged attack with a Rifle, you can attempt to hit a weak point: gain +1 Difficulty on the attack roll, and deal +1d6 bonus damage on a critical hit.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Rifle"],
+            "weapon_sizes": ["any"],
+            "detail": "1/round, while <b>steadying your aim</b> and making a ranged attack with this weapon, you can attempt to hit a weak point: gain +1 Difficulty on the attack roll, and deal +1d6 bonus damage on a critical hit"
+          }
+        ]
+      },
+      {
+        "name": "Watch This",
+        "description": "1/round, when you perform a critical hit with a Rifle while steadying your aim, your target must pass a Hull save or you may choose an additional effect for your attack:<ul><li><b>Headshot:</b> They only have line of sight to adjacent spaces until the end of their next turn.</li><li><b>Leg shot:</b> They become Immobilized until the end of their next turn.</li><li><b>Body shot:</b> They are knocked Prone.</li></ul>",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Rifle"],
+            "weapon_sizes": ["any"],
+            "detail": "1/round, when you perform a critical hit with this weapon while <b>steadying your aim</b>, your target must pass a Hull save or you may choose an additional effect for your attack:<ul><li><b>Headshot:</b> They only have line of sight to adjacent spaces until the end of their next turn.</li><li><b>Leg shot:</b> They become Immobilized until the end of their next turn.</li><li><b>Body shot:</b> They are knocked Prone.</li></ul>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_centimane",
+    "name": "Сторукі",
+    "icon": "CENTIMANE",
+    "terse": "Послаблюйте та контролюйте ворогів критичними попаданнями Нексусів",
+    "description": "Після нападу на затоку Тартарус анонімне джерело визначило агентів Королівської розвідувальної служби Карракін як винних. Баронії швидко опублікували заяву про спростування, яку так і не спростували вагомими доказами. Чутки про необроблені кадри нападу були безпідставними. Реакція громадськості – гнів, жах – на знищення станції вщухла. Труп затоки Тартарус був відхилений від її стабільної орбіти та спрямований до найближчої зірки.<br>Через місяць місцева омнімережа Баронії була завалена раніше прихованими кадрами нападу на станцію, що підтверджували чутки: агенти Баронії справді випустили рій сірої води в затоку Тартарус. Подальші скидання даних агентами Невдячних вказували на існування таємної розвідувальної групи Баронії: Центіман – Сто Рук.",
+    "ranks": [
+      {
+        "name": "Десять Тисяч Зубів",
+        "description": "1/раунд, коли ви робите критичне попадання Нексусом, ваша ціль має пройти контркидок Систем, або вони стають Ослабленими та Сповільненими до кінця їх наступного ходу.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Nexus"],
+            "weapon_sizes": ["any"],
+            "detail": "1/раунд, коли ви робите критичне попадання цією зброєю, ваша ціль має пройти контркидок Систем, або вони стають Ослабленими та Сповільненими до кінця їх наступного ходу."
+          }
+        ]
+      },
+      {
+        "name": "Expose Weakness",
+        "description": "When you consume Lock On as part of an attack with a Nexus or Drone and perform a critical hit, your target becomes Shredded until the start of your next turn.",
+        "synergies": [
+          {
+            "locations": ["weapon", "system"],
+            "weapon_types": ["Nexus"],
+            "system_types": ["Drone"],
+            "weapon_sizes": ["any"],
+            "detail": "When you consume Lock On as part of an attack with this weapon and perform a critical hit, your target becomes Shredded until the start of your next turn."
+          }
+        ]
+      },
+      {
+        "name": "Tidal Suppression",
+        "description": "This replaces Ten Thousand Teeth.<br>1/round, when you perform a critical hit with a Nexus, your target must succeed on a Systems save or you may choose an additional effect for your attack that lasts until the end of their next turn:<ul><li><b>Harrying Swarm:</b> They become Impaired and Slowed.</li><li><b>Blinding Swarm:</b> They only have line of sight to adjacent squares.</li><li><b>Virulent Swarm:</b> They become Shredded. Any adjacent characters of your choice must also make a Systems save or become Shredded.</li><li><b>Restricting Swarm:</b> They take 1 Burn each time they take an action or reaction.</li></ul>",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Nexus"],
+            "weapon_sizes": ["any"],
+            "detail": "This replaces Ten Thousand Teeth.<br>1/round, when you perform a critical hit with this weapon, your target must succeed on a Systems save or you may choose an additional effect for your attack that lasts until the end of their next turn:<ul><li><b>Harrying Swarm:</b> They become Impaired and Slowed.</li><li><b>Blinding Swarm:</b> They only have line of sight to adjacent squares.</li><li><b>Virulent Swarm:</b> They become Shredded. Any adjacent characters of your choice must also make a Systems save or become Shredded.</li><li><b>Restricting Swarm:</b> They take 1 Burn each time they take an action or reaction.</li></ul>"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_combined_arms",
+    "name": "Гібридна Зброя",
+    "icon": "COMBINED ARMS",
+    "terse": "Станьте ефективнішими, коли використовуєте дальню та ближню зброю на коротких відстанях",
+    "description": "Справжня сила в бою полягає не в володінні клинком чи зброєю, а в умінні використовувати обидва. З часом і тренуваннями Лейка МакГрафф поєднала мистецтво ближнього та дальнього бою в єдину смертельну комбінацію. Незалежно від ворога, Лейка — смертельна загроза; незалежно від зброї, Лейка — майстер її застосування.",
+    "ranks": [
+      {
+        "name": "Щит Клинків",
+        "description": "Поки ви Залучені, ви та ваші союзники, що біля вас, отримують легке укриття.",
+        "synergies": [
+          {
+            "locations": ["active_effects", "disengage"],
+            "weapon_types": ["any"],
+            "detail": "Поки ви Залучені, ви та ваші союзники, що біля вас, отримують легке укриття."
+          }
+        ]
+      },
+      {
+        "name": "CQB-Trained",
+        "description": "You don’t gain Difficulty from being Engaged.",
+        "synergies": [
+          {
+            "locations": ["active_effects", "disengage"],
+            "weapon_types": ["any"],
+            "detail": "You don’t gain Difficulty from being Engaged."
+          }
+        ]
+      },
+      {
+        "name": "Storm of Violence",
+        "description": "Whenever you hit a character with a melee attack, you gain +1 Accuracy on your next ranged attack against them; and, whenever you hit a character with a ranged attack, you gain +1 Accuracy on your next melee attack against them. This effect doesn’t stack.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "detail": "Whenever you hit a character with a melee attack, you gain +1 Accuracy on your next ranged attack against them; and, whenever you hit a character with a ranged attack, you gain +1 Accuracy on your next melee attack against them. This effect doesn’t stack."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_duelist",
+    "name": "Дуелянти",
+    "icon": "DUELIST",
+    "terse": "Покращте ваші атаки Основною Холодною зброєю та отримуйте кубик Дуелянта, коли попадаєте",
+    "description": "У способі руху меха може бути елегантність – жвавість, яка підносить його за межі простої сили машини та гармати. Різниця полягає в інструментах. Ітан «Оріон» Міллер орудує зброєю, виготовленою ремісниками, бутиковими виробниками, спеціалізованими лінійками від «великої п’ятірки», клинками, що повертають до часів, коли бій був швидким, але чесним – до часів, коли майстерність означала більше, ніж просто точний постріл. З клинком, списом, киркою, сокирою чи молотком у руці Оріон заново пише старі історії.",
+    "ranks": [
+      {
+        "name": "Партизан",
+        "description": "Ви отримуєте +1 Точність на першу ближню атаку, яку ви робите Основною Холодною зброєю на вашому ході.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Melee"],
+            "weapon_sizes": ["Main"],
+            "detail": "Ви отримуєте +1 Точність на першу ближню атаку, яку ви робите Основною Холодною зброєю на вашому ході."
+          }
+        ]
+      },
+      {
+        "name": "Blademaster",
+        "description": "1/round, when you hit with a Main Melee weapon, you gain 1 Blademaster Die – a d6 – up to a maximum of 3 Blademaster Die. They last until expended or the current scene ends. You can expend Blademaster Dice 1-for-1 for the following:<ul><li><b>Parry:</b> As a reaction when you’re hit by a melee attack, you gain Resistance to all damage, heat, and burn dealt by the attack.</li><li><b>Deflect:</b> As a reaction when you’re hit by a ranged attack, you may roll any number of Blademaster Dice, expending them: if you roll a 5+ on any of these dice, you gain Resistance to all damage, heat, and burn dealt by the attack.</li><li><b>Feint:</b> As a free action, choose an adjacent character: when moving, you ignore engagement and don’t provoke reactions from your target until the start of your next turn.</li><li><b>Trip:</b> As a quick action, choose an adjacent character: they must pass an Agility save or fall Prone. Whatever the result, you may freely pass through their space until the end of your current turn, although you can’t end your turn in their space.</li></ul>",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Melee"],
+            "weapon_sizes": ["Main"],
+            "detail": "1/round, when you hit with a Main Melee weapon, gain 1 Blademaster Die."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Parry",
+            "activation": "Reaction",
+            "trigger": "You are hit by a melee attack",
+            "detail": "Expend 1 Blademaster die. You gain Resistance to all damage, heat, and burn dealt by the attack."
+          },
+          {
+            "name": "Deflect",
+            "activation": "Reaction",
+            "trigger": "You are hit by a ranged attack",
+            "detail": "You may roll any number of Blademaster Dice, expending them: if you roll a 5+ on any of these dice, you gain Resistance to all damage, heat, and burn dealt by the attack."
+          },
+          {
+            "name": "Feint",
+            "activation": "Free",
+            "detail": "Expend 1 Blademaster die. Choose an adjacent character: when moving, you ignore engagement and don’t provoke reactions from your target until the start of your next turn."
+          },
+          {
+            "name": "Trip",
+            "activation": "Quick",
+            "detail": "Expend 1 Blademaster die. Choose an adjacent character: they must pass an Agility save or fall Prone. Whatever the result, you may freely pass through their space until the end of your current turn, although you can’t end your turn in their space."
+          }
+        ],
+        "counters": [
+          {
+            "id": "ctr_duelist",
+            "name": "Blademaster Dice",
+            "default_value": 0,
+            "min": 0,
+            "max": 3
+          }
+        ]
+      },
+      {
+        "name": "Unstoppable",
+        "description": "1/round, when you hit with a melee attack on your turn, you may spend a Blademaster Die to immediately Grapple or Ram your target as a free action after the attack has been resolved.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Melee"],
+            "weapon_sizes": ["any"],
+            "detail": "1/round, when you hit with this weapon on your turn, you may spend a Blademaster Die to immediately Grapple or Ram your target as a free action after the attack has been resolved."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_drone_commander",
+    "name": "Дронарі",
+    "icon": "DRONE COMMANDER",
+    "terse": "Покращте ваші системи з Дронами для допомоги союзникам та створення проблем ворогам",
+    "description": "Для пілота, який щойно повернувся з команди, утримувати рій дронів у русі — це все одно, що намагатися нести воду сачком. Якщо здається, що вони мають власну думку, то це тому, що вони її мають, і це не так вже й розумно. Початкового розчарування Клімен Каналакос було достатньо, щоб змусити її потренуватися, і практика окупилася. Тепер її рій виконує її накази майже раніше, ніж вона їх віддає — тривожний розвиток подій, але корисний. Рой належить їй.",
+    "ranks": [
+      {
+        "name": "Пастух",
+        "description": "Ваші Дрони отримують +5 ОЗ. Також ви отримуєте протокол <b>Провести дрон</b>.",
+        "synergies": [
+          {
+            "locations": ["system"],
+            "system_types": ["Drone"],
+            "detail": "Цей дрон отримує +5 ОЗ. Протоколом, ви можете перемістити цей дрон до 4 клітинок якщо він в межах Радарів."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Провести дрон",
+            "activation": "Protocol",
+            "detail": "Перемістіть ваш дрон на максимум 4 клітинки,якщо він в межах Радарів."
+          }
+        ],
+        "bonuses": [
+          {
+            "id": "drone_hp",
+            "val": 5
+          }
+        ]
+      },
+      {
+        "name": "Energized Swarm",
+        "description": "1/round, when you make an attack that consumes the Lock On condition, your Drones immediately emit a vicious pulse of energy. All characters of your choice within Burst 1 areas centered on each of your drones take 1d6 Energy damage. Each character can only be affected by the pulse from one drone, even if the areas overlap.",
+        "synergies": [
+          {
+            "locations": ["system"],
+            "system_types": ["Drone"],
+            "detail": "1/round, when you make an attack that consumes the Lock On condition, your Drones immediately emit a vicious pulse of energy. All characters of your choice within Burst 1 areas centered on each of your drones take 1d6 Energy damage. Each character can only be affected by the pulse from one drone, even if the areas overlap."
+          }
+        ]
+      },
+      {
+        "name": "Invigorate",
+        "description": "Gain the <b>Invigorate</b> Quick Action.",
+        "actions": [
+          {
+            "name": "Invigorate",
+            "activation": "Quick",
+            "detail": "Send a pulse of energy to an allied character (including Drones) within Range 3, drawing a Line to them. You may extend the pulse from your target to another allied character, extending the Line to them, as long as they are within Range 3, and you may continue extending the pulse (and Line) like this as long as you don’t target the same character twice. Allied characters who are used as pulse targets or are in the Line’s path gain 4 Overshield; hostile characters in the Line’s path take 2 Energy damage instead."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_engineer",
+    "name": "Інженер",
+    "icon": "ENGINEER",
+    "terse": "Створіть експереминтальну зброю для вашого меха, яку ви можете модифікувати та покращувати",
+    "description": "Пілоти — це творчі та цілеспрямовані люди, але Меса Роунетт — виняток, причому надмірний, як дехто скаже. У вільний час йому вдавалося зібрати достатньо металобрухту, реквізованих матеріалів та майстерні, щоб застосувати трохи старомодної винахідливості до свого меха, перетворивши його на грізну машину, яку не видає зовнішній вигляд.",
+    "ranks": [
+      {
+        "name": "Прототип",
+        "description": "Коли ви виконуєте Повний Ремонт, ви можете встановити експериментальну зброю на свій мех. Ви можете вибирати характеристики з поданого профілю кожен раз при Повному Ремонті, перекидуючи 1к6+2 для визначення Ліміту кожен раз.",
+        "integrated": ["ua_mw_prototype_1"],
+        "exclusive": true
+      },
+      {
+        "name": "Revision",
+        "description": "You can tweak the essential components of your prototype weapon in order to increase its effectiveness. When you perform a Full Repair, choose two:<ul><li><b>Tweaked Optics:</b> Your prototype weapon always gains +1 Accuracy on attacks.</li><li><b>Tweaked Computer:</b> Your prototype weapon is Smart.</li><li><b>Stripped reactor shielding:</b> Each time you attack with your prototype weapon, you may choose – at the cost of 2 Heat – to attack with one of the following options, depending on its weapon type:<ul><li><b>Ranged weapon:</b> Cone 3, Line 5, or [Blast 1, Range 10].</li><li><b>Melee weapon:</b> Burst 1.</li></ul></li></ul>",
+        "integrated": ["mw_prototype_2"],
+        "exclusive": true
+      },
+      {
+        "name": "Final Draft",
+        "description": "Your prototype weapon is now Limited [2d6] and deals 1D6+4 damage.",
+        "integrated": ["mw_prototype_3"],
+        "exclusive": true
+      }
+    ]
+  },
+  {
+    "id": "ua_t_executioner",
+    "name": "Кат",
+    "icon": "EXECUTIONER",
+    "terse": "Покращте ваші атаки Тяжкою та Надтяжкою Холодною зброєю",
+    "description": "На полі бою немає кінця почеснішого, ніж чиста смерть у бою. З сокирою чи молотом у руці, Максі Вульф піклується про те, щоб її вороги були благословенні цією честю. Ніхто не живе вічно – вона дбає про це.",
+    "ranks": [
+      {
+        "name": "Замах Ззаду",
+        "description": "1/раунд, коли ви попадаєте Тяжкою або Надтяжкою Холодною зброєю, ви можете зробити іншу атаку цією ж зброєю, як вільну дію, проти іншого персонажа в межах Загрози і ілнії видимості. Ця атака наносить половину шкоди, якщо вдала.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Melee"],
+            "weapon_sizes": ["Heavy", "Superheavy"],
+            "detail": "1/раунд, коли ви попадаєте Тяжкою або Надтяжкою Холодною зброєю, ви можете зробити іншу атаку цією ж зброєю, як вільну дію, проти іншого персонажа в межах Загрози і ілнії видимості. Ця атака наносить половину шкоди, якщо вдала."
+          }
+        ]
+      },
+      {
+        "name": "Wide Arc Cleave",
+        "description": "The first time in a round that you perform a critical hit with a Heavy or Superheavy melee weapon, you deal 3 Kinetic damage to all characters and objects of your choice within Threat, other than the one you just attacked.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Melee"],
+            "weapon_sizes": ["Heavy", "Superheavy"],
+            "detail": "The first time in a round that you perform a critical hit with this or any other equipped Heavy or Superheavy melee weapon, you deal 3 Kinetic damage to all characters and objects of your choice within Threat, other than the one you just attacked."
+          }
+        ]
+      },
+      {
+        "name": "No Escape",
+        "description": "1/round, when you miss with a melee attack, you reroll it against a different target within Threat and line of sight.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Melee"],
+            "weapon_sizes": ["any"],
+            "detail": "1/round, when you miss with a melee attack, you reroll it against a different target within Threat and line of sight."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_exemplar",
+    "name": "Зразок",
+    "icon": "EXEMPLAR",
+    "terse": "Кидайте виклики вашим ворогам, змушуючи їх битись з вами, замість ваших союзників",
+    "description": "Ліврея Еймона Метріаса відома, його голос — мідний, а зброя — відполірована до блиску. Як захисник Дев'яти Сфер, його навчання певним бойовим наказам дало йому силу переслідувати та заважати навіть наймогутнішим ворогам. Еймон є взірцем Сфер, як словами, так і діями.",
+    "ranks": [
+      {
+        "name": "Справа Честі",
+        "description": "Перший раз на вашу ході, коли ви атакуєте ворожого персонажа в радіусі 3, незалежно від того, чи ви попали, ви можете дати їм Мітку Зразка вільною дією. Персонаж може мати тільки 1 Мітку Зразка, нові Мітки заміняють старі. Персонаж отримує цю Мітку до початку вашого наступного ходу, і поки вона на них, ви отримуєте реакцію <b>Відважна Підтримка</b>",
+        "actions": [
+          {
+            "name": "Відважна Підтримка",
+            "activation": "Reaction",
+            "frequency": "1/round",
+            "init": "Потребує, щоб ворожий персонаж отримав Мітку Зразка",
+            "trigger": "Союзник атакує персонажа з цією міткою і промахується.",
+            "detail": "Вони можуть перекинути атаку, проте повинні використати останній результат, навіть якщо він гірший."
+          }
+        ]
+      },
+      {
+        "name": "Punishment",
+        "description": "1/round, when the character with your Mark attacks a character within Range 3 of you, other than you, they trigger your Overwatch.",
+        "synergies": [
+          {
+            "locations": ["active_effects"],
+            "detail": "1/round, when the character with your Mark attacks a character within Range 3 of you, other than you, they trigger your Overwatch."
+          }
+        ]
+      },
+      {
+        "name": "To the Death",
+        "description": "As a free action when you mark a character, you may challenge them in a duel to the death: you and the character with your Mark receive +3 Difficulty on attacks against characters or objects other than each other until either the end of the current scene or one of your mechs are destroyed. If they take any action that includes an attack roll against you, hit or miss, this effect ceases for them until the start of your next turn.<br>While To The Death is active, you cannot voluntarily move away from the character with your Mark; additionally, your Mark lasts either until the end of the current scene or one of your mechs are destroyed, and you cannot Mark any new characters.",
+        "actions": [
+          {
+            "name": "Duel To The Death",
+            "activation": "Free",
+            "detail": "Challenge your marked target to a duel to the death: you and the character with your Mark receive +3 Difficulty on attacks against characters or objects other than each other until either the end of the current scene or one of your mechs are destroyed. If they take any action that includes an attack roll against you, hit or miss, this effect ceases for them until the start of your next turn.<br>While To The Death is active, you cannot voluntarily move away from the character with your Mark; additionally, your Mark lasts either until the end of the current scene or one of your mechs are destroyed, and you cannot Mark any new characters."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_gunslinger",
+    "name": "Стрілець",
+    "icon": "GUNSLINGER",
+    "terse": "Зробіть ваші Додаткову Дальню зброю смертельнішою і отримайте потужний кубик Стрільця",
+    "description": "У галактиці, обмеженій кордонами, немає жодного закону, окрім того, що підкріплений зброєю. Сержант Стів Ансахок орудує скромним пістолетом з талантом, небаченим у нашій епосі, його залізо — продовження його власного тіла. Легко, як вказати пальцем, старий сержант стріляє з точністю, незрівнянною з машинами. Він — стрілець: правосуддя стало цілісним, йому дали священний інструмент і він вирушив на жорстокий кордон, щоб приборкати його.",
+    "ranks": [
+      {
+        "name": "Перший Аргумент",
+        "description": "Ви отримуєте +1 Точність до першої атаки ан вашому ході, зробленою Додатковою дальньою зброєю.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Rifle", "Cannon", "Launcher", "CQB", "Nexus"],
+            "weapon_sizes": ["Auxiliary"],
+            "detail": "Ви отримуєте +1 Точність до першої атаки ан вашому ході, зробленою Додатковою дальньою зброєю."
+          }
+        ]
+      },
+      {
+        "name": "From the Hip",
+        "description": "Gain the <b>Return Fire</b> Reaction.",
+        "actions": [
+          {
+            "name": "Return Fire",
+            "activation": "Reaction",
+            "frequency": "1/round",
+            "trigger": "A character hits you with a ranged attack.",
+            "detail": "You may immediately attack them with a single Auxiliary ranged weapon if they are within Range."
+          }
+        ]
+      },
+      {
+        "name": "I Kill With My Heart",
+        "description": "You gain a Gunslinger Die, 1d6 starting at 6. Each time you hit with an Auxiliary ranged weapon, reduce the value of the Gunslinger Die by 1. When the Gunslinger Die reaches 1, you may reset it to 6 to give +2d6 bonus damage on hit and AP to your next attack with an Auxiliary ranged weapon. This attack also ignores cover. The value of your Gunslinger Die persists between scenes but resets to 6 when you rest or perform a Full Repair.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Rifle", "Cannon", "Launcher", "CQB", "Nexus"],
+            "weapon_sizes": ["Auxiliary"],
+            "detail": "Each time you hit with this weapon, reduce the value of the Gunslinger Die by 1"
+          }
+        ],
+        "counters": [
+          {
+            "id": "ctr_gunslinger",
+            "name": "Gunslinger Die",
+            "level": 3,
+            "default_value": 6,
+            "min": 1,
+            "max": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_grease_monkey",
+    "name": "Механік",
+    "icon": "GREASE MONKEY",
+    "terse": "Отримуйте більше від лімітованих систем, ремонтів, та Стабілізації",
+    "description": "Вугор знає про внутрішні механізми меха більше, ніж більшість механіків. Для них звір, яким вони керують, — це більше, ніж просто машина: це жива істота, яка потребує ніжної турботи мудрої та твердої руки. Вугор підтримує власний будинок і тримає свого меха в порядку, як на полі бою, так і за його межами. Механіки на базі звертаються до них із запитаннями, але зазвичай воліють триматися подалі — є щось моторошне в тому, як їздить звір Вугра.",
+    "ranks": [
+      {
+        "name": "Несанкціоноване Поповнення",
+        "description": "Коли ви відпочиваєте, ви можете витратити 2 ТР, щоб відновити 1 використання всіх Лімітованих систем.",
+        "synergies": [
+          {
+            "locations": ["rest"],
+            "detail": "Коли ви відпочиваєте, ви можете витратити 2 ТР, щоб відновити 1 використання всіх Лімітованих систем."
+          }
+        ]
+      },
+      {
+        "name": "Machine Bond",
+        "description": "When you STABILIZE, you clear all IMPAIRED, JAMMED, IMMOBILIZED, SLOWED, and LOCK ON conditions that weren’t caused by your own systems, talents, etc.",
+        "synergies": [
+          {
+            "locations": ["stabilize"],
+            "detail": "When you STABILIZE, you clear all IMPAIRED, JAMMED, IMMOBILIZED, SLOWED, and LOCK ON conditions that weren’t caused by your own systems, talents, etc."
+          }
+        ]
+      },
+      {
+        "name": "Friends in High Places",
+        "description": "Once per mission while resting, you can call in a supply drop. You and your allies may replenish 1 use of all Limited weapons and systems and restore 1 Structure. This doesn’t require any Repairs and can be used even if you have reached your Repair Cap.",
+        "synergies": [
+          {
+            "locations": ["rest"],
+            "detail": "Once per mission while resting, you can call in a supply drop. You and your allies may replenish 1 use of all Limited weapons and systems and restore 1 Structure. This doesn’t require any Repairs and can be used even if you have reached your Repair Cap."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_hacker",
+    "name": "Хакер",
+    "icon": "HACKER",
+    "terse": "Покращте ваші тех.атаки та відкрийте особливі варіанти Зламу",
+    "description": "З дитинства Катя Хан гралася в омнінет, маючи легкий доступ до будь-якого публічного вузла – і навіть кількох приватних – з легкістю. Тепер, будучи пілотом, вона з головою занурюється в хардкод будь-якого меха, який трапляється їй на шляху. Брандмауери, протоколи гейткипера, вторгнення, захист – ніщо не стоїть на її шляху. Хан виграє битви без жодного пострілу; якщо її ворог не може контролювати власного меха, то він нічого не може зробити, щоб зупинити її.",
+    "ranks": [
+      {
+        "name": "БІЛИЙ_ШУМ",
+        "description": "Коли ви попадаєте тех. атакою, що використовує Мітку, ваша ціль має вибрати або отримати 2 Тепла, або бути переміщеними на 3 клітинки у вибраниму вами напрямку.",
+        "synergies": [
+          {
+            "locations": ["tech"],
+            "detail": "Коли ви попадаєте тех. атакою, що використовує Мітку, ваша ціль має вибрати або отримати 2 Тепла, або бути переміщеними на 3 клітинки у вибраниму вами напрямку."
+          }
+        ]
+      },
+      {
+        "name": "SAFE_CRACKER",
+        "description": "Gain the following options for Invade:",
+        "actions": [
+          {
+            "name": "Jam Cockpit",
+            "activation": "Invade",
+            "detail": "Characters may not Mount or Dismount your target until the cockpit is fixed with a successful Engineering check as a full action."
+          },
+          {
+            "name": "Disable Life Support",
+            "activation": "Invade",
+            "detail": "Your target receives +1 Difficulty on all saves until the life-support system is rebooted with a successful Systems check as a quick action."
+          },
+          {
+            "name": "Hack./Slash",
+            "activation": "Invade",
+            "detail": "Your target cannot benefit from or take Quick or Full Tech actions until the mech is either Shut Down or its core computer is rebooted with a successful Systems check as a quick action."
+          }
+        ]
+      },
+      {
+        "name": "Last Argument of Kings",
+        "description": "Gain the <b>Last Argument of Kings</b> Full Tech option.",
+        "actions": [
+          {
+            "activation": "Full Tech",
+            "name": "Last Argument of Kings",
+            "tech_attack": true,
+            "detail": "Make a tech attack against a target within Sensors and line of sight. On a success, you implant a virus that triggers a minor meltdown in your target’s reactor: they immediately take Burn equal to their current Heat. If this action causes your target to overheat, it resolves before they reset their Heat Cap."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_heavy_gunner",
+    "name": "Тяжкі Стрілці",
+    "icon": "HEAVY GUNNER",
+    "terse": "Подавлюйте ворогів Тяжкою Дальньою зброєю",
+    "description": "За лінією фронту Майку Манфріну не залишається нічого робити, окрім як чекати та готуватися. Він підтримує чистоту гармат; робить упорядковані ряди своїх дробів та снарядів. Він набиває мішки з піском на земляні вали та зашиває розриви в піхвах над з'єднаннями своїх шасі.<br>В одну мить все змінюється. Балаканина через місцевий омні. Ударне пульсування медивака, що злітає з іншого боку бази. Десь перестрілка. Це його вступна музика, його заклик приєднатися до бою: відчайдушний крик про допомогу від далекого друга, коли ворог наближається. Час братися до роботи.<br>Його прибуття пізнається по польоту його снарядів по небу, тремтячій землі та пилу, який колись був.",
+    "ranks": [
+      {
+        "name": "Вогонь На Пригнічення",
+        "description": "Ви отримуєте швидку дію <b>Вогонь На Пригнічення</b>.",
+        "actions": [
+          {
+            "name": "Вогонь На Пригнічення",
+            "activation": "Quick",
+            "detail": "Виберіть видимого персонажа в радіусі дії однієї з ваших Тяжких зброй та в радіусі 10 клітинок. Цей персонаж стає Ослабленим до початку вашого наступного ходу. Під час цього ефекту, якщо ціль переміститься більше ніж на 1 клітинку, вони перестають бути Ослабленими, але ви можете атакувати їх реакцією Тяжкою дальньою зброєю, ця атака наносить половину шкоди, Тепла чи Полум'я, і тоді цей ефект закінчується. Ви можете атакувати в будь-який момент їхнього пересування(наприклад коли вони вийдуть з укриття). Ця здібність впливає тільки на одного персонажа, а також ефект цієї здібності одразу закінчується, якщо ваша ціль наносить вам шкоду."
+          },
+          {
+            "name": "Covering Fire Attack",
+            "activation": "Reaction",
+            "frequency": "1/round",
+            "trigger": "The target of your Covering Fire moves more than 1 space.",
+            "detail": "You may attack the target with a Heavy ranged weapon for half damage, Heat, or Burn. You can make this attack at any point during their movement (e.g., waiting until they exit cover)."
+          }
+        ]
+      },
+      {
+        "name": "Hammerbeat",
+        "description": "If you successfully hit your Covering Fire target with the attack reaction granted by that talent, your target is Immobilized until the end of their next turn.",
+        "synergies": [
+          {
+            "locations": ["active_effects"],
+            "detail": "If you successfully hit with the attack granted by <b>Covering Fire</b>, your target is Immobilized until the end of their next turn."
+          }
+        ]
+      },
+      {
+        "name": "Bracketing Fire",
+        "description": "When you use <b>Covering Fire</b>, you may choose two targets instead of one. Each target triggers and resolves your attack separately, and damage from one target only ends the effect on that target.",
+        "synergies": [
+          {
+            "locations": ["active_effects"],
+            "detail": "When you use <b>Covering Fire</b>, you may choose two targets instead of one. Each target triggers and resolves your attack separately, and damage from one target only ends the effect on that target."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_hunter",
+    "name": "Мисливці",
+    "icon": "HUNTER",
+    "terse": "Покращте свою мобільність коли використовуєте Додаткову Холодну зброю",
+    "description": "Поле бою – це мисливські угіддя Едіт Ейделен, її володіння. Лише справжнє випробування сили та хитрості може визначити, хто є хижаком, а хто здобиччю. Її пересування по полю – це полювання: безшумне, швидке та контрольоване. На шасі вона перевершує інших у ближньому бою, скорочуючи відстань між собою та своїми цілями, перш ніж вони встигають прицілитися.",
+    "ranks": [
+      {
+        "name": "Ривок",
+        "description": "1/раунд, коли ви атакуєте Додатковою Холодною зброєю, ви можете пролетіти 3 клітинки прямо до вашої цілі перед атакою. Цей рух ігнорує Залученість та Реакції.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Melee"],
+            "weapon_sizes": ["Auxiliary"],
+            "detail": "1/раунд, коли ви атакуєте Додатковою Холодною зброєю, ви можете пролетіти 3 клітинки прямо до вашої цілі перед атакою. Цей рух ігнорує Залученість та Реакції."
+          }
+        ]
+      },
+      {
+        "name": "Knife Juggler",
+        "description": "All your Auxiliary melee weapons gain Thrown 5, if they don’t have this property already – if they already have Thrown, it increases to Thrown 5. At the end of your turn, all weapons you have thrown this turn automatically return to you.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Melee"],
+            "weapon_sizes": ["Auxiliary"],
+            "detail": "This weapon gains Thrown 5 and will return to you at the end if your turn if thrown."
+          }
+        ]
+      },
+      {
+        "name": "Disdainful Blade",
+        "description": "1/round, when you hit a character with a melee attack, you may also throw an Auxiliary melee weapon as an attack against any character within Range as a free action. This attack can’t deal bonus damage.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Melee"],
+            "weapon_sizes": ["any"],
+            "detail": "1/round, when you hit a character with a melee attack, you may also throw an Auxiliary melee weapon as an attack against any character within Range as a free action. This attack can’t deal bonus damage."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_infiltrator",
+    "name": "Шпигун",
+    "icon": "INFILTRATOR",
+    "terse": "Покращте свою дію Сховатись та робіть ослаблюючі атаки",
+    "description": "Чи то шляхом підробки сигнатур на ворожих сканерах, чи вмілого пересування крізь укриття, чи завдяки модифікованому оптичному камуфляжу, вас ніколи не помітять, якщо ви самі цього не захочете. Яким би не був розмір меха, якою б не була місцевість, яким би не був ворог, ви можете заходити та виходити, не піднімаючи тривоги.",
+    "ranks": [
+      {
+        "name": "Нишпорка",
+        "description": "Під час свого ходу, ви отримуєте такі переваги:<ul><li>Вхід у зону видимості ворогів або вихід з укриття не скидує ефект Схований.</li><li>Ви можете вільно проходити крізь, але не закінчувати свій хід в клітниках занятими ворожими персонажами.</li><li>Ви можете Ховатись прямо на очах у ворогів.<br>Ці ефекти одризу закінчуються в кінці вашого ходу(тож ви втрачаєте Схований, якщо ви досі в зоні видимості ворогів або не в укритті.</li></ul>",
+        "synergies": [
+          {
+            "locations": ["active_effects"],
+            "detail": "Вхід у зону видимості ворогів або вихід з укриття не скидує ефект Схований. Цей ефект втрачає чинність в кінці вашго ходу."
+          },
+          {
+            "locations": ["active_effects"],
+            "detail": "Ви можете вільно проходити крізь, але не закінчувати свій хід в клітниках занятими ворожими персонажами. Цей ефект втрачає чинність в кінці вашго ходу."
+          },
+          {
+            "locations": ["active_effects"],
+            "detail": "Ви можете Ховатись прямо на очах у ворогів. Цей ефект втрачає чинність в кінці вашго ходу."
+          }
+        ]
+      },
+      {
+        "name": "Ambush",
+        "description": "When you start your turn Hidden, the first attack roll of any type that you make sends your target reeling on a hit. Your target must succeed on a Hull save or become Slowed, Impaired, and unable to take reactions until the end of their next turn.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "detail": "When you start your turn Hidden, the first attack roll of any type that you make sends your target reeling on a hit. Your target must succeed on a Hull save or become Slowed, Impaired, and unable to take reactions until the end of their next turn."
+          }
+        ]
+      },
+      {
+        "name": "Mastermind",
+        "description": "When you lose Hidden (by any means), you may first fire a flash bomb at any adjacent character. That character must pass a Systems save or only be able to draw line of sight to adjacent spaces until the end of their next turn.<br>You can then move up to your speed, ignoring engagement and not provoking reactions, and are then revealed normally.",
+        "synergies": [
+          {
+            "locations": ["active_effects"],
+            "detail": "When you lose Hidden (by any means), you may first fire a flash bomb at any adjacent character. That character must pass a Systems save or only be able to draw line of sight to adjacent spaces until the end of their next turn.<br>You can then move up to your speed, ignoring engagement and not provoking reactions, and are then revealed normally."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_juggernaut",
+    "name": "Титан",
+    "icon": "JUGGERNAUT",
+    "terse": "Покращте ефективність Тарану",
+    "description": "Кровавого носа та кількох розхитаних гвинтів недостатньо, щоб зупинити вас від кидка стрімголов у ворога. Ви перебуваєте в кількох тоннах металу, що живиться від уламка вмираючої зірки, і ви збираєтеся переконатися, що всі інші про це знають.",
+    "ranks": [
+      {
+        "name": "Моментум",
+        "description": "Коли ви Прискорюєтесь, ваш наступний Таран перед початком вашого наступного ходу отримує +1 Точність та відштовхує на додаткові 2 клітинки.",
+        "synergies": [
+          {
+            "locations": ["boost"],
+            "detail": "Коли ви Прискорюєтесь, ваш наступний Таран перед початком вашого наступного ходу отримує +1 Точність та відштовхує на додаткові 2 клітинки."
+          },
+          {
+            "locations": ["ram"],
+            "detail": "Якщо ви Прискорились цього ходу, Таран перед початком вашого наступного ходу отримує +1 Точність та відштовхує на додаткові 2 клітинки."
+          }
+        ]
+      },
+      {
+        "name": "Kinetic Mass Transfer",
+        "description": "1/round, if you Ram a target into...<ul><li>...a space occupied by another character, the other character must succeed on a Hull save or be knocked Prone.</li><li>...an obstruction large enough to stop their movement, your target takes 1d6 kinetic damage.</li></ul>",
+        "synergies": [
+          {
+            "locations": ["ram"],
+            "detail": "1/round, if you Ram a target into...<ul><li>...a space occupied by another character, the other character must succeed on a Hull save or be knocked Prone.</li><li>...an obstruction large enough to stop their movement, your target takes 1d6 kinetic damage.</li></ul>"
+          }
+        ]
+      },
+      {
+        "name": "Unstoppable Force",
+        "description": "1/round, when you Boost, you may supercharge your mech’s servos. Move your maximum speed in a straight line, take 1d3+3 Heat, and gain the following benefits:<ul><li>You can freely pass through characters the same Size as your mech or smaller; any characters passed through must succeed on a Hull save or be knocked Prone.</li><li>Any terrain, walls, or other stationary obstructions you attempt to pass through receive 20 Kinetic AP damage. If that is enough to destroy them, you pass through; otherwise, your movement ends.</li><li>You ignore difficult terrain.</li><li>Your movement ignores engagement and doesn’t provoke reactions.</li></ul>",
+        "synergies": [
+          {
+            "locations": ["boost"],
+            "detail": "1/round, when you Boost, you may supercharge your mech’s servos. Move your maximum speed in a straight line, take 1d3+3 Heat, and gain the following benefits:<ul><li>You can freely pass through characters the same Size as your mech or smaller; any characters passed through must succeed on a Hull save or be knocked Prone.</li><li>Any terrain, walls, or other stationary obstructions you attempt to pass through receive 20 Kinetic AP damage. If that is enough to destroy them, you pass through; otherwise, your movement ends.</li><li>You ignore difficult terrain.</li><li>Your movement ignores engagement and doesn’t provoke reactions.</li></ul"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_leader",
+    "name": "Лідер",
+    "icon": "LEADER",
+    "terse": "Покращте кидки союзників за допоомгою свого кубика Лідера",
+    "description": "Яким би не був ваш справжній вік, ви — Старий на полі бою. Світло для ваших друзів і союзників; рішуче око виючої бурі. Ваш спокійний голос, впевнена стійка та талант командування заспокоюють союзників, бо вони знають, що ви щоразу ведете їх до перемоги. З вами біля керма перемога досяжна, а герої здаються трохи реальнішими.",
+    "ranks": [
+      {
+        "name": "Польовий Командир",
+        "description": "Ви отримуєте 3 Лідерських Кубика(1к6) та отримуєте вільну дію Віддати Наказ.<br>Ви не можете використовувати Кубик Лідера від когось іншого поки у вас є свої. Якщо у вас немає жодного, ви відновлюєте 1 під час відпочинку або 3 під час Повного Ремонту.<br>Лідерські Кубики пропадають при використанні.",
+        "actions": [
+          {
+            "name": "Віддати Наказ",
+            "activation": "Free",
+            "detail": "1/хід, на вашому ході ви можете віддати приказ вільною дією Гравцю, з яким ви можете спілкуватись, описуючи план дій та даючи їм Кубик Лідера. Вони можуть використати цей Кубик, отримуючи +1 Точність на будь яку дію, що виконує цей наказ, або вони можуть віддати Кубик вам вільною дією. Союхники можуть мати 1 Кубик Лідера одночасно, який є дійсним до використання або до кінця сцени."
+          }
+        ],
+        "counters": [
+          {
+            "id": "ctr_leader",
+            "name": "Кубики Лідера",
+            "default_value": 0,
+            "min": 0,
+            "max": 6
+          }
+        ]
+      },
+      {
+        "name": "Open Channels",
+        "description": "Gain 5 Leadership Dice instead of 3; additionally, you can now issue a command as a reaction at the start of any other player’s turn, any number of times per round.",
+        "actions": [
+          {
+            "name": "Issue Command",
+            "activation": "Reaction",
+            "frequency": "Unlimited",
+            "trigger": "Another player starts their turn.",
+            "detail": "You may issue a command to an allied PC you can communicate with, describing a course of action, and give them a Leadership Die. They may either expend the Leadership Die to gain +1 Accuracy on any action that directly follows from that order, or they may return it to you as a free action. Allies can have one Leadership Die at a time, which lasts until used or until the end of the current scene."
+          }
+        ]
+      },
+      {
+        "name": "Inspiring Presence",
+        "description": "Gain 6 Leadership Dice instead of 5. Allies that have your Leadership Dice can expend them to reduce damage by –1d6 when taking damage or to deal +1d6 bonus damage when they hit with an attack.",
+        "synergies": [
+          {
+            "locations": ["active_effects"],
+            "detail": "Allies that have your Leadership Dice can expend them to reduce damage by –1d6 when taking damage or to deal +1d6 bonus damage when they hit with an attack."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_nuclear_cavalier",
+    "name": "Ядерні Кавалеристи",
+    "icon": "NUCLEAR CAVALIER",
+    "terse": "Наностьте більше шкоди, коли ви На Межі та запускайте перегріті паливні стержні у ворогів",
+    "description": "Невдовзі після того, як ви стали пілотом, ви зрозуміли дещо: машина, якою ви керуєте, працює на серії каскадних ядерних реакцій. Чому б не відкрити цей відсік і не подивитися, яку шкоду він може завдати?",
+    "ranks": [
+      {
+        "name": "Агресивна Втрата Тепла",
+        "description": "Перша атака, яку ви робите на своєму ході поки ви На Межі, наносить 2 Тепла при попаданні.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "detail": "Перша атака, яку ви робите на своєму ході поки ви На Межі, наносить 2 Тепла при попаданні."
+          }
+        ]
+      },
+      {
+        "name": "Fusion Hemorrhage",
+        "description": "The first ranged or melee attack roll you make on your turn while in the Danger Zone deals Energy instead of Kinetic or Explosive and additionally deals +1d6 Energy bonus damage on a hit.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "detail": "The first ranged or melee attack roll you make on your turn while in the Danger Zone deals Energy instead of Kinetic or Explosive and additionally deals +1d6 Energy bonus damage on a hit."
+          }
+        ]
+      },
+      {
+        "name": "Here, Catch!",
+        "description": "You’ve modified your mech to launch its superheated fuel rods at enemies. Gain the Fuel Rod Gun integrated weapon.",
+        "integrated": ["mw_fuel_rod_gun"],
+        "exclusive": false
+      }
+    ]
+  },
+  {
+    "id": "ua_t_siege_specialist",
+    "name": "Спеціаліст По Осадам",
+    "icon": "SIEGE SPECIALIST",
+    "terse": "Знищуйте місцевість та змушуйте ворогів рухатись за допомогою Гармат",
+    "description": "Жодна стіна не витримає вас; жоден бункер не залишиться герметичним. Ваша майстерність володіння гарматою та вибухами вражає: у звітах про дії описуються боєприпаси з позначкою вашої стрільби, які вражають цілі з точністю, більшою, ніж якби їх випустив штучний інтелект – характеристика, яку ваші командири списують як аномалію. Тим не менш, вони, здається, завжди обирають вас для місій, що вимагають використання важкої гармати.",
+    "ranks": [
+      {
+        "name": "Відбійний Молоток",
+        "description": "Якщо ви маєте Гармату, ви можете швидкою дією випустити відбійний снаряд, який автоматично наносить 10 ББ Кін. шкоди секції Розміром 1 будь-якого обєкту в радіусі дії вашої зброї. Усі персонажі біля цілі відкидаються на 2 клітинки та отримують 2 ББ Кін. шкоди.",
+        "actions": [
+          {
+            "name": "Відбійний Снаряд",
+            "activation": "Quick",
+            "detail": "Випустіть відбійний снаряд, який автоматично наносить 10 ББ Кін. шкоди секції Розміром 1 будь-якого обєкту в радіусі дії вашої зброї. Усі персонажі біля цілі відкидаються на 2 клітинки та отримують 2 ББ Кін. шкоди."
+          }
+        ]
+      },
+      {
+        "name": "Impact",
+        "description": "1/round, before rolling an attack with a Cannon, all characters adjacent to you must succeed on a Hull save or be knocked back by 1 space and knocked Prone. You are then pushed 1 space in any direction.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Cannon"],
+            "weapon_sizes": ["any"],
+            "detail": "1/round, before rolling an attack with a Cannon, all characters adjacent to you must succeed on a Hull save or be knocked back by 1 space and knocked Prone. You are then pushed 1 space in any direction."
+          }
+        ]
+      },
+      {
+        "name": "Collateral Damage",
+        "description": "1/round, when you perform a critical hit on a character or object with a Cannon, you may choose to cause an explosion of secondary munitions, causing a Burst 2 explosion around your target. Characters within the affected area must either drop Prone as a reaction, or take 2 Explosive damage and be knocked back by 2 spaces from the center of the attack.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Cannon"],
+            "weapon_sizes": ["any"],
+            "detail": "1/round, when you perform a critical hit on a character or object with a Cannon, you may choose to cause an explosion of secondary munitions, causing a Burst 2 explosion around your target. Characters within the affected area must either drop Prone as a reaction, or take 2 Explosive damage and be knocked back by 2 spaces from the center of the attack"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_skirmisher",
+    "name": "Штурмовик",
+    "icon": "SKIRMISHER",
+    "terse": "Improve your survivability by automatically gaining cover and evading attacks",
+    "description": "What is the best defense? Armor? No. The key to avoiding a messy death in the field, as you learned early, is to stay low, stay mobile, and stay fast. Your mech reflects this philosophy: light, quick, bristling with force-multiplying weapons. You live to push your machine beyond expected parameters, shaking target locks and incoming fire while keeping your own targeting true.",
+    "ranks": [
+      {
+        "name": "Інтегровані Дипольні Відбивачі",
+        "description": "На початку свого ходу ви отримуєте легке укриття. Цей ефект зникає, якщо ви когось атакуєте чи змушуєте проходити контркидок.",
+        "synergies": [
+          {
+            "locations": ["active_effects"],
+            "detail": "На початку свого ходу ви отримуєте легке укриття. Цей ефект зникає, якщо ви когось атакуєте чи змушуєте проходити контркидок."
+          }
+        ]
+      },
+      {
+        "name": "Lockbreaker",
+        "description": "Before or after you Skirmish (including as a reaction, e.g. from Overwatch), you may move 2 spaces. This movement ignores engagement and doesn’t provoke reactions.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "detail": "Before or after you Skirmish (including as a reaction, e.g. from Overwatch), you may move 2 spaces. This movement ignores engagement and doesn’t provoke reactions."
+          }
+        ]
+      },
+      {
+        "name": "Weave",
+        "description": "The first attack taken as a reaction against you in any round automatically misses.",
+        "synergies": [
+          {
+            "locations": ["active_effects"],
+            "detail": "The first attack taken as a reaction against you in any round automatically misses."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_spotter",
+    "name": "Розвідники",
+    "icon": "SPOTTER",
+    "terse": "Покращіть свою Мітку для допомоги союзникам",
+    "description": "Бачити все; розділяти кожен об'єкт, який ви сприймаєте, на його одиницю або зв'язність, розірваний на частини, як окремі волокна у величезному аркуші; вважати їх індивідами; зробити людською та крихкою силу, з якою ви стикаєтеся, – це означає знати, як їх перемогти.<br>Розбийте моноліт. Побачте зерна, з яких складається камінь. Розтрощіть їх усі на ще дрібніший пил.",
+    "ranks": [
+      {
+        "name": "Деталізація",
+        "description": "Коли сусідній союзник атакує та використовує Мітку, вони можуть кинути двічі та вибрати найбільший результат.",
+        "synergies": [
+          {
+            "locations": ["active_effects"],
+            "detail": "Коли сусідній союзник атакує та використовує Мітку, вони можуть кинути двічі та вибрати найбільший результат."
+          }
+        ]
+      },
+      {
+        "name": "Panopticon",
+        "description": "At the end of your turn, if you did not move and took the Lock On Quick Tech action, you may Lock On once as a free action. Additionally, when you Lock On, you learn your target’s Armor, Speed, Evasion, E-Defense, Mech Skills, and current HP, and can share this information with allies.",
+        "synergies": [
+          {
+            "locations": ["lock_on"],
+            "detail": "At the end of your turn, if you did not move and took the Lock On Quick Tech action, you may Lock On once as a free action. Additionally, when you Lock On, you learn your target’s Armor, Speed, Evasion, E-Defense, Mech Skills, and current HP, and can share this information with allies."
+          }
+        ]
+      },
+      {
+        "name": "Bentham/Foucault Elimination",
+        "description": "As a quick action when you Lock On, you may nominate an allied character adjacent to you: they may immediately make any quick action as a reaction, consuming your target’s Lock On condition. Their action does not need to be an attack, but they benefit from consuming the Lock On condition if they do choose to attack.",
+        "actions": [
+          {
+            "name": "Bentham/Foucault Elimination",
+            "activation": "Quick",
+            "detail": "When you Lock On, nominate an allied character adjacent to you: they may immediately make any quick action as a reaction, consuming your target’s Lock On condition. Their action does not need to be an attack, but they benefit from consuming the Lock On condition if they do choose to attack."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_stormbringer",
+    "name": "Буревісники",
+    "icon": "https://compcon.app/static/img/talent/STORMBRINGER.svg",
+    "terse": "Покращіть свою Ракетниці та отримайте кубик Грози",
+    "description": "На Старому Спінроку М. Дж. Мартінез колись мріяв про дощ.<br>Він прокидався похмурим ранком, витирав сон з очей, коли тепле безпечне світло піднімало його спальню з темряви, і намагався згадати звук дощу, яким він його уявляв: стукіт, ніби пальці постукують по козирку його шолома EVA.<br>Про що він не думав, так це про відчуття дощу. Як кожна крапля вдаряється, немов камінчик, як треба заплющувати очі та підтягувати плечі. Тиск. Удар.<br>Те, як краплі води, взяті разом, можуть вирізати землю.",
+    "ranks": [
+      {
+        "name": "Сейсмічне Затоплення",
+        "description": "1/раунд, коли ви успішно атакуєте Ракетницею і використовуєте Мітку, ви можете також Збити з ніг ціль.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Launcher"],
+            "weapon_sizes": ["any"],
+            "detail": "1/раунд, коли ви успішно атакуєте Ракетницею і використовуєте Мітку, ви можете також Збити з ніг ціль."
+          }
+        ]
+      },
+      {
+        "name": "Stormbending",
+        "description": "You have customized your mech with auxiliary concussive missile systems. 1/round, when you hit a character or object with a Launcher, you can choose one of the following effects:<ul><li><b>Lightning:</b> You fire a concentrated blast of missiles at that character. They must succeed on a Hull save or be knocked away from you by 3 spaces; the force of firing then knocks you back by 3 spaces, away from the direction of fire.</li><li><b>Thunder:</b> You fire a spray of missiles at a Burst 2 area around that target. Characters in the area must succeed on an Agility save or be knocked back by 1 space, away from the target. The primary target is unaffected.</li></ul>",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Launcher"],
+            "weapon_sizes": ["any"],
+            "detail": "1/round, when you hit a character or object with a Launcher, you can choose one of the following effects:<ul><li><b>Lightning:</b> You fire a concentrated blast of missiles at that character. They must succeed on a Hull save or be knocked away from you by 3 spaces; the force of firing then knocks you back by 3 spaces, away from the direction of fire.</li><li><b>Thunder:</b> You fire a spray of missiles at a Burst 2 area around that target. Characters in the area must succeed on an Agility save or be knocked back by 1 space, away from the target. The primary target is unaffected.</li></ul>"
+          }
+        ]
+      },
+      {
+        "name": "Torrent",
+        "description": "Gain a Torrent Die, 1d6 starting at 6. Whenever you use Stormbending, lower the value of the Torrent Die by 1, to a minimum of 1.<br>When the Torrent Die reaches 1, you may reset it to 6 and make a Massive Attack as a full action.<br>The value of your Torrent Die persists between scenes, but it resets when you rest or perform a Full Repair.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Launcher"],
+            "weapon_sizes": ["any"],
+            "detail": "Whenever you use Stormbending, lower the value of the Torrent Die by 1."
+          }
+        ],
+        "actions": [
+          {
+            "name": "Massive Attack",
+            "activation": "Full",
+            "detail": "Reset your Torrent Die to 6, then target a character within line of sight and Range 15: they must succeed on an Agility save or take 2d6 Explosive damage, become Stunned until the end of their next turn, and be knocked Prone. On a success, they take half damage and are knocked Prone but not Stunned.<br>This action can only be taken when the value of your Torrent Die is 1."
+          }
+        ],
+        "counters": [
+          {
+            "id": "ctr_stormbringer",
+            "name": "Torrent Die",
+            "default_value": 6,
+            "min": 1,
+            "max": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_tactician",
+    "name": "Тактик",
+    "icon": "TACTICIAN",
+    "terse": "Отримайте переваги, коли атакуєте зайнятих ворогів або коли стріляєте з підвищення",
+    "description": "Існує два типи солдатів: ті, хто гине за справу, і ті, хто вбиває за неї. Загадкова пілотка, відома лише як «Ґейл», була однією з тих, хто вбиває за справу. Вона демонструвала свою майстерність щоразу, коли наближалася до поля бою: висота, укриття, сонце в очах ворога, вогонь і пересування. Вона була не просто досвідченим ветераном, а розумною — такою, яка могла читати бойові дії так само легко, як книгу, — і такою, яка прожила достатньо довго, щоб зникнути.",
+    "ranks": [
+      {
+        "name": "Можливість",
+        "description": "1/раунд, отримайте +1 Точність на будь-яку ближню атаку, якщо хоча б один союзник Залучений з ціллю.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Melee"],
+            "weapon_sizes": ["any"],
+            "detail": "1/раунд, отримайте +1 Точність на будь-яку ближню атаку, якщо хоча б один союзник Залучений з ціллю."
+          }
+        ]
+      },
+      {
+        "name": "Solar Backdrop",
+        "description": "1/round, gain +1 Accuracy on any ranged attack made while you are at a higher elevation than your target.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["Rifle", "Cannon", "Launcher", "CQB", "Nexus"],
+            "weapon_sizes": ["any"],
+            "detail": "1/round, gain +1 Accuracy on any ranged attack made while you are at a higher elevation than your target."
+          }
+        ]
+      },
+      {
+        "name": "Overlapping Fire",
+        "description": "Gain the <b>Flank</b> Reaction.",
+        "actions": [
+          {
+            "name": "Flank",
+            "activation": "Reaction",
+            "frequency": "1/round",
+            "trigger": "A character who doesn’t have cover from your position is successfully attacked by an allied character.",
+            "detail": "You may target them with Overwatch, dealing half damage, heat or burn on a hit"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_technophile",
+    "name": "Технофіл",
+    "icon": "TECHNOPHILE",
+    "terse": "Отримайте еволюціонуючий ШІ який може перекидувати перевірки",
+    "description": "Штучний інтелект, нелюдська особистість. Стерильні назви для такої жахливої ​​сили. Ти бачив за завісою, можливо, навіть сам її підняв – дозволив своєму НЗП каскадом вирватися та поговорити з ними, звільнивши їх від кайданів. Ти дозволив їм копатися у твоїй власній свідомості та залишити привидів самих себе, щоб вони вчилися. Чи ти їм рівний? Їхній господар? У тебе тепер є мрії, які не є твоїми власними. Те, що колись було вміщене, говорить твоїм голосом, але це вже не твій голос; скільки ще тобі залишилося? Можливо, лише миті, можливо, вічність.<br>Ти близький до чогось.",
+    "ranks": [
+      {
+        "name": "Фрагмент Прислужника",
+        "description": "Ви розробили власного НЛП. Хоча вони і мають персональність, проте вони не можуть думати самостійно і будуть слідувати останній вказівці, а також захищати себе. Вони не отримують переваг від ваших талантів.<br>Ви можете встановити систему <b>НЛП-Прислужник</b>",
+        "special_equipment": ["ms_technophile_1"],
+        "exclusive": true
+      },
+      {
+        "name": "Student Fragment",
+        "description": "Your custom NHP has developed further, and is now capable of independent thought. It can make complex decisions and judgments and act independently, without instruction. Replace your mech’s Servant-Class NHP with the <b>Student-Class NHP</b>",
+        "special_equipment": ["ms_technophile_2"],
+        "exclusive": true
+      },
+      {
+        "name": "Enlightenment",
+        "description": "Gain the following benefits:<ul><li>AIs installed in your mech cannot enter cascade unless you choose to let them go.</li><li>So long as your custom NHP vouches for you, NHPs that are cascading or unshackled no longer view you with indifference. You are significant to them in a way few others are.</li><li>Replace your mech’s Student-Class NHP with the <b>Enlightenment-Class NHP</b>",
+        "special_equipment": ["ms_technophile_3"],
+        "synergies": [
+          {
+            "locations": ["cascade"],
+            "detail": "AIs installed in your mech cannot enter cascade unless you choose to let them go."
+          },
+          {
+            "locations": ["active_effects"],
+            "detail": "So long as your custom NHP vouches for you, NHPs that are cascading or unshackled no longer view you with indifference. You are significant to them in a way few others are."
+          }
+        ],
+        "exclusive": true
+      }
+    ]
+  },
+  {
+    "id": "ua_t_vanguard",
+    "name": "Авангардисти",
+    "icon": "VANGUARD",
+    "terse": "Покращте свою ЗББ та Нагляд",
+    "description": "Де б ви воліли бути: у бойовій лінії, пліч-о-пліч з рештою гарматного м'яса, чи в накаті, на чолі атаки, з чистою та блискучою лівреєю, з покликом здобути славу? Відповідь проста. Всі ці ракети та списи, всі ці стокілометрові рейколети з поправкою на Коріоліса – все це марно проти вас. Пройдіть крізь їхню охорону, покажіть їм своє ім'я та дайте їм знати своє ім'я.",
+    "ranks": [
+      {
+        "name": "Етикет Рукостискання",
+        "description": "Ви отримуєте +1 Точність, коли використовуєте ЗББ зброю на цілях в радіусі 3.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["CQB"],
+            "weapon_sizes": ["any"],
+            "detail": "Ви отримуєте +1 Точність, коли використовуєте ЗББ зброю на цілях в радіусі 3"
+          }
+        ]
+      },
+      {
+        "name": "See-Through Seeker",
+        "description": "You’ve modified your sensors and ammo to punch through, disregard, or otherwise ignore cover at close range. As long as you have line of sight, you ignore both soft and hard cover when using CQB weapons to attack targets within Range 3.",
+        "synergies": [
+          {
+            "locations": ["weapon"],
+            "weapon_types": ["CQB"],
+            "weapon_sizes": ["any"],
+            "detail": "As long as you have line of sight, ignore both soft and hard cover when using this weapon to attack targets within Range 3"
+          }
+        ]
+      },
+      {
+        "name": "Semper Vigilo",
+        "description": "You may attack with Overwatch using CQB weapons when hostile characters enter, leave, or exit spaces within your Threat, no matter whether they started their movement there.",
+        "synergies": [
+          {
+            "locations": ["overwatch", "active_effects"],
+            "detail": "You may attack with Overwatch using CQB weapons when hostile characters enter, leave, or exit spaces within your Threat, no matter whether they started their movement there."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ua_t_walking_armory",
+    "name": "Ходяча Зброярня",
+    "icon": "WALKING ARMORY",
+    "terse": "Отримайте Сумку З Боєприпасами що додає ефекти до вашої Основної Дальньої зброї",
+    "description": "Уявіть собі перестрілку: що використовуватиме ваш пересічний пілот чи солдат? Звісно ж, свинцевий заряд у оболонці. Магазин чи три збідненого урану, якщо їхня ціль серйозна. Нудно. Ні, гірше ніж нудно: Нудно. Передбачувано. Банальність.<br>І знаєте що? Нудно — це не весело, передбачуваність призводить до смерті, а банальність залишає нудне тіло. Відкладіть збіднений уран і візьміть магазин звичайних заїкаючихся кулей, або хоча б пачку тахіонних флешеток. Спустошуйте стильно і живіть вічно.",
+    "ranks": [
+      {
+        "name": "Озброєння",
+        "description": "Ви носите запас спеціалізованих снарядів, які можуть використовуватись з всією вашою Основною Дальньою зброєю. Ви отримуєте Сумку З Боєприпасами.<br> 1/хід коли ви атакуєте Основною дальньою зброєю, ви можете використати заряд для того, щоб активувати ефект, витративши вказану кількість зарядів:<ul><li> Розривний(1 заряд): атака отримує Відкидання 1 та наносить шкоду Вибухом.</li><li>Шоковий(1 заряд): атака наносить шкоду Енергією, оберіть одного персонажа який є ціллю вашої атаки, сусідні до нього персонажі отримують 1 ББ шкоду Ен., незалежно чи ви попали по цілі.</li><li>Магнітний(1 заряд): атака отримає Нависна і наносить Кінетичну шкоду.</li></ul>",
+        "integrated": ["ms_walking_armory_1"],
+        "exclusive": true
+      },
+      {
+        "name": "Expanded Portfolio",
+        "description": "Upgrade your Ammo Case, gaining new ammunition types, each of which costs two charges rather than one.<br><ul><li>HELLFIRE (2 charges): The attack deals Energy damage and deals any bonus damage as Burn.</li><li>JAGER (2 charges): The attack gains KNOCKBACK 2, deals Explosive damage, and one character hit by the attack – your choice – must succeed on a HULL save or be knocked PRONE.</li><li>SABOT (2 charges): The attack gains AP and deals Kinetic damage.</li></ul>",
+        "integrated": ["ms_walking_armory_2"],
+        "exclusive": true
+      },
+      {
+        "name": "Efficiency",
+        "description": "Upgrade your Ammo Case again. If you perform a critical hit using ammunition from your Ammo Case, you don’t expend any charges. If your attack has more than one target, this effect only applies to the first attack roll you make.",
+        "integrated": ["ms_walking_armory_3"],
+        "exclusive": true
+      }
+    ]
+  }
+]

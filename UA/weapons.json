@@ -2734,7 +2734,7 @@
   },
   {
     "id": "ua_mw_shatterhead_colony_missiles",
-    "name": "Shatterhead Colony Missiles",
+    "name": "Осколкові Колонійні Ракети",
     "mount": "Main",
     "type": "Launcher",
     "damage": [
@@ -2752,19 +2752,22 @@
     "tags": [
       {
         "id": "tg_arcing"
+      },
+      {
+        "id": "ua_tg_arcing"
       }
     ],
     "source": "HA",
-    "license": "Saladin",
+    "license": "Саладін",
     "license_level": 1,
-    "effect": "The final attack roll for this weapon can never be affected by difficulty.",
-    "description": "Developed following costly urban and naval boarding engagements in the Interest War, Shatterhead Colony Missiles are now a standard part of the arsenal fielded by Armory interdiction teams. When they reach an optimal distance, Shatterheads break open in a burst of high-catalyst fuel to reveal a cluster of small thermobaric pellets that spread out and ignite, choking the affected area with flame. The effect overloads energy shielding and saturates cover, though only a small percent of the projectiles actually reach their target.",
+    "effect": "Фінальний кидок атаки цією зброєю ніколи не може отримати Ускладнення.",
+    "description": "Розроблені після дороговартісних міських та морських абордажних сутичок у Війні інтересів, ракети «Шаттерхед Колоні» тепер є стандартною частиною арсеналу команд запобігання Арсенал-Війні. Коли вони досягають оптимальної відстані, «Шаттерхеди» розриваються вибухом палива з високим вмістом каталізатора, оголюючи скупчення дрібних термобаричних кульок, які розлітаються та запалюються, задушуючи уражену ділянку полум'ям. Ефект перевантажує енергетичний щит і насичує укриття, хоча лише невеликий відсоток снарядів фактично досягає цілі.",
     "sp": 1,
-    "license_id": "mf_saladin"
+    "license_id": "ua_mf_saladin"
   },
   {
     "id": "ua_mw_sol_pattern_laser_rifle",
-    "name": "SOL-Pattern Laser Rifle",
+    "name": "Лазерна Гвинтівка Типу СОНЦЕ",
     "mount": "Main",
     "type": "Rifle",
     "damage": [
@@ -2787,17 +2790,21 @@
       {
         "id": "tg_heat_self",
         "val": 1
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 1
       }
     ],
     "source": "HA",
-    "license": "Sherman",
+    "license": "Шерман",
     "license_level": 1,
-    "description": "Laser rifles contain a series of apertures and lenses that amplify and focus light into tight beams, sometimes visible, that heat the zone of impact for long enough to turn it into plasma. The SOL-Pattern Laser Rifle consistently outputs 3.5 petawatts, pulsed, but can also project a steady beam at lower power levels. The SOL is entirely self-contained but can be patched into a mech’s reactor core for emergency recharge.<br>Although some laser rifles double as communications and data-transfer devices, the SOL is strictly suitable for combat applications.",
-    "license_id": "mf_sherman"
+    "description": "Лазерні гвинтівки містять серію отворів та лінз, які підсилюють та фокусують світло у вузькі промені, іноді видимі, що нагрівають зону удару достатньо довго, щоб перетворити її на плазму. Лазерна гвинтівка SOL-Pattern постійно випромінює 3,5 петавати імпульсно, але також може проектувати постійний промінь на нижчих рівнях потужності. SOL повністю автономна, але може бути підключена до активної зони реактора меха для екстреного перезарядження.<br>Хоча деякі лазерні гвинтівки також виконують функцію пристроїв зв'язку та передачі даних, SOL підходить виключно для бойових застосувань.",
+    "license_id": "ua_mf_sherman"
   },
   {
     "id": "ua_mw_andromeda_pattern_heavy_laser_rifle",
-    "name": "ANDROMEDA-Pattern Heavy Laser Rifle",
+    "name": "Тяжка Лазерна Гвинтівка Типу АНДРОМЕДА",
     "mount": "Heavy",
     "type": "Cannon",
     "damage": [
@@ -2823,14 +2830,14 @@
       }
     ],
     "source": "HA",
-    "license": "Sherman",
+    "license": "Шерман",
     "license_level": 2,
-    "description": "The Harrison Armory ANDROMEDA-Pattern Heavy Laser Rifle scales up the SOL by half, adding a second projector that can fire independently, synchronized, or in alternating patterns and wavelengths with the primary projector. The effect overwhelms most shields, but the power draw necessary makes this weapon impractical on platforms without the necessary heat reduction and dispersal to manage the incredible cost.",
-    "license_id": "mf_sherman"
+    "description": "Важка лазерна гвинтівка Harrison Armory ANDROMEDA-Pattern збільшує масштаб SOL вдвічі, додаючи другий проектор, який може стріляти незалежно, синхронно або за чергуванням шаблонів та довжин хвиль з основним проектором. Ефект перевантажує більшість щитів, але необхідна потужність робить цю зброю непрактичною на платформах без необхідного зниження тепла та розсіювання для управління неймовірною вартістю.",
+    "license_id": "ua_mf_sherman"
   },
   {
     "id": "ua_mw_tachyon_lance",
-    "name": "Tachyon Lance",
+    "name": "Тахіоновий Промінь",
     "mount": "Superheavy",
     "type": "Cannon",
     "damage": [
@@ -2856,18 +2863,25 @@
       {
         "id": "tg_heat_self",
         "val": 4
+      },
+      {
+        "id": "ua_tg_ordnance"
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 4
       }
     ],
     "source": "HA",
-    "license": "Sherman",
+    "license": "Шерман",
     "license_level": 3,
-    "on_attack": "If you’re in the Danger Zone, create a cone 3 backblast of burning plasma in the opposite direction to the attack. Characters within the affected area must succeed on an Engineering save or take 4 burn and 2 heat. Until the start of your next turn, the affected area provides soft cover.",
-    "description": "Tachyon lances are the weaponized results of joint IPS-N and Harrison Armory experiments into faster-than-light travel. Rendered obsolete by subsequent developments in blinkspace travel (and the difficulty of ensuring corporeal passenger survival), the Armory’s tachyon accelerators were mothballed until Think Tank engineers realized their potential application as weapons. Tachyon lances project tachyon particles – essentially subatomic localized objects – faster than light toward their targets. These particles are impossible to perceive optically, and because they travel faster than light, can’t be seen or evaded. Although the particles are tiny, they travel with colossal speed and energy. The damage a tachyon lance deals to its target – should it hit – is unparalleled.",
-    "license_id": "mf_sherman"
+    "on_attack": "Якщо ви На Межі, постріл створює зону вихлопу Конус 3 з розпеченої плазми в протилежному напрямку до атаки. Персонажі в зоні дії мають пройти контркидок Інженерії або отримати 4 Полум'я та 2 Тепла. До початку вашого наступного ходу, ця зона дає легке укриття.",
+    "description": "Тахіонові списи – це результати спільних експериментів IPS-N та Harrison Armory щодо подорожей швидше за світло, перетворені на зброю. Тахіонові прискорювачі Armory, які стали застарілими через подальший розвиток подорожей у блимкальному просторі (і труднощі забезпечення виживання фізичних пасажирів), були законсервовані, доки інженери Think Tank не усвідомили їхнього потенційного застосування як зброї. Тахіонові списи проектують тахіонові частинки – по суті субатомні локалізовані об'єкти – швидше за світло до своїх цілей. Ці частинки неможливо сприйняти оптично, і оскільки вони рухаються швидше за світло, їх не можна побачити або уникнути. Хоча частинки крихітні, вони рухаються з колосальною швидкістю та енергією. Шкода, яку тахіоновий спис завдає своїй цілі – у разі потрапляння – не має аналогів.",
+    "license_id": "ua_mf_sherman"
   },
   {
     "id": "ua_mw_annihilator",
-    "name": "Annihilator",
+    "name": "Анігілятор",
     "mount": "Main",
     "type": "CQB",
     "damage": [
@@ -2893,18 +2907,25 @@
       {
         "id": "tg_heat_self",
         "val": 2
+      },
+      {
+        "id": "ua_tg_ap"
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 2
       }
     ],
     "source": "HA",
-    "license": "Tokugawa",
+    "license": "Токуґава",
     "license_level": 1,
-    "on_hit": "Make a secondary attack against all characters within burst 1 of the target. These attacks can’t deal bonus damage, and don’t trigger the Annihilator’s heat cost or secondary attacks.",
-    "description": "Harrison Armory is known to employ somewhat unconventional development methods: tactical solutions are theorized and designed in the field as often as they are in the lab, with the former often outperforming the latter. The Annihilator’s name comes from pilots’ slang for a jury-rigged weapon first improvised in the Bradbury Rebellion, when desperate resistance pilots found a way to shunt the incredible waste heat from their reactors into a directed blast.",
-    "license_id": "mf_tokugawa"
+    "on_hit": "Зробіть вторинну атаку проти всіх персонажів в зоні Спалах 1 від цілі. Ці атаки не можуть наносити бонусно шкоди, та не активують отримання Тепла від Анігілятора та вторинні атаки.",
+    "description": "Компанія Harrison Armory відома тим, що використовує дещо нетрадиційні методи розробки: тактичні рішення теоретизуються та проектуються в польових умовах так само часто, як і в лабораторії, причому перші часто перевершують другі. Назва «Аннігілятор» походить від сленгу пілотів, що означає зброю, створену присяжними, вперше імпровізовану під час повстання Бредбері, коли відчайдушні пілоти опору знайшли спосіб перетворювати неймовірне відпрацьоване тепло від своїх реакторів на спрямований вибух.",
+    "license_id": "ua_mf_tokugawa"
   },
   {
     "id": "ua_mw_torch",
-    "name": "Torch",
+    "name": "Факел",
     "mount": "Main",
     "type": "Melee",
     "damage": [
@@ -2930,13 +2951,20 @@
       {
         "id": "tg_heat_self",
         "val": 2
+      },
+      {
+        "id": "ua_tg_overkill"
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 2
       }
     ],
     "source": "HA",
-    "license": "Tokugawa",
+    "license": "Токуґава",
     "license_level": 2,
-    "description": "The Torch is a potent weapon: a heavy crescent-bladed plasma cutter, powered straight from a chassis’ reactor. Torches generally project as axes, though their blades can be changed to a range of other shapes. A common weapon in CQB theaters, the torch has lately become a status symbol among officers, carried by many alongside a smaller auxiliary weapon.",
-    "license_id": "mf_tokugawa"
+    "description": "«Смолоскип» — потужна зброя: важкий плазмовий різак із серповидним лезом, що живиться безпосередньо від реактора шасі. Смолоскипи зазвичай мають форму сокир, хоча їхні леза можна змінювати на різні інші форми. Поширена зброя в театрах бойових дій CQB, смолоскип останнім часом став символом статусу серед офіцерів, який багато хто носить разом із меншою допоміжною зброєю.",
+    "license_id": "ua_mf_tokugawa"
   },
   {
     "id": "ua_mw_fuel_rod_gun",
@@ -2980,7 +3008,7 @@
   },
   {
     "id": "ua_mw_prototype_1",
-    "name": "Prototype Weapon I",
+    "name": "Експериментальна Зброя I",
     "mount": "Main",
     "type": "Special",
     "damage": [
@@ -3008,6 +3036,13 @@
         "id": "tg_overkill"
       },
       {
+        "id": "ua_tg_limited",
+        "val": "1d6+2"
+      },
+      {
+        "id": "ua_tg_overkill"
+      },
+      {
         "id": "tg_set_max_uses"
       },
       {
@@ -3018,10 +3053,10 @@
     "license": "GMS",
     "license_level": 0,
     "talent_item": true,
-    "talent_id": "t_engineer",
+    "talent_id": "ua_t_engineer",
     "talent_rank": 1,
-    "effect": "This weapon is an experimental prototype, customized according to your specific requirements.<br>When you install it, or during a Full Repair, you may choose a new weapon type, damage type, and either Threat 1 (melee) or Range 10 (all other types). Additionally, each time you perform a Full Repair, reroll 1d6+2 to determine this weapon’s Limited uses.",
-    "description": "Gained from the <i>\"Engineer\" Rank I</i> Talent",
+    "effect": "Ця зброя є експериментальним прототипом, розроблена спеціально під ваші потреби.<br>Коли ви встановлюєте її, або під час Повного Ремонту, ви можете вибрати новий Тип зброї, Тип шкоди, та Загрозу 1 (Холодна) або Дальність 10 (всі інші типи). Також кожен раз, коли ви робите Повний Ремонт, перекиньте 1к6+2 для визначення кількості використань.",
+    "description": "Отримано від таланту <i>\"Інженер:\" Ранг I</i>",
     "license_id": ""
   },
   {
@@ -3118,7 +3153,7 @@
   },
   {
     "id": "ua_mw_lancaster_integrated",
-    "name": "Latch Drone",
+    "name": "Дрон ПРИЧЕПА",
     "mount": "Main",
     "type": "Launcher",
     "damage": [],
@@ -3128,12 +3163,12 @@
         "val": 8
       }
     ],
-    "effect": "This weapon can’t make normal attacks. Instead, choose an allied mech within Range and line of sight and make a ranged attack against Evasion 8. On a hit, either you or your target may spend 1 Repair to restore half your target’s HP.",
+    "effect": "Ця зброя не може робити звичайні атаки. Замість цього, виберіть союзного меха в межах Дальності та лінії видимості та зробіть дальню атаку проти Ухилення 8. При попаданні, ви або ваша ціль можете використати 1 ТР для того, щоб відновити половину ОЗ цілі.",
     "license_id": ""
   },
   {
     "id": "ua_mw_raleigh_integrated",
-    "name": "M35 Mjolnir",
+    "name": "М35 Мйольнір",
     "mount": "Main",
     "type": "CQB",
     "range": [
@@ -3152,7 +3187,7 @@
         "val": 4
       }
     ],
-    "effect": "1/round, when you reload any weapon, this weapon can be fired as a free action.",
+    "effect": "1/раунд, коли ви перезаряджаєте будь-яку зброю, можна зробити постріл цією зброєю вільною дією.",
     "license_id": ""
   },
   {

@@ -176,19 +176,22 @@
   },
   {
     "id": "ua_wm_paracausal_mod",
-    "name": "Paracausal Mod",
+    "name": "Парапричинна Модифікація",
     "sp": 4,
     "allowed_types": ["Melee", "CQB", "Rifle", "Launcher", "Cannon", "Nexus"],
     "source": "HA",
-    "license": "Saladin",
+    "license": "Саладін",
     "license_level": 3,
-    "effect": "This weapon gains Overkill, and its damage can’t be reduced in any way, including by other effects and systems (such as Resistance, Armor, etc).",
-    "description": "Paracausal weapons are a headache for military planners; their precise A–Z function is often obscured, though they consistently produce the same “Z” output per “A” input.<br>The first reports of unregulated paracausal weaponry occurred during the civil engagements on Tian Shen. System-local forces received sealed magazines with directions to be loaded and fired as normal, although inspection of the magazines’ contents was prohibited on grounds that it would “damage the payload”. Helmet and gun cam footage do not betray the anomalous effects of this ordnance, though after-action reports uncovered a seemingly minor, though incredibly odd fact: every single trooper outfitted with this paracausal ammunition scored a 100% positive impact rate.<br>Union has scheduled all unregulated paracausal weapons and ammunition for retrieval, and the bureau is currently investigating Harrison Armory for its role in the development of the technology. Despite this, paracausal ammunition is still in use, as shipments and codes continue to leak to interested parties.",
+    "effect": "Ця зброя отримує тег Перебір, і її шкода не може бути зменшена у будь-який спосіб, враховуючи інші ефекти та системи (такі як Супротив, Броня, і тд).",
+    "description": "Паракаузальна зброя є головним болем для військових планувальників; її точна функція від А до Я часто прихована, хоча вона постійно генерує однаковий вихідний сигнал «Z» для кожного вхідного сигналу «A».<br>Перші повідомлення про нерегульовану паракаузальну зброю з'явилися під час цивільних боєприпасів на Тянь Шень. Місцеві сили системи отримали запечатані магазини з інструкціями щодо заряджання та стрільби у звичайному режимі, хоча перевірка вмісту магазинів була заборонена на тій підставі, що це «пошкодить корисне навантаження». Записи з камер шолома та рушниці не видають аномального впливу цього боєприпасу, хоча звіти після дій виявили, здавалося б, незначний, хоча й неймовірно дивний факт: кожен солдат, оснащений цими паракаузальними боєприпасами, мав 100% позитивний показник влучання.<br>Союз запланував вилучення всієї нерегульованої паракаузальної зброї та боєприпасів, і бюро зараз розслідує роль Harrison Armory у розробці цієї технології. Незважаючи на це, паракаузальні боєприпаси все ще використовуються, оскільки партії та коди продовжують просочуватися до зацікавлених сторін.",
     "added_tags": [
       {
         "id": "tg_overkill"
+      },
+      {
+        "id": "ua_tg_overkill"
       }
     ],
-    "license_id": "mf_saladin"
+    "license_id": "ua_mf_saladin"
   }
 ]

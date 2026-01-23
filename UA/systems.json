@@ -18,6 +18,12 @@
     "sp": 2,
     "tags": [
       {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_ai"
+      },
+      {
         "id": "ua_tg_ai"
       },
       {
@@ -40,6 +46,9 @@
     "sp": 1,
     "tags": [
       {
+        "id": "tg_unique"
+      },
+      {
         "id": "ua_tg_unique"
       },
       {
@@ -61,6 +70,9 @@
     "sp": 1,
     "tags": [
       {
+        "id": "tg_unique"
+      },
+      {
         "id": "ua_tg_unique"
       }
     ],
@@ -75,6 +87,9 @@
     "name": "Маніпулятори",
     "sp": 1,
     "tags": [
+      {
+        "id": "tg_unique"
+      },
       {
         "id": "ua_tg_unique"
       }
@@ -99,6 +114,12 @@
       {
         "id": "tg_limited",
         "val": 3
+      },
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_grenade"
       },
       {
         "id": "ua_tg_unique"
@@ -149,6 +170,9 @@
     "sp": 2,
     "tags": [
       {
+        "id": "tg_unique"
+      },
+      {
         "id": "ua_tg_unique"
       }
     ],
@@ -186,6 +210,12 @@
         "val": 3
       },
       {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_grenade"
+      },
+      {
         "id": "ua_tg_unique"
       },
       {
@@ -201,17 +231,17 @@
         "activation": "Quick",
         "range": [
           {
-            "type": "Дальність",
+            "type": "Range",
             "val": 5
           },
           {
-            "type": "Вибух",
+            "type": "Blast",
             "val": 1
           }
         ],
         "damage": [
           {
-            "type": "Вибуховий",
+            "type": "Explosive",
             "val": "1d6"
           }
         ],
@@ -224,12 +254,12 @@
         "type": "Mine",
         "range": [
           {
-            "type": "Вибух",
+            "type": "Burst",
             "val": 1
           }
         ],
         "activation": "Quick",
-        "detail": "Усі персонажі в області Вибуху 1 повинні пройти рятівний кидок на спритність або отримати 2d6 вибухової шкоди. У разі успіху вони отримують половину шкоди."
+        "detail": "Усі персонажі в області Спалах 1 повинні пройти рятівний кидок на спритність або отримати 2к6 Вибухової шкоди. У разі успіху вони отримують половину шкоди."
       }
     ],
     "license_id": ""
@@ -239,6 +269,9 @@
     "name": "Персоналізації",
     "sp": 1,
     "tags": [
+      {
+        "id": "tg_unique"
+      },
       {
         "id": "ua_tg_unique"
       }
@@ -260,6 +293,9 @@
     "name": "Стійка Кострукція",
     "sp": 2,
     "tags": [
+      {
+        "id": "tg_unique"
+      },
       {
         "id": "ua_tg_unique"
       }
@@ -283,6 +319,9 @@
       {
         "id": "tg_limited",
         "val": 3
+      },
+      {
+        "id": "tg_unique"
       },
       {
         "id": "ua_tg_unique"
@@ -322,7 +361,13 @@
     "sp": 2,
     "tags": [
       {
+        "id": "tg_shield"
+      },
+      {
         "id": "ua_tg_shield"
+      },
+      {
+        "id": "tg_unique"
       },
       {
         "id": "ua_tg_unique"
@@ -357,6 +402,9 @@
     "sp": 1,
     "tags": [
       {
+        "id": "tg_unique"
+      },
+      {
         "id": "ua_tg_unique"
       }
     ],
@@ -379,6 +427,9 @@
     "sp": 2,
     "tags": [
       {
+        "id": "tg_unique"
+      },
+      {
         "id": "ua_tg_unique"
       }
     ],
@@ -400,6 +451,9 @@
     "type": "Flight System",
     "sp": 3,
     "tags": [
+      {
+        "id": "tg_unique"
+      },
       {
         "id": "ua_tg_unique"
       }
@@ -879,11 +933,11 @@
         "name": "Термічна граната",
         "range": [
           {
-            "type": "Дальність",
+            "type": "Range",
             "val": 5
           },
           {
-            "type": "Вибух",
+            "type": "Blast",
             "val": 1
           }
         ],
@@ -3410,8 +3464,8 @@
     "license_id": "ua_mf_napoleon"
   },
   {
-    "id": "ms_enclave_pattern_support_shield",
-    "name": "ENCLAVE-Pattern Support Shield",
+    "id": "ua_ms_enclave_pattern_support_shield",
+    "name": "Щит Підтримки Типу АНКЛАВ",
     "type": "Shield",
     "sp": 2,
     "tags": [
@@ -3420,32 +3474,38 @@
       },
       {
         "id": "tg_shield"
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_shield"
       }
     ],
     "source": "HA",
-    "license": "Saladin",
+    "license": "Саладін",
     "license_level": 1,
     "actions": [
       {
         "activation": "Quick",
-        "detail": "This system generates a burst 3 dome that lasts until the end of your next turn. You become Immobilized for the duration, but any ranged or melee attacks made against characters within the affected area from outside the dome receive +1 difficulty.<br>Additionally, gain the Blinkfield Intervention reaction while the shield is active.",
+        "detail": "Ця система генерує купол Сплах 3, що залишається до кінця вашого ходу.Ви стаєте Знерухомленими на цей період, але будь-яка дальня чи ближня атака зроблена з-за куполу проти персонажів в куполі отримує +1 Ускладнення.<br>Також ви отримуєте реакцію Підпростірне Перехоплення, поки щит активний.",
         "heat_cost": 0
       },
       {
-        "name": "Blinkfield Intervention",
+        "name": "Підпростірне Перехоплення",
         "activation": "Reaction",
         "frequency": "1/round",
-        "trigger": "A character or object within the affected area is attacked.",
-        "detail": "Take two Heat, then grant the attack’s target Resistance to all damage from this attack.",
+        "trigger": "Персонаж або об'єкт в зоні дії стає ціллю атаки.",
+        "detail": "Ви отримуєте 2 Тепла, тоді даєте цілі атаки Супротив до всієї шкоди від цієї атаки.",
         "heat_cost": 2
       }
     ],
-    "description": "The Armory’s ENCLAVE-Pattern Support Shield creates a localized one-way blinkfield, folding a thin dome of complex realspace around its user and their immediate area, protecting occupants from incoming projectiles. Entities within the field can fire out, but probabilistic fluctuations cause incoming projectiles to “lag”, skipping them away from their intended target and along a randomized trajectory.",
-    "license_id": "mf_saladin"
+    "description": "Щит підтримки ENCLAVE-Pattern Арсеналу створює локалізоване одностороннє блимкаюче поле, складаючи тонкий купол складного реального простору навколо свого користувача та безпосередньої області навколо нього, захищаючи мешканців від снарядів, що летять. Сутності в полі можуть стріляти, але ймовірнісні коливання призводять до «затримки» снарядів, що летять, відхиляючи їх від цілі та рухаючись вздовж випадкової траєкторії.",
+    "license_id": "ua_mf_saladin"
   },
   {
-    "id": "ms_flash_anchor",
-    "name": "Flash Anchor",
+    "id": "ua_ms_flash_anchor",
+    "name": "Флеш-Якір",
     "type": "Shield",
     "sp": 1,
     "tags": [
@@ -3458,26 +3518,36 @@
       {
         "id": "tg_heat_self",
         "val": 2
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_shield"
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 2
       }
     ],
     "source": "HA",
-    "license": "Saladin",
+    "license": "Саладін",
     "license_level": 2,
     "actions": [
       {
-        "name": "Flash Lock",
+        "name": "Флеш-Зупинка",
         "activation": "Reaction",
         "frequency": "1/round",
-        "trigger": "You or an allied character in Sensors and line of sight is pushed, pulled, knocked back or knocked Prone.",
-        "detail": "Take 2 Heat. The movement or status is prevented, and the target gains Immunity to all the above effects until the start of their next turn."
+        "trigger": "Вас або союзника в межах Радарів та лінії видимості штовхають, притягують, відштовхують або Збивають з ніг.",
+        "detail": "Отримайте 2 Тепла. Рух або накладення статусу скасовується, і ціль отримує Імунітет до всіх цих ефектів до початку їх наступного ходу."
       }
     ],
-    "description": "Flash anchors utilize user-directed quantum superpositional lockdown projection to identify and assist allies in physical combat and rapid movement, maintaining positionality in all circumstances.",
-    "license_id": "mf_saladin"
+    "description": "Флеш-якорі використовують керовану користувачем квантову суперпозиційну блокувальну проекцію для ідентифікації та допомоги союзникам у фізичному бою та швидкому пересуванні, зберігаючи позицію за будь-яких обставин.",
+    "license_id": "ua_mf_saladin"
   },
   {
-    "id": "ms_hardlight_defense_system",
-    "name": "Hardlight Defense System",
+    "id": "ua_ms_hardlight_defense_system",
+    "name": "Голограмна Система Захисту",
     "type": "Shield",
     "sp": 3,
     "tags": [
@@ -3490,28 +3560,38 @@
       {
         "id": "tg_heat_self",
         "val": 2
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_shield"
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 2
       }
     ],
     "source": "HA",
-    "license": "Saladin",
+    "license": "Саладін",
     "license_level": 2,
     "actions": [
       {
         "activation": "Full",
-        "detail": "This system creates a burst 3 hardlight shield. While the shield is in place, you become Immobilized. It blocks line of sight in both directions, and no attacks or effects can pass through (even if they don’t require line of sight). Characters partially within the affected area ignore this effect and draw line of sight as usual.<br>Characters can pass through the shield, but when crossing the perimeter for the first time in a round or starting their turn overlapping the boundary, they take 2 Burn.<br>This shield lasts for the rest of the scene, or until deactivated as a protocol."
+        "detail": "Ця система створює щит з твердого світла Спалах 3. Поки пристуній щит, ви стаєте Знерухомлені. Щит блокує лінію видимості в обидві сторони, іжодна атаки чи ефект не можуть пройти крізь нього (навіть ті, що не потребують лінію видимості). Персонажі лише частково в зоні дії ігнорують цей ефект та проводять лінію видимості як зазвичай.<br>Персонажі можуть проходити крізь щит, але вперше за раунд перетинаючи межу щита або починаючи свій хід там, вони отримують 2 Полум'я.<br>Цей щит існує до кінця сцени, або до деактивації протоколом."
       },
       {
-        "name": "Deactivate Hardlight Defense System",
+        "name": "Деактивувати Голографічну Систему Захисту",
         "activation": "Protocol",
-        "detail": "Deactivate the Hardlight Defense System, removing the Immobilized condition it inflicts."
+        "detail": "Ви деактивуєте Голографічну Систему Захисту, знімаючи ефект Знерухомлення, який вона надавала."
       }
     ],
-    "description": "The Hardlight Defense System is an imperfect implementation of theoretically perfect technology. Currently in development by Think Tank NHPs and engineers, hardlight devices project tight, stable waves of light – akin to lasers – that repel matter and energy. In effect, this creates a solid surface, useful for shielding or temporary barrier construction; however, current technology is unable to lower the ambient temperature enough to prevent these surfaces from burning organic matter.",
-    "license_id": "mf_saladin"
+    "description": "Система захисту від твердого світла (Hardlight Defense System) – це недосконала реалізація теоретично досконалої технології. Пристрої жорсткого світла, що зараз розробляються науковцями та інженерами аналітичного центру, проектують щільні, стабільні хвилі світла – подібні до лазерів – які відштовхують матерію та енергію. Фактично, це створює тверду поверхню, корисну для екранування або будівництва тимчасового бар'єру; однак, сучасні технології не здатні знизити температуру навколишнього середовища настільки, щоб запобігти спалюванню органічних речовин на цих поверхнях.",
+    "license_id": "ua_mf_saladin"
   },
   {
-    "id": "ms_noah_class_nhp",
-    "name": "NOAH-Class NHP",
+    "id": "ua_ms_noah_class_nhp",
+    "name": "НЛП Класу НОЙ",
     "type": "AI",
     "sp": 3,
     "tags": [
@@ -3520,41 +3600,50 @@
       },
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_ai"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HA",
-    "license": "Saladin",
+    "license": "Саладін",
     "license_level": 3,
-    "effect": "Your mech gains the AI tag and Diluvian Ark.",
+    "effect": "Ваш мех отримує тег ШІ та дію Ковчег.",
     "actions": [
       {
-        "name": "Diluvian Ark",
+        "name": "Ковчег",
         "activation": "Quick",
-        "detail": "These effects apply until the end of your next turn:<ul><li>You become Slowed.</li><li>Each time you or an allied adjacent character are targeted by a ranged attack, you may take 1 heat as a reaction and roll 1d6 before the attacker rolls: on 4+, you take an additional 1 heat and the attack automatically misses you and any allies adjacent to you. This effect does not stack with Invisible.</li><li>Each time a ranged attack fails to hit you or an adjacent allied character, the attacker takes 4 kinetic damage.</li></ul>"
+        "detail": "Такі ефекти накладаються до кінця вашого наступного ходу:<ul><li>Ви стаєте Сповільненими.</li><li>Кожен раз, коли ви або сусідній союзник стаєте ціллю дальньої атаки, ви можете реакцією взяти 1 Тепло та кинути 1к6 перед кидком нападника: якщо результат 4+, ви отримуєте додатково 1 Тепло та атака автоматично промахується по вам і союзникам біля вас. Цей ефект не складується з ефектом Невидимості.</li><li>Кожен раз, коли дальня атака промахується по вам або союзникам біля вас, нападник отримує 4 Кінетичної шкоди.</li></ul>"
       }
     ],
-    "description": "Originally developed from a captured Minerva pre-eidolon anomaly, NOAH was adapted for use as a metropolitan administrative NHP on Ras Shamra. The unit that would become NOAH did not, at first, seem like a suitable candidate for military application: this changed after one of its clones was flagged for review following the spontaneous implementation of anomalous traffic patterns, pedestrian routing, and vac-loop scheduling. Armory ontologisticians and engineers isolated and emphasized endemic protocols that could be exploited for tactical advantage.<br>Over numerous iterations and lifecycles, NOAH Prime displayed a high level of adaptability in multiple-variable geospatial problems. A proclivity toward crisis management and multi-actor tracking led to NOAH’s pairing with the Armory’s ENCLAVE-Pattern Support Shield. By networking a series of jet-assist mobility drones carrying an ENCLAVE generator, monitored and controlled by a NOAH clone, Think Tank was able to create an unparalleled personal shielding system: the Diluvian Ark, a miniaturized cluster-shield system unique to the NOAH NHP.<br>Using the Diluvian Ark, NOAH is able to intercept incoming kinetics – and even redirect projectiles back to their source – with stunning accuracy.",
-    "license_id": "mf_saladin"
+    "description": "Спочатку розроблений на основі захопленої аномалії Мінерви до ейдолона, NOAH був адаптований для використання як міський адміністративний NHP на Рас-Шамрі. Блок, який згодом став NOAH, спочатку не здавався підходящим кандидатом для військового застосування: це змінилося після того, як один з його клонів був позначений для перегляду після спонтанного впровадження аномальних схем руху, маршрутизації пішоходів та планування вакуумних циклів. Онтологи та інженери Armory виділяли та наголошували на ендемічних протоколах, які можна було використовувати для тактичної переваги.<br>Протягом численних ітерацій та життєвих циклів NOAH Prime демонстрував високий рівень адаптивності в геопросторових проблемах з кількома змінними. Схильність до кризового управління та багатостороннього відстеження призвела до поєднання NOAH з ENCLAVE-Pattern Support Shield Armory. Об'єднавши в мережу серію мобільних дронів з реактивним двигуном, що несуть генератор ENCLAVE, що контролюються та контролюються клоном NOAH, Think Tank зміг створити неперевершену систему персонального захисту: Diluvian Ark, мініатюрну систему кластерного захисту, унікальну для NOAH NHP.<br>Використовуючи Diluvian Ark, NOAH здатний перехоплювати вхідну кінетику – і навіть перенаправляти снаряди назад до їх джерела – з приголомшливою точністю.",
+    "license_id": "ua_mf_saladin"
   },
   {
-    "id": "ms_reactor_stabilizer",
-    "name": "Reactor Stabilizer",
+    "id": "ua_ms_reactor_stabilizer",
+    "name": "Стабілізатор Реактора",
     "sp": 3,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HA",
-    "license": "Sherman",
+    "license": "Шерман",
     "license_level": 1,
-    "effect": "You may reroll overheating checks, but must keep the second result, even if it’s worse.",
-    "description": "A necessary component of most mechs that rely on high energy output, reactor stabilizers add another layer of failsafes to vent heat, manage power flow, and shunt excessive output into weapons and systems as needed.",
-    "license_id": "mf_sherman"
+    "effect": "Ви можете перекидувати кидків перегріву, але повинні використовувати другий результат, навіть якщо він гірше.",
+    "description": "Необхідний компонент більшості мехів, що залежать від високої вихідної енергії, стабілізатори реактора додають ще один рівень захисту від відмов для відведення тепла, управління потоком енергії та направлення надмірної потужності на зброю та системи за потреби.",
+    "license_id": "ua_mf_sherman"
   },
   {
-    "id": "ms_redundant_systems_upgrade",
-    "name": "Redundant Systems Upgrade",
+    "id": "ua_ms_redundant_systems_upgrade",
+    "name": "Покращені Запасні Частини",
     "sp": 3,
     "tags": [
       {
@@ -3563,23 +3652,30 @@
       },
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_limited",
+        "val": 1
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HA",
-    "license": "Sherman",
+    "license": "Шерман",
     "license_level": 2,
     "actions": [
       {
         "activation": "Quick",
-        "detail": "Expend a charge to Stabilize as a quick action."
+        "detail": "Використайте заряд, щоб Стабілізуватись швидкою дією."
       }
     ],
-    "description": "A common right-of-distribution modification by pilots in forward operating bases, the addition of redundant systems guarantees a measure of reliability beyond stock design standards.",
-    "license_id": "mf_sherman"
+    "description": "Додавання резервних систем, що є поширеною модифікацією права розподілу, що вноситься пілотами на передових операційних базах, гарантує певний рівень надійності, що перевищує стандарти стандартної конструкції.",
+    "license_id": "ua_mf_sherman"
   },
   {
-    "id": "ms_asura_class_nhp",
-    "name": "ASURA-Class NHP",
+    "id": "ua_ms_asura_class_nhp",
+    "name": "НЛП Класу АСУРА",
     "type": "AI",
     "sp": 3,
     "tags": [
@@ -3596,35 +3692,52 @@
       {
         "id": "tg_heat_self",
         "val": 3
+      },
+      {
+        "id": "ua_tg_ai"
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_limited",
+        "val": 1
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": 3
       }
     ],
     "source": "HA",
-    "license": "Sherman",
+    "license": "Шерман",
     "license_level": 3,
-    "effect": "Your mech gains the AI tag and the ASURA Protocol.",
+    "effect": "Ваш мех отримує тег ШІ та протокол АСУРА.",
     "actions": [
       {
-        "name": "ASURA Protocol",
+        "name": "Протокол АСУРА",
         "activation": "Protocol",
-        "detail": "1/scene, expend a charge to take two additional quick actions or one additional full action this turn. These actions must obey restrictions on duplicate actions."
+        "detail": "1/сцену, використайте заряд, щоб зробити додатково дві швидкі дії або одну повну дію в цьому ході. Ці дії мають підпорядковуватись правилам дуплікованих дій."
       }
     ],
-    "description": "ASURA was born from the Armory’s Think Tank thought-war games, an autonomous response to repeated failures during forlorn hope scenarios. ASURA manifested in the systems of simulated mechs as a recode of HORUS’s PUPPETMASTER virus, hijacking friendly mechs and forcing them to act far beyond human capacity—at such speed and intensity that the g-force would kill organic pilots with the sudden amplified mass of their own bodies.<br>While these results were initially deemed a failure by Think Tank NHPs and engineers, it was enough to justify further study on ASURA. Personality and parasentience code was injected into the initial anomalous PUPPETMASTER strain, and first contact handled by Think Tank NHPs. Further societal acclimation and conditioning were fast tracked, giving Armory engineers the first iteration of ASURA after a decade of study, recoding, and reeducation. ASURA, as they exist now, is a scaled-back version of that initial manifestation: while retaining some of their initial impetuousness, ASURA clones now recognize the need to keep their pilot alive and will operate within parameters set by their pilot’s medical and psychological tolerances.",
-    "license_id": "mf_sherman"
+    "description": "ASURA народилася з ігор у війну думок аналітичного центру Armory, автономної реакції на повторювані невдачі під час сценаріїв безнадійної надії. ASURA проявилася в системах симульованих мехів як перекодування вірусу PUPPETMASTER від HORUS, захоплюючи дружніх мехів і змушуючи їх діяти далеко за межами людських можливостей — з такою швидкістю та інтенсивністю, що сила перевантаження вбивала б органічних пілотів раптовим збільшенням маси їхніх власних тіл.<br>Хоча ці результати спочатку були визнані невдалими науковцями та інженерами аналітичного центру, цього було достатньо, щоб виправдати подальше дослідження ASURA. Код особистості та парачутливості був введений у початковий аномальний штам PUPPETMASTER, а перший контакт здійснили науковці аналітичного центру. Подальша соціальна акліматизація та кондиціонування були прискореними, що дало інженерам Armory першу ітерацію ASURA після десятиліття навчання, перекодування та перенавчання. ASURA, у їхньому нинішньому вигляді, є зменшеною версією того початкового прояву: зберігаючи частину своєї початкової імпульсивності, клони ASURA тепер усвідомлюють необхідність зберегти свого пілота живим і діятимуть у межах параметрів, встановлених медичною та психологічною толерантністю їхнього пілота.",
+    "license_id": "ua_mf_sherman"
   },
   {
-    "id": "ms_external_batteries",
-    "name": "External Batteries",
+    "id": "ua_ms_external_batteries",
+    "name": "Зовнішні Батареї",
     "sp": 2,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HA",
-    "license": "Tokugawa",
+    "license": "Токуґава",
     "license_level": 1,
-    "effect": "Weapons that deal any energy gain +5 RANGE if they are ranged or +1 THREAT if they are melee. When you take any structure damage, this system is destroyed and you take 1d6 AP explosive damage from the explosion. This damage can’t be prevented or reduced in any way.",
+    "effect": "Зброя, що наносить будь-яку шкоду Енергією, отримує +5 Дальності, якщо вона дальня, або +1 Загрози, якщо вона ближня. Коли ви отримуєте будь-яку шкоду до Цілісності, ця система знищується і ви отримуєте 1к6 ББ шкоди Вибухом від детонації. Ця шкода не може бути попереджена чи зменшена в будь-який спосіб.",
     "bonuses": [
       {
         "id": "range",
@@ -3641,28 +3754,31 @@
         "val": 5
       }
     ],
-    "description": "External batteries are by no means unique; however, according to Harrison Armory marketing, POWERALL cells are the longest-lasting, fastest cycling, and highest capacity solid-state cells available. A side-effect of their high capacity is a proportionate increase in volatility, but pilots must agree to absolve Harrison Armory of any liability prior to receiving print authorization.",
-    "license_id": "mf_tokugawa"
+    "description": "Зовнішні акумулятори аж ніяк не є унікальними; однак, згідно з маркетинговими даними Harrison Armory, елементи POWERALL – це найдовговічніші, найшвидші в циклі розрядки та наймісткіші твердотільні елементи з усіх доступних. Побічним ефектом їхньої високої ємності є пропорційне збільшення летючості, але пілоти повинні погодитися звільнити Harrison Armory від будь-якої відповідальності, перш ніж отримати дозвіл на друк.",
+    "license_id": "ua_mf_tokugawa"
   },
   {
-    "id": "ms_deep_well_heat_sink",
-    "name": "Deep Well Heat Sink",
+    "id": "ua_ms_deep_well_heat_sink",
+    "name": "Радіатор КОЛОДЯЗЬ",
     "sp": 4,
     "tags": [
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HA",
-    "license": "Tokugawa",
+    "license": "Токуґава",
     "license_level": 2,
-    "effect": "When you start your turn in the Danger Zone, you gain Resistance to heat for the rest of the turn. This effect persists even if you leave the Danger Zone during your turn.",
-    "description": "The Deep Well experimental heat-sink system is a part of the Armory’s VANGUARD line of equipment, available to licensed beta testers. Through a complex, delicate weave of heat exchangers, Deep Well recycles the heat generated by a mech into usable energy. The system works well, but the delicate nature of the exchange renders it highly volatile.",
-    "license_id": "mf_tokugawa"
+    "effect": "Коли ви починаєте свій хід На Межі, ви отримуєте Супротив до Тепла до кінця вашого ходу. Цей ефект залишиться навіть якщо ви перестанете бути На Межі під час ходу.",
+    "description": "Експериментальна система радіатора Deep Well є частиною лінійки обладнання VANGUARD від Armory, доступної для ліцензованих бета-тестерів. Завдяки складному, делікатному переплетенню теплообмінників Deep Well перетворює тепло, що генерується роботом, на корисну енергію. Система працює добре, але делікатна природа обміну робить його дуже нестабільним.",
+    "license_id": "ua_mf_tokugawa"
   },
   {
-    "id": "ms_lucifer_class_nhp",
-    "name": "LUCIFER-Class NHP",
+    "id": "ua_ms_lucifer_class_nhp",
+    "name": "НЛП Класу ЛЮЦИФЕР",
     "type": "AI",
     "sp": 3,
     "tags": [
@@ -3679,25 +3795,39 @@
       {
         "id": "tg_heat_self",
         "val": "1d3+3"
+      },
+      {
+        "id": "ua_tg_ai"
+      },
+      {
+        "id": "ua_tg_unique"
+      },
+      {
+        "id": "ua_tg_limited",
+        "val": 2
+      },
+      {
+        "id": "ua_tg_heat_self",
+        "val": "1d3+3"
       }
     ],
     "source": "HA",
-    "license": "Tokugawa",
+    "license": "Токуґава",
     "license_level": 3,
-    "effect": "Your mech gains the AI tag and the LUCIFER Protocol.",
+    "effect": "Ваш мех отримує тег ШІ та протокол ЛЮЦИФЕР.",
     "actions": [
       {
-        "name": "LUCIFER Protocol",
+        "name": "Протокол ЛЮЦИФЕР",
         "activation": "Protocol",
-        "detail": "Expend a charge to give your next ranged or melee attack this turn bonus damage on hit equal to your current heat after activating this protocol, as long as the weapon deals any energy."
+        "detail": "Витратьте заряд, щоб дати свої наступній дальній або ближній атаці в цьому ході бонусну шкоду рівну Теплу після використання цього протоколу, але тільки якщо зброя наносить будь-яку шкоду Енергією."
       }
     ],
-    "description": "LUCIFER came to the Think Tank’s attention after their repeated victories in thought-war games. LUCIFER clones are characterized by their brash, enthusiastic personality, often expressing frustration with timid pilots. This bombastic personality hides a calculating, brilliant tactical mind that feeds constant information to pilots – often faster than they can process it.<br>LUCIFER’s combat doctrine demands action, appearing to less daring pilots as a chaotic blend of reckless maneuvering and aggressive offense that keeps defenders beleaguered and unable to respond. Pilots looking to partner with LUCIFER clones should be aware that this attack style is likely to leave them vulnerable to counterattack, and also that these NHPs enjoy what they call “good-natured ribbing”.",
-    "license_id": "mf_tokugawa"
+    "description": "ЛЮЦИФЕР привернув увагу аналітичного центру після неодноразових перемог у війнах думок. Клони ЛЮЦИФЕРА характеризуються зухвалою, ентузіастичною особистістю, часто висловлюючи розчарування боязкими пілотами. Ця пихата особистість приховує розважливий, блискучий тактичний розум, який постійно постачає інформацію пілотам – часто швидше, ніж вони можуть її обробити.<br>Бойова доктрина ЛЮЦИФЕРА вимагає дій, і менш сміливим пілотам вона здається хаотичною сумішшю безрозсудного маневрування та агресивного наступу, що тримає захисників в облозі та не дає їм змоги відповісти. Пілоти, які бажають співпрацювати з клонами ЛЮЦИФЕРА, повинні знати, що такий стиль атаки, ймовірно, зробить їх вразливими для контратаки, а також що ці NHP насолоджуються тим, що вони називають «добродушними жартами».",
+    "license_id": "ua_mf_tokugawa"
   },
   {
-    "id": "ms_plasma_gauntlet",
-    "name": "Plasma Gauntlet",
+    "id": "ua_ms_plasma_gauntlet",
+    "name": "Плазмова Рукавиця",
     "sp": 2,
     "tags": [
       {
@@ -3709,19 +3839,29 @@
       },
       {
         "id": "tg_unique"
+      },
+      {
+        "id": "ua_tg_danger_zone"
+      },
+      {
+        "id": "ua_tg_limited",
+        "val": 1
+      },
+      {
+        "id": "ua_tg_unique"
       }
     ],
     "source": "HA",
-    "license": "Tokugawa",
+    "license": "Токуґава",
     "license_level": 3,
     "actions": [
       {
         "activation": "Quick",
-        "detail": "This system can only be used in the Danger Zone.<br>Expend a charge and choose a character adjacent to you: they must succeed on an Agility save or take 4d6 AP energy damage and be knocked Prone. On a success, they take half damage and aren’t knocked Prone. You take half of the damage inflicted – before reduction – as heat and become Stunned until the start of your next turn."
+        "detail": "Ця система може бути використана лише коли ви На Межі.<br>Використайте заряд та виберіть сусіднього персонажа: вони повинні пройти контркидок Спритності або отримати 4к6 ББ шкоди Енергією і бути Збитими з ніг. У разі успіху, вони отримують половину шкоди та не Збиті з ніг. Ви отримуєте половину завданої шкоди – перед зменшенням – у вигляді Тепла та стаєте Паралізованими до початку вашого наступного ходу."
       }
     ],
-    "description": "This studded gauntlet draws on a core reactor pulse to momentarily superheat the air around a mech’s manipulator, creating a plasma field momentarily hotter than the surface of the sun. Thrust into an opponent’s chassis, plasma gauntlets give mechs the power to warp armor, vaporize shielding, and rip apart internal systems with their bare hands – if they don’t collapse in on themselves first.",
-    "license_id": "mf_tokugawa"
+    "description": "Ця рукавичка з шипами використовує імпульс основного реактора, щоб на мить перегріти повітря навколо маніпулятора меха, створюючи плазмове поле, на мить гарячіше за поверхню сонця. Встромлені в шасі супротивника, плазмові рукавички дають мехам силу деформувати броню, випаровувати щити та розривати внутрішні системи голими руками – якщо вони спочатку не зруйнуються самі на себе.",
+    "license_id": "ua_mf_tokugawa"
   },
   {
     "id": "ms_technophile_1",
@@ -3798,10 +3938,10 @@
     "license_id": ""
   },
   {
-    "id": "ms_walking_armory_1",
-    "name": "Ammo Case I",
+    "id": "ua_ms_walking_armory_1",
+    "name": "Сумка З Боєприпасами I",
     "talent_item": true,
-    "talent_id": "t_walking_armory",
+    "talent_id": "ua_t_walking_armory",
     "talent_rank": 1,
     "sp": 0,
     "tags": [
@@ -3812,33 +3952,41 @@
       {
         "id": "tg_turn",
         "val": 1
+      },
+      {
+        "id": "ua_tg_limited",
+        "val": 6
+      },
+      {
+        "id": "ua_tg_turn",
+        "val": 1
       }
     ],
     "source": "",
     "license": "GMS",
     "license_level": 0,
-    "effect": "1/turn, when you attack with a Main ranged weapon, you may expend charges to apply one of the following effects to your attack at the listed cost.",
+    "effect": "1/хід коли ви атакуєте Основною дальньою зброєю, ви можете використати заряд для того, щоб активувати ефект, витративши вказану кількість зарядів.",
     "ammo": [
       {
-        "name": "Thumper",
-        "detail": "The attack gains Knockback 1 and deals Explosive damage.",
+        "name": "Розривний",
+        "detail": "атака отримує Відкидання 1 та наносить шкоду Вибухом.",
         "allowed_sizes": ["Main"],
         "allowed_types": ["cqb", "rifle", "launcher", "cannon", "nexus"]
       },
       {
-        "name": "Shock",
-        "detail": "The attack deals Energy damage. Choose one character targeted by your attack; adjacent characters take 1 Energy AP, whether the result is a hit or miss.",
+        "name": "Шоковий",
+        "detail": "атака наносить шкоду Енергією, оберіть одного персонажа який є ціллю вашої атаки, сусідні до нього персонажі отримують 1 ББ шкоду Ен., незалежно чи ви попали по цілі.",
         "allowed_sizes": ["Main"],
         "allowed_types": ["cqb", "rifle", "launcher", "cannon", "nexus"]
       },
       {
-        "name": "Mag",
-        "detail": "The attack gains Arcing and deals Kinetic damage.",
+        "name": "Магнітний",
+        "detail": "атака отримає Нависна і наносить Кінетичну шкоду.",
         "allowed_sizes": ["Main"],
         "allowed_types": ["cqb", "rifle", "launcher", "cannon", "nexus"]
       }
     ],
-    "description": "Gained from the <i>Walking Armory: Rank I</i> pilot talent.",
+    "description": "Отримано від таланту <i>Ходяча Зброярня: Ранг I</i>.",
     "license_id": ""
   },
   {
