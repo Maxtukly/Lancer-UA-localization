@@ -2636,7 +2636,7 @@
     "license_id": "ua_mf_minotaur"
   },
   {
-    "id": "ms_metafold_carver",
+    "id": "ua_ms_metafold_carver",
     "name": "Різак Метаскладок",
     "type": "Tech",
     "sp": 2,
@@ -3864,11 +3864,11 @@
     "license_id": "ua_mf_tokugawa"
   },
   {
-    "id": "ms_technophile_1",
+    "id": "ua_ms_technophile_1",
     "name": "Servant-Class NHP",
     "type": "AI",
     "talent_item": true,
-    "talent_id": "t_technophile",
+    "talent_id": "ua_t_technophile",
     "talent_rank": 1,
     "sp": 0,
     "tags": [
@@ -3887,11 +3887,11 @@
     "license_id": ""
   },
   {
-    "id": "ms_technophile_2",
+    "id": "ua_ms_technophile_2",
     "name": "Student-Class NHP",
     "type": "AI",
     "talent_item": true,
-    "talent_id": "t_technophile",
+    "talent_id": "ua_t_technophile",
     "talent_rank": 2,
     "sp": 0,
     "tags": [
@@ -3914,11 +3914,11 @@
     "license_id": ""
   },
   {
-    "id": "ms_technophile_3",
+    "id": "ua_ms_technophile_3",
     "name": "Enlightenment-Class NHP",
     "type": "AI",
     "talent_item": true,
-    "talent_id": "t_technophile",
+    "talent_id": "ua_t_technophile",
     "talent_rank": 3,
     "sp": 0,
     "tags": [
@@ -3990,10 +3990,10 @@
     "license_id": ""
   },
   {
-    "id": "ms_walking_armory_2",
+    "id": "ua_ms_walking_armory_2",
     "name": "Ammo Case II",
     "talent_item": true,
-    "talent_id": "t_walking_armory",
+    "talent_id": "ua_t_walking_armory",
     "talent_rank": 2,
     "sp": 0,
     "tags": [
@@ -4055,10 +4055,10 @@
     "license_id": ""
   },
   {
-    "id": "ms_walking_armory_3",
+    "id": "ua_ms_walking_armory_3",
     "name": "Ammo Case III",
     "talent_item": true,
-    "talent_id": "t_walking_armory",
+    "talent_id": "ua_t_walking_armory",
     "talent_rank": 3,
     "sp": 0,
     "tags": [
