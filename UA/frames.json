@@ -237,6 +237,91 @@
     "y_pos": 0
   },
   {
+    "id": "ua_mf_sagarmatha",
+    "variant": "Everest",
+    "source": "GMS",
+    "name": "Сагарматха",
+    "mechtype": ["Defender"],
+    "y_pos": 25,
+    "license_level": 0,
+    "description": "<p>SAGARMATHA — це шасі GMS старого зразка (розмір 2), доступне всім персонажам, починаючи з рівня LL0. Цей варіант корпусу не є взаємовиключним із моделлю EVEREST.</p><p>Sagarmatha належить до старішого покоління, ніж Everest; вона міцніша й масивніша — радше через технічну необхідність, аніж за задумом конструкторів. За сучасними виробничими стандартами вона вважається дещо застарілою. Попри це, її все ще використовують у прикордонних колоніях, на територіях Бароній, а також у лавах організації «Альбатрос».</p>",
+    "mounts": ["Main", "Flex", "Heavy"],
+    "stats": {
+      "size": 2,
+      "stress": 4,
+      "structure": 4,
+      "armor": 1,
+      "hp": 8,
+      "evasion": 8,
+      "edef": 8,
+      "heatcap": 6,
+      "repcap": 4,
+      "sensor_range": 10,
+      "tech_attack": 0,
+      "save": 10,
+      "speed": 4,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Захисник",
+        "description": "Союзники біля Сагарматхи можуть використовувати її як важке укриття.",
+        "active_effects": [
+          {
+            "name": "Захисник",
+            "detail": "Союзники біля Сагарматхи можуть використовувати її як важке укриття."
+          }
+        ]
+      },
+      {
+        "name": "Героїзм",
+        "description": "1/сцену Сагармата може Блокувати не втрачаючи дій та переміщення на своєму наступному ході.",
+        "active_effects": [
+          {
+            "name": "Героїзм",
+            "frequency": "1/scene",
+            "detail": "1/сцену Сагармата може Блокувати не втрачаючи дій та переміщення на своєму наступному ході."
+          }
+        ]
+      },
+      {
+        "name": "Запасні частини",
+        "description": "Під час відпочинку, Еверест може відновлювати 1 цілісність за 1 ОР, замість 2 ОР.",
+        "bonuses": [
+          {
+            "id": "cheap_struct",
+            "val": 1
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Заклик До Обєднання",
+      "active_name": "Підняти Стяг",
+      "active_effect": "Ви піднімаєте бойовий стяг. Всі союзники в лінії видимості отримують Супротив до всієї шкоди та Тепла, а також +1 Точність на всі перевірки та контркидки. Ці ефекти тривають до кінця вашого наступного ходу.",
+      "active_effects": [
+        {
+          "name": "Підняти Стяг",
+          "add_resist": [{ "resistance": "all", "aoe": true }],
+          "add_special": [
+            {
+              "attribute": "Affected by Rallying Cry",
+              "detail": "Gain RESISTANCE to all damage and heat and +1 Accuracy all on checks and saves",
+              "aoe": true
+            }
+          ],
+          "duration": "next_turn_end_self",
+          "target": "ally"
+        }
+      ],
+      "activation": "Quick",
+      "use": "Next Turn"
+    },
+
+    "image_url": "https://compcon-image-assets.s3.amazonaws.com/frames/nodata.png",
+    "license_id": "ua_mf_standard_pattern_i_everest"
+  },
+  {
     "id": "ua_mf_blackbeard",
     "license_level": 2,
     "source": "IPS-N",
